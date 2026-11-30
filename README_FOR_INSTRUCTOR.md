@@ -4,8 +4,8 @@
 A benchmark for review scheduling on dependency graphs, a negative structural result
 with a mechanism, and a measured boundary on real sleep data.
 
-**Version.** v6.0.3
-**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.3>
+**Version.** v6.0.4
+**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.4>
 **Scope.** The code, frozen artifacts, and guards needed to recompute every number in
 the final 32-slide deck and in the paper draft. The zip is a snapshot for the LMS; the
 git tag is the canonical copy and carries the full history.
@@ -56,6 +56,27 @@ Expected, on a clean checkout:
 
 `./verify.sh deep` adds role4's v2 rewire draws and the fresh confirmation block
 7100–7199; it takes about 45 minutes.
+
+## 3b. Check the deck itself
+
+`verify.sh` proves the artifacts; this script checks the 32-slide deck against them.
+It reads the printed page number of every slide and re-derives each headline number
+from the committed per-episode CSV (role2 confirm/partial/confidence, role4 controls,
+the DP episodes, the three training curves, and the sleep aggregate).
+
+```bash
+python3 deck/check_v6_numbers.py     # 87 checks; exit 0 = PASS
+```
+
+To do the whole thing — unpack, fresh venv, full suite, deck check — in one command:
+
+```bash
+./clean_room_deck_check.sh --zip Team6_v6_repro.zip
+# or, without the zip: ./clean_room_deck_check.sh --tag v6.0.4
+```
+
+The clean room is kept after the run and its path is printed, so the output can be
+inspected rather than trusted.
 
 ## 4. What is inside
 

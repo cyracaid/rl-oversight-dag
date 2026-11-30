@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission"
-VERSION = "6.0.3"
+VERSION = "6.0.4"
 GITHUB = "https://github.com/cyracaid/rl-oversight-dag"
 
 # Only what a reviewer needs to recompute a published number or rebuild the deck.
@@ -61,6 +61,7 @@ INCLUDE = [
     "zh",
     # release metadata
     ".github",
+    "clean_room_deck_check.sh",
     "tools/make_v6_release.py",
     "LICENSE",
     "CITATION.cff",
@@ -117,7 +118,7 @@ SUBMISSION_README = """\
 **슬라이드 수치 → 근거 파일:줄** 대응을 담는다.
 
 - 공개 저장소: <https://github.com/cyracaid/rl-oversight-dag>
-- 공개 버전: tag `v6.0.3` (13쪽 문장 패치 + v6 대본 + 영문 교수용 README)
+- 공개 버전: tag `v6.0.4` (13쪽 문장 패치 + v6 대본 + 영문 README + 덱 숫자 검사기)
 - 라이선스: 코드 MIT, 문서·그림·집계표 CC BY 4.0 (`LICENSE`)
 - 데이터 범위: `DATA_CARD.md` — 수면 원자료와 `triage_bench` 원자료는 **없다**
 
@@ -160,6 +161,12 @@ macOS arm64 / CPython 3.13.5 / torch 2.12.1 에서 검증되었다.
 - 논문 가드 4종: 숫자 19/19, 그림 6/6, 폐기 숫자 3/3, 랜딩 페이지 4/4
 - `triage_bench` 15 + `claim_graph` 10 테스트
 - role4 v1: `reproduce.py` → 커밋된 결과와 바이트 단위 일치 (약 3–6분)
+
+덱 자체의 숫자 검사(87개):
+
+```bash
+python3 deck/check_v6_numbers.py
+```
 
 ## 3. 깊은 재현 (약 45분)
 
