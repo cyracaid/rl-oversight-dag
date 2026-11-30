@@ -61,7 +61,6 @@ INCLUDE = [
     "zh",
     # release metadata
     ".github",
-    "tools/make_submission.py",
     "tools/make_v6_release.py",
     "LICENSE",
     "CITATION.cff",

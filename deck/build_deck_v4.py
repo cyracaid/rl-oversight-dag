@@ -1,4 +1,4 @@
-"""Build `6team_final_deck_v4.pptx` from the audited base `6조_최종발표_최종_3.pptx`.
+"""Build `6team_final_deck_v5.pptx` from the teammate's base `6조_최종발표_최종_6.pptx`.
 
 Every edit below is one of:
   - a text fix from DECK_FIXES_KO.md §2 (the audit column wins over the older
@@ -7,7 +7,7 @@ Every edit below is one of:
   - a page-number bump for every page after the insertion.
 
 Run:  python3 deck/build_deck_v4.py
-Out:  deck/6team_final_deck_v4.pptx   (deterministic: no timestamps written)
+Out:  deck/6team_final_deck_v5.pptx   (deterministic: zip entries get a fixed timestamp)
 
 Numbers used, and where they come from
 --------------------------------------
@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import copy
 from io import BytesIO
+import zipfile
 from pathlib import Path
 
 from pptx import Presentation
@@ -496,6 +497,23 @@ def fix_page_refs(prs):
             frame.text = new
 
 
+def normalise_zip(path: Path) -> None:
+    """Give every zip entry a fixed timestamp so two builds are byte-identical.
+
+    python-pptx stamps each entry with the current clock, which makes the same
+    deck hash differently on every run. The parts are already deterministic;
+    only the archive metadata is not.
+    """
+    with zipfile.ZipFile(path) as source:
+        entries = [(info.filename, source.read(info.filename)) for info in source.infolist()]
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as target:
+        for name, payload in sorted(entries):
+            info = zipfile.ZipInfo(name, date_time=(2026, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            target.writestr(info, payload)
+
+
 def main():
     prs = Presentation(str(SRC))
     slides = prs.slides
@@ -527,6 +545,7 @@ def main():
     fix_page_refs(prs)
 
     prs.save(str(OUT))
+    normalise_zip(OUT)
     print(f"wrote {OUT.relative_to(HERE.parent)}  slides={len(prs.slides)}")
 
 
