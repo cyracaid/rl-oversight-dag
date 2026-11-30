@@ -1,0 +1,123 @@
+# Reproduction Package — Team 6, STA3145 (Fall 2026)
+
+**Project.** *The Signal, Not the Scheduler* — budgeted review of dependent AI outputs.
+A benchmark for review scheduling on dependency graphs, a negative structural result
+with a mechanism, and a measured boundary on real sleep data.
+
+**Version.** v6.0.3
+**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.3>
+**Scope.** The code, frozen artifacts, and guards needed to recompute every number in
+the final 32-slide deck and in the paper draft. The zip is a snapshot for the LMS; the
+git tag is the canonical copy and carries the full history.
+
+---
+
+## 1. Start here
+
+| If you want to… | Open |
+|---|---|
+| read the package in Korean or English | `SUBMISSION_README.md` |
+| know which data is and is not included | `DATA_CARD.md` |
+| map a slide number to its source file:line | `deck/DECK_SLIDE_MAP.md` |
+| read the paper | `PAPER_DRAFT.md` (also `_KO`, `_CN`) |
+| see the benchmark protocol and seed ledger | `BENCHMARK_SPEC.md` |
+| see what a second person must do to sign off | `REPRO_R1.md` |
+| see which numbers may no longer be quoted | `RETIRED_NUMBERS.md` |
+
+## 2. Five-minute check
+
+```bash
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+pip install -e "role3 improvement"     # dag_role3; role2 imports it too
+./verify.sh quick
+```
+
+Expected: the manifest verifies, role4's invariants hold, role3 collects 160 tests,
+and the frozen gate recomputes to
+`gate.json = 5822ee7b…` and `gate.md = 188d23f1…`.
+
+## 3. Full reproduction (about ten minutes)
+
+```bash
+./verify.sh full
+```
+
+Expected, on a clean checkout:
+
+| suite | expected |
+|---|---|
+| `role3 improvement` | **160 passed** |
+| `role2_규리` | **4 passed** |
+| role2 five experiments, row for row | partial 3600 / confirm 4200 / conditions 4200 / feedback 4800 / scope_within 6300, all 100 % |
+| paper guards | numbers 19/19, figures 6/6, retired 3/3, landing pages 4/4 |
+| `triage_bench` / `claim_graph` | 15 / 10 passed |
+| `role4_controls` v1 | four committed result files byte-identical |
+
+`./verify.sh deep` adds role4's v2 rewire draws and the fresh confirmation block
+7100–7199; it takes about 45 minutes.
+
+## 4. What is inside
+
+```
+role3 improvement/   environment, training, benchmark, 160 tests, frozen checkpoints
+role2_규리/           confidence / planning / contamination measurements, 4 tests
+role4_controls/       structural controls (flatten, rewire, degree baseline), byte-for-byte reproduction
+experiments/          paper-number guards, figure guards, retired-number guard, figure generator
+triage_bench/         real review-queue code and ceiling analysis (data not included)
+claim_graph/          coverage-receipt layer for an external case repository
+figures/              the four paper figures and figure_data.json (every plotted value)
+runs/                 the seven run artifacts the paper guards read
+deck/                 final v6 deck, v5 audit build, speaker script, slide map
+PAPER_DRAFT*.md       the paper in English, Korean, and Chinese
+BENCHMARK_SPEC.md     frozen suite, split allocation, and seed ledger
+REPRO_R1.md           exact commands and expected sha256 for a second-person receipt
+DATA_CARD.md          data provenance and the boundary of what can be checked
+```
+
+## 5. What is deliberately absent
+
+- **Raw sleep records.** The public KAIST diary (CC BY 4.0,
+  DOI `10.6084/m9.figshare.28509740.v1`) can be downloaded and rebuilt with
+  `role2_규리/prepare_kaist_panel.py`. The internal lab data (13,990 rows, 75 manual
+  corrections) is IRB-restricted and is not redistributed.
+- **The `triage_bench` source queue.** `triage_bench/data/` is git-ignored. Code and
+  aggregates are included; the queue numbers are replayed from aggregates, not
+  recomputed from raw rows. `triage_bench/CEILING.md` says which claim this affects.
+
+`DATA_CARD.md` lists, claim by claim, what a reader can and cannot check here.
+
+## 6. How the numbers are protected
+
+- **19 paper-number guards** fail if a published number disagrees with the JSON/CSV it
+  came from; **6 figure guards** re-derive every plotted value; **3 retired-number
+  guards** fail if a superseded value returns; **4 landing-page guards** hold the three
+  language pages to the same numbers.
+- Every experiment has a pre-registration file named before its first seed, and
+  `BENCHMARK_SPEC.md` §3 records which block each experiment spent.
+- The artifact pipeline is deterministic: the role4 controls reproduce byte-for-byte,
+  and `runs/` are committed so a table can be re-rendered without retraining.
+
+## 7. Honest caveats
+
+- The numbers were produced by an AI agent from committed scripts. One claim,
+  "RL reduces human review by X %", is **retired** and appears nowhere; the rest are
+  tied to committed artifacts.
+- **No second person has signed off yet.** `REPRO_R1.md` is the slot for that receipt;
+  until it is signed, the first publication gate remains open.
+- The final deck is the team's 32-slide version. Printed page 13 scopes its structural
+  claim to Spike and Modular under index rewire; BA and ER keep belief greedy's
+  advantage while hub ranks survive (`role4_controls/results/v2/controls_v2.md`).
+
+## 8. Reproduction receipt
+
+- Full tier run on 2026-11-30, macOS arm64, CPython 3.13.5, numpy 2.5.5, torch 2.12.1.
+- `gate.json` sha256 `5822ee7b6222fc01a2f2538283c5acaa8c981a856553f40018c7c4da484c696a`.
+- `gate.md` sha256 `188d23f12946ed49be7cb7bb18b94cc2bab04a5291131eea81565c8be14030db`.
+- Exact dependency versions: `requirements.lock.txt`.
+
+## 9. Licence
+
+Code: MIT (`LICENSE`). Documents, figures, and aggregated tables: CC BY 4.0.
+Raw sleep records and the `triage_bench` queue are not part of this package and are
+not licensed here.

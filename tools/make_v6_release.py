@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission"
-VERSION = "6.0.2"
+VERSION = "6.0.3"
 GITHUB = "https://github.com/cyracaid/rl-oversight-dag"
 
 # Only what a reviewer needs to recompute a published number or rebuild the deck.
@@ -79,6 +79,7 @@ INCLUDE = [
     "PAPER_DRAFT.md",
     "COURSE_FINAL_REPORT.md",
     "README.md",
+    "README_FOR_INSTRUCTOR.md",
     "PAPER_DRAFT_*.md",
     "PREREGISTER_*.md",
     "PROJECT_*.md",
@@ -116,7 +117,7 @@ SUBMISSION_README = """\
 **슬라이드 수치 → 근거 파일:줄** 대응을 담는다.
 
 - 공개 저장소: <https://github.com/cyracaid/rl-oversight-dag>
-- 공개 버전: tag `v6.0.2` (13쪽 문장 패치 + v6 대본; LearnUS 제출본에는 deck 포함)
+- 공개 버전: tag `v6.0.3` (13쪽 문장 패치 + v6 대본 + 영문 교수용 README)
 - 라이선스: 코드 MIT, 문서·그림·집계표 CC BY 4.0 (`LICENSE`)
 - 데이터 범위: `DATA_CARD.md` — 수면 원자료와 `triage_bench` 원자료는 **없다**
 
