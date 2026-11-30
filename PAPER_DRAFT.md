@@ -688,7 +688,7 @@ scheduler is where the error lives.
   `role2_규리/results/`, benchmark spec and standing table in `BENCHMARK_SPEC.md`.
 - Every pre-registration is a committed file named before its first seed; the seed
   ledger in the repository records which block each experiment spent.
-- Tests: `role3 improvement` 78 passing, `role2_규리` 4, and 20 test files under
+- Tests: `role3 improvement` 160 passing (27 subtests), `role2_규리` 4, and 20 test files under
   `experiments/` run by hand, including a documentation-drift guard that fails if a
   published number disagrees with its artefact.
 - Real participant data never enters the repository. Only aggregates and fitted
