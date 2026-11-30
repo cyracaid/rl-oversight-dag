@@ -13,8 +13,8 @@ Two variants are expected:
 
 * LearnUS zip (default): code + artifacts + deck. The deck carries member names and
   student IDs, so this archive is for the course, not for a public archive.
-* public variant (`--no-deck`): the same tree without `deck/`; this is what the GitHub
-  tag `v6.0.0` points at.
+* public variant (`--no-deck`): the same tree without `deck/`; use this for a public
+  archive asset, since the deck carries member names and student IDs.
 
 Zip timestamps are fixed, so two builds of the same commit are byte-identical.
 """
@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission"
-VERSION = "6.0.0"
+VERSION = "6.0.1"
 GITHUB = "https://github.com/cyracaid/rl-oversight-dag"
 
 # Only what a reviewer needs to recompute a published number or rebuild the deck.
@@ -116,7 +116,7 @@ SUBMISSION_README = """\
 **슬라이드 수치 → 근거 파일:줄** 대응을 담는다.
 
 - 공개 저장소: <https://github.com/cyracaid/rl-oversight-dag>
-- 공개 버전: tag `v6.0.0` (deck 제외; LearnUS 제출본에는 deck 포함)
+- 공개 버전: tag `v6.0.1` (13쪽 문장 패치; LearnUS 제출본에는 deck 포함)
 - 라이선스: 코드 MIT, 문서·그림·집계표 CC BY 4.0 (`LICENSE`)
 - 데이터 범위: `DATA_CARD.md` — 수면 원자료와 `triage_bench` 원자료는 **없다**
 
@@ -170,11 +170,12 @@ role4 `--full --confirm` 까지: v2 재배선 10회와 새 블록 7100–7199 �
 
 ## 4. 발표 자료 자체
 
-```bash
-cd deck
-python3 build_deck_v4.py        # 6team_final_deck_v5.pptx 재생성
-python3 make_script_docx.py     # 대본 docx 는 발표자 노트에서 자동 생성
-```
+- **최종 덱: `deck/6team_final_deck_v6.pptx` (32장)** — 조원 원본 `_6` 에서 13쪽
+  한 문장만 수정한 판본. 재생성: `python3 deck/patch_v6_page13.py`.
+- `deck/6team_final_deck_v5.pptx` (34장) 는 감사 수정본(13쪽 수정 + role4 대조·
+  재현 절차 2장 추가). 참고용.
+- `deck/6조_최종발표_최종_6.pptx` 는 조원 원본 그대로.
+- 대본 docx 는 v5 기준이다. v6로 발표하려면 v6 노트에서 다시 생성해야 한다.
 
 ## 재현할 수 없는 것 (미리 밝힘)
 
