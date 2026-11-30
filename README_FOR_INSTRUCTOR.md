@@ -4,11 +4,12 @@
 A benchmark for review scheduling on dependency graphs, a negative structural result
 with a mechanism, and a measured boundary on real sleep data.
 
-**Version.** v6.0.9
-**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.9>
+**Version.** v6.1.0
+**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.1.0>
 **Scope.** The code, frozen artifacts, and guards needed to recompute every number in
-the final 32-slide deck and in the paper draft. The zip is a snapshot for the LMS; the
-git tag is the canonical copy and carries the full history.
+the final 32-slide deck and in the paper draft. The zip is a code snapshot; the final
+deck is a **separate LMS upload** and is not inside the zip. The git tag is the
+canonical copy and carries the full history.
 
 **Data note (please read).** The raw sleep records are **IRB-protected and cannot be
 shared, uploaded, or transferred**, even de-identified. This package contains only
@@ -25,7 +26,7 @@ KAIST diary is a separate, openly licensed dataset.
 | know which data is and is not included | `DATA_CARD.md` |
 | map a slide number to its source file:line | `deck/DECK_SLIDE_MAP.md` |
 | read the paper | `PAPER_DRAFT.md` (also `_KO`, `_CN`) |
-| open the final deck | `deck/6team_final_deck_v6.pptx` (32 slides; the LMS zip contains only this one) |
+| open the final deck | separately uploaded `6team_final_deck_v6.pptx` (32 slides); hash in `deck/DECK_SHA256.txt` |
 | see the benchmark protocol and seed ledger | `BENCHMARK_SPEC.md` |
 | see what a second person must do to sign off | `REPRO_R1.md` |
 | see which numbers may no longer be quoted | `RETIRED_NUMBERS.md` |
@@ -63,22 +64,26 @@ Expected, on a clean checkout:
 `./verify.sh deep` adds role4's v2 rewire draws and the fresh confirmation block
 7100–7199; it takes about 45 minutes.
 
-## 3b. Check the deck itself
+## 3b. The deck is a separate upload
 
-`verify.sh` proves the artifacts; this script checks the 32-slide deck against them.
-It reads the printed page number of every slide and re-derives each headline number
-from the committed per-episode CSV (role2 confirm/partial/confidence, role4 controls,
-the DP episodes, the three training curves, and the sleep aggregate).
+This code package contains **no pptx**. The final deck `6team_final_deck_v6.pptx`
+(32 slides / 21 printed pages) is uploaded separately; its sha256 is in
+`deck/DECK_SHA256.txt`. The deck differs from the team's `_6` on page 13 only.
+
+The 91-check deck guard is still shipped. To run it, copy the separately uploaded
+deck into `deck/` and run:
 
 ```bash
 python3 deck/check_v6_numbers.py     # 91 checks; exit 0 = PASS
 ```
 
-To do the whole thing — unpack, fresh venv, full suite, deck check — in one command:
+Without the deck it prints SKIP; that is expected for this code-only zip.
+
+To run the whole code suite — unpack, fresh venv, full tier — in one command:
 
 ```bash
 ./clean_room_deck_check.sh --zip Team6_v6_repro.zip
-# or, without the zip: ./clean_room_deck_check.sh --tag v6.0.9
+# or, without the zip: ./clean_room_deck_check.sh --tag v6.1.0
 ```
 
 The clean room is kept after the run and its path is printed, so the output can be
@@ -95,7 +100,7 @@ triage_bench/         real review-queue code and ceiling analysis (data not incl
 claim_graph/          coverage-receipt layer for an external case repository
 figures/              the four paper figures and figure_data.json (every plotted value)
 runs/                 the seven run artifacts the paper guards read
-deck/                 final v6 deck, speaker script, slide map (v3/v5/original only in the git tag)
+deck/                 speaker script, slide map, deck hash (no pptx; v3/v5/original in the git tag)
 PAPER_DRAFT*.md       the paper in English, Korean, and Chinese
 BENCHMARK_SPEC.md     frozen suite, split allocation, and seed ledger
 REPRO_R1.md           exact commands and expected sha256 for a second-person receipt

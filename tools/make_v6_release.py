@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission"
-VERSION = "6.0.9"
+VERSION = "6.1.0"
 GITHUB = "https://github.com/cyracaid/rl-oversight-dag"
 
 # Only what a reviewer needs to recompute a published number or rebuild the deck.
@@ -93,28 +93,33 @@ INCLUDE = [
 # which pptx is final.
 ZIP_EXCLUDE = {
     "deck/6team_final_deck_v5.pptx",
+    "deck/6team_final_deck_v6.pptx",
     "deck/6조_최종발표_최종_3.pptx",
     "deck/6조_최종발표_최종_6.pptx",
     "deck/6조_최종발표_대본_3.docx",
     "deck/build_deck_v4.py",
     "deck/make_script_docx.py",
+    "deck/make_script_docx_v6.py",
     "deck/patch_v6_page13.py",
 }
 
 DECK_README_SUBMISSION = """\
-# deck (LMS submission copy)
+# deck (code package copy)
 
-**Final deck: `6team_final_deck_v6.pptx` (32 slides / 21 printed pages).**
-It differs from the team's original `_6` on printed page 13 only: the structural
+This package contains **no pptx**. The final deck is a separate LMS upload:
+`6team_final_deck_v6.pptx` (32 slides / 21 printed pages).
+
+sha256: {sha}
+
+The deck differs from the team's original `_6` on printed page 13 only: the structural
 claim is scoped to Spike and Modular, and BA/ER keep the rule's advantage.
 
-This LMS copy contains exactly one deck. The 34-slide v5 audit build, the v3 base,
-the original `_6`, the patch script, and the v5 build script are kept in the public git tag
-`v6.0.9` and in the repository history, not here — so the upload cannot contain the
-wrong deck.
+Included here: the speaker script `6조_최종발표_대본_v6.docx`, the number map
+`DECK_SLIDE_MAP.md`, and `DECK_SHA256.txt`. The 34-slide v5 audit build, the v3 base,
+the original `_6`, and the patch/build scripts are in the public git tag.
 
-Speaker script: `6조_최종발표_대본_v6.docx`.
-Number map: `DECK_SLIDE_MAP.md`.
+To run the 91 deck checks, copy the separately uploaded deck here as
+`6team_final_deck_v6.pptx` and run `python3 deck/check_v6_numbers.py`.
 """
 
 # Not code, not needed to recompute. PNGs are kept only for the paper figures.
@@ -147,7 +152,7 @@ SUBMISSION_README = """\
 **슬라이드 수치 → 근거 파일:줄** 대응을 담는다.
 
 - 공개 저장소: <https://github.com/cyracaid/rl-oversight-dag>
-- 공개 버전: tag `v6.0.9` (13쪽 문장 패치 + v6 대본 + 영문 README + IRB 고지 + 덱 숫자 검사기 91개 + clean-room receipt)
+- 공개 버전: tag `v6.1.0` (코드 패키지 — pptx 없음; 덱은 별도 업로드. 13쪽 문장 패치 + v6 대본 + 영문 README + IRB 고지 + clean-room receipt)
 - 라이선스: 코드 MIT, 문서·그림·집계표 CC BY 4.0 (`LICENSE`)
 - 데이터 범위: `DATA_CARD.md` — 수면 원자료와 `triage_bench` 원자료는 **없다**
 
@@ -207,12 +212,13 @@ role4 `--full --confirm` 까지: v2 재배선 10회와 새 블록 7100–7199 �
 
 ## 4. 발표 자료 자체
 
-- **최종 덱: `deck/6team_final_deck_v6.pptx` (32장)** — 조원 원본 `_6` 에서 13쪽
-  한 문장만 수정한 판본. **이 제출본에는 이 덱 하나만 들어 있다.**
-- 34장 v5 감사본, v3 원본, `_6` 원본, 패치/빌드 스크립트는 공개 tag `v6.0.9`에만 있고
-  LearnUS zip에는 넣지 않았다(다른 덱을 올리는 사고 방지).
-- 대본: **`deck/6조_최종발표_대본_v6.docx`** (v6 노트에서 생성, 17개 발표 구간 +
-  예상 질문 7개).
+- **최종 덱은 별도 업로드입니다.** 이 코드 패키지에는 **pptx가 없습니다.**
+  `6team_final_deck_v6.pptx` (32장)를 LearnUS에 따로 올리고, 해시는
+  `deck/DECK_SHA256.txt`에서 확인하세요.
+- `deck/`에는 대본(`6조_최종발표_대본_v6.docx`), 슬라이드 맵, 덱 해시만 들어 있다.
+- 34장 v5 감사본, v3/`_6` 원본, 패치/빌드 스크립트는 공개 tag `v6.1.0`에만 있다.
+- 덱 숫자 91개를 직접 확인하려면 별도 덱을 `deck/6team_final_deck_v6.pptx`로 두고
+  `python3 deck/check_v6_numbers.py`를 실행한다(이 패키지에는 덱이 없어 자동 skip).
 
 ## 재현할 수 없는 것 (미리 밝힘)
 
@@ -381,8 +387,15 @@ def build(name: str, with_deck: bool) -> Path:
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / rel, dst)
 
+    deck_sha = "missing"
     if with_deck:
-        (OUT / "deck" / "README.md").write_text(DECK_README_SUBMISSION)
+        deck_file = ROOT / "deck" / "6team_final_deck_v6.pptx"
+        deck_sha = sha256(deck_file) if deck_file.exists() else "missing"
+        (OUT / "deck" / "README.md").write_text(
+            DECK_README_SUBMISSION.replace("{sha}", deck_sha))
+        (OUT / "deck" / "DECK_SHA256.txt").write_text(
+            f"6team_final_deck_v6.pptx  {deck_sha}\n"
+            "32 slides / 21 printed pages; submitted separately from this code package.\n")
 
     (OUT / "requirements.txt").write_text(REQUIREMENTS)
     (OUT / "SUBMISSION_README.md").write_text(SUBMISSION_README)
@@ -400,6 +413,8 @@ def build(name: str, with_deck: bool) -> Path:
 
     generated = ["requirements.txt", "SUBMISSION_README.md", "verify.sh",
                  "COMMIT", "BUILD_INFO.txt"]
+    if with_deck:
+        generated.append("deck/DECK_SHA256.txt")
     manifest = OUT / "MANIFEST.sha256"
     lines = [f"{sha256(OUT / rel)}  {rel}" for rel in files]
     lines += [f"{sha256(OUT / n)}  {n}" for n in generated]

@@ -254,6 +254,10 @@ def check_sleep() -> None:
 def main() -> None:
     print("v6 deck number check")
     print(f"  deck: {DECK.relative_to(ROOT)}")
+    if not DECK.exists():
+        print("  SKIP: the deck is not in this code package; it is a separate LMS upload.")
+        print("  Copy 6team_final_deck_v6.pptx into deck/ and rerun to check the 91 numbers.")
+        return
     pages = load_pages()
     print(f"  printed pages: {len(pages)}")
 
