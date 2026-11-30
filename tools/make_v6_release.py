@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission"
-VERSION = "6.0.8"
+VERSION = "6.0.9"
 GITHUB = "https://github.com/cyracaid/rl-oversight-dag"
 
 # Only what a reviewer needs to recompute a published number or rebuild the deck.
@@ -110,7 +110,7 @@ claim is scoped to Spike and Modular, and BA/ER keep the rule's advantage.
 
 This LMS copy contains exactly one deck. The 34-slide v5 audit build, the v3 base,
 the original `_6`, the patch script, and the v5 build script are kept in the public git tag
-`v6.0.7` and in the repository history, not here — so the upload cannot contain the
+`v6.0.9` and in the repository history, not here — so the upload cannot contain the
 wrong deck.
 
 Speaker script: `6조_최종발표_대본_v6.docx`.
@@ -147,7 +147,7 @@ SUBMISSION_README = """\
 **슬라이드 수치 → 근거 파일:줄** 대응을 담는다.
 
 - 공개 저장소: <https://github.com/cyracaid/rl-oversight-dag>
-- 공개 버전: tag `v6.0.8` (13쪽 문장 패치 + v6 대본 + 영문 README + IRB 고지 + 덱 숫자 검사기 91개 + clean-room receipt)
+- 공개 버전: tag `v6.0.9` (13쪽 문장 패치 + v6 대본 + 영문 README + IRB 고지 + 덱 숫자 검사기 91개 + clean-room receipt)
 - 라이선스: 코드 MIT, 문서·그림·집계표 CC BY 4.0 (`LICENSE`)
 - 데이터 범위: `DATA_CARD.md` — 수면 원자료와 `triage_bench` 원자료는 **없다**
 
@@ -209,7 +209,7 @@ role4 `--full --confirm` 까지: v2 재배선 10회와 새 블록 7100–7199 �
 
 - **최종 덱: `deck/6team_final_deck_v6.pptx` (32장)** — 조원 원본 `_6` 에서 13쪽
   한 문장만 수정한 판본. **이 제출본에는 이 덱 하나만 들어 있다.**
-- 34장 v5 감사본, v3 원본, `_6` 원본, 패치/빌드 스크립트는 공개 tag `v6.0.7`에만 있고
+- 34장 v5 감사본, v3 원본, `_6` 원본, 패치/빌드 스크립트는 공개 tag `v6.0.9`에만 있고
   LearnUS zip에는 넣지 않았다(다른 덱을 올리는 사고 방지).
 - 대본: **`deck/6조_최종발표_대본_v6.docx`** (v6 노트에서 생성, 17개 발표 구간 +
   예상 질문 7개).

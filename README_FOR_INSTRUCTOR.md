@@ -4,8 +4,8 @@
 A benchmark for review scheduling on dependency graphs, a negative structural result
 with a mechanism, and a measured boundary on real sleep data.
 
-**Version.** v6.0.8
-**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.8>
+**Version.** v6.0.9
+**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.9>
 **Scope.** The code, frozen artifacts, and guards needed to recompute every number in
 the final 32-slide deck and in the paper draft. The zip is a snapshot for the LMS; the
 git tag is the canonical copy and carries the full history.
@@ -78,7 +78,7 @@ To do the whole thing — unpack, fresh venv, full suite, deck check — in one 
 
 ```bash
 ./clean_room_deck_check.sh --zip Team6_v6_repro.zip
-# or, without the zip: ./clean_room_deck_check.sh --tag v6.0.4
+# or, without the zip: ./clean_room_deck_check.sh --tag v6.0.9
 ```
 
 The clean room is kept after the run and its path is printed, so the output can be
