@@ -85,10 +85,11 @@ def main() -> None:
     doc.styles["Normal"].font.size = Pt(11)
 
     doc.add_heading("6조 최종발표 대본", level=0)
+    total = sum(len(text) for texts in pages.values() for text in texts)
     doc.add_paragraph(
         "쪽 = 슬라이드 하단 쪽번호 · (클릭) = 같은 쪽 안에서 다음 빌드로 넘김 · "
-        "이 문서는 발표 자료의 발표자 노트에서 자동 생성됨 "
-        f"({DECK.name})"
+        f"발표 8분 고정 · 대본 전문 약 {total:,}자 · "
+        f"이 문서는 발표 자료의 발표자 노트에서 자동 생성됨 ({DECK.name})"
     )
 
     for page in sorted(pages):
