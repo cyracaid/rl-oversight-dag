@@ -4,11 +4,16 @@
 A benchmark for review scheduling on dependency graphs, a negative structural result
 with a mechanism, and a measured boundary on real sleep data.
 
-**Version.** v6.0.5
-**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.5>
+**Version.** v6.0.6
+**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.6>
 **Scope.** The code, frozen artifacts, and guards needed to recompute every number in
 the final 32-slide deck and in the paper draft. The zip is a snapshot for the LMS; the
 git tag is the canonical copy and carries the full history.
+
+**Data note (please read).** The raw sleep records are **IRB-protected and cannot be
+shared, uploaded, or transferred**, even de-identified. This package contains only
+aggregates and fitted JSON. Section 5 states the boundary and explains why the public
+KAIST diary is a separate, openly licensed dataset.
 
 ---
 
@@ -98,10 +103,18 @@ DATA_CARD.md          data provenance and the boundary of what can be checked
 
 ## 5. What is deliberately absent
 
-- **Raw sleep records.** The public KAIST diary (CC BY 4.0,
-  DOI `10.6084/m9.figshare.28509740.v1`) can be downloaded and rebuilt with
-  `role2_규리/prepare_kaist_panel.py`. The internal lab data (13,990 rows, 75 manual
-  corrections) is IRB-restricted and is not redistributed.
+- **Raw sleep records (IRB-protected; cannot be shared).** The internal sleep data —
+  one year of EMA collaboration with a university sleep-research lab, 13,990 daily
+  rows and 75 manual corrections — is covered by an **IRB-approved protocol and a
+  data-use agreement**. It **cannot be included in this package, uploaded to the LMS,
+  pushed to GitHub, or transferred to any third party, even in de-identified form.**
+  Only aggregates and fitted JSON are released (for example
+  `role2_규리/results/sleep-v1/sleep.md`). Any request for the raw records has to go
+  through the lab's IRB process, not through this submission.
+- **The public KAIST diary is a different dataset.** It is openly licensed
+  (CC BY 4.0, DOI `10.6084/m9.figshare.28509740.v1`), anyone may download it, and
+  `role2_규리/prepare_kaist_panel.py` rebuilds the evaluation panel from it. It is not
+  the internal lab data and carries no IRB restriction.
 - **The `triage_bench` source queue.** `triage_bench/data/` is git-ignored. Code and
   aggregates are included; the queue numbers are replayed from aggregates, not
   recomputed from raw rows. `triage_bench/CEILING.md` says which claim this affects.

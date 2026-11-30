@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission"
-VERSION = "6.0.5"
+VERSION = "6.0.6"
 GITHUB = "https://github.com/cyracaid/rl-oversight-dag"
 
 # Only what a reviewer needs to recompute a published number or rebuild the deck.
@@ -118,7 +118,7 @@ SUBMISSION_README = """\
 **슬라이드 수치 → 근거 파일:줄** 대응을 담는다.
 
 - 공개 저장소: <https://github.com/cyracaid/rl-oversight-dag>
-- 공개 버전: tag `v6.0.5` (13쪽 문장 패치 + v6 대본 + 영문 README + 덱 숫자 검사기 91개)
+- 공개 버전: tag `v6.0.6` (13쪽 문장 패치 + v6 대본 + 영문 README + IRB 고지 + 덱 숫자 검사기 91개)
 - 라이선스: 코드 MIT, 문서·그림·집계표 CC BY 4.0 (`LICENSE`)
 - 데이터 범위: `DATA_CARD.md` — 수면 원자료와 `triage_bench` 원자료는 **없다**
 
@@ -190,7 +190,8 @@ role4 `--full --confirm` 까지: v2 재배선 10회와 새 블록 7100–7199 �
 
 - **수면 원자료**: 공개 KAIST 일지(CC BY 4.0, DOI `10.6084/m9.figshare.28509740.v1`)는
   직접 내려받아 `role2_규리/prepare_kaist_panel.py`로 패널을 만들어야 한다.
-  내부 연구 원자료(13,990행·수정 75건)는 IRB 제한으로 **묶음에 없다**.
+  내부 연구 원자료(13,990행·수정 75건)는 **IRB 보호 대상이라 묶음에 넣을 수 없고,
+  LearnUS·GitHub 등 어디에도 업로드하거나 제3자에게 전달할 수 없다**.
 - **`triage_bench` 원자료**: `triage_bench/data/` 는 .gitignore 대상이다. 코드와
   집계만 공개되며, 큐 수치는 원자료에서 재계산되지 않고 집계에서 재생된다.
 - **두 번째 사람의 서명**: `REPRO_R1.md` 는 아직 서명 전이다. R1 게이트는 열려 있다.
@@ -220,9 +221,10 @@ pip install -r requirements.txt && pip install -e "role3 improvement"
 ./verify.sh deep      # ~45 min: + role4 v2 and the fresh confirmation block
 ```
 
-Not in this bundle: the raw sleep records (public KAIST DOI above; internal lab data
-is IRB-restricted) and the `triage_bench` queue. `DATA_CARD.md` lists what this
-implies for each claim.
+Not in this bundle: the raw sleep records (public KAIST DOI above; the internal lab
+data is IRB-protected and **cannot be shared, uploaded, or transferred**, even
+de-identified) and the `triage_bench` queue. `DATA_CARD.md` lists what this implies
+for each claim.
 """
 
 VERIFY = r"""#!/usr/bin/env bash

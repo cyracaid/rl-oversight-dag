@@ -32,9 +32,11 @@ scripts. They are included so a reviewer can re-render a table without retrainin
 
 - One year of EMA collaboration with a university sleep-research lab:
   13,990 daily rows and 75 manual corrections.
-- IRB-restricted. Never committed, never included in this bundle, not redistributed.
-- Only fitted JSON and aggregated tables are committed, and only where the paper
-  quotes them.
+- **IRB-protected.** Covered by an IRB-approved protocol and a data-use agreement.
+  The raw records **cannot be included in this bundle, uploaded to the LMS, pushed to
+  GitHub, or transferred to any third party, even in de-identified form.**
+- Never committed, never redistributed. Only fitted JSON and aggregated tables are
+  committed, and only where the paper quotes them.
 
 ## 4. Not shipped: `triage_bench` source queue
 
