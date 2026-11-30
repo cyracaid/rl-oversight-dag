@@ -9,13 +9,13 @@
 #
 # Usage:
 #   ./clean_room_deck_check.sh --zip ~/Downloads/6조_v6_최종제출/Team6_v6_repro.zip
-#   ./clean_room_deck_check.sh --tag v6.0.7
+#   ./clean_room_deck_check.sh --tag v6.0.8
 #   ./clean_room_deck_check.sh --zip Team6_v6_repro.zip --quick   # skip the ~6 min full tier
 #
 # The clean room is kept after the run so you can inspect it; the path is printed.
 set -euo pipefail
 
-TAG="v6.0.7"
+TAG="v6.0.8"
 ZIP=""
 FULL=1
 URL="https://github.com/cyracaid/rl-oversight-dag.git"

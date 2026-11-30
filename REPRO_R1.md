@@ -117,6 +117,15 @@ python3 run_benchmark.py --seeds 100 --start-seed 90000 \
 
 Expected: the six families match `변경내역.md` to printed precision.
 
+## Clean-room run already on file (owner-run)
+
+A 2026-11-30 run from the **v6.0.7 LMS zip** in a fresh venv with the locked versions
+passed `verify.sh full` and the 91-check deck guard. Log, versions and limits:
+[`reviews/cleanroom_v6_lock_2026-11-30.md`](reviews/cleanroom_v6_lock_2026-11-30.md).
+
+**This is not the second person.** The operator is a repository owner. R1 remains open
+until someone who did not write the code runs the steps above and fills the table below.
+
 ## Receipt — fill this in
 
 | Item | Expected | Yours | Match |
