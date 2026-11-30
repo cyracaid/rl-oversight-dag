@@ -29,8 +29,10 @@ OUT_MD = ROOT / "reviews" / "role2_repro_result.md"
 EXPERIMENTS = [
     ("partial", "evaluate_partial.py", ["--workers", "4"], "partial-v1",
      ("graph_seed", "shuffled_type_count", "approach"), 95000),
+    # `--confirm` already fixes the block to 2000-2199; adding --start is an argparse
+    # error, so this entry must not carry a start seed.
     ("confirm", "evaluate_conditions.py", ["--confirm"], "confirm-v1",
-     ("graph_seed", "condition", "policy"), 2000),
+     ("graph_seed", "condition", "policy"), None),
     ("conditions", "evaluate_conditions.py", [], "confidence-v1",
      ("graph_seed", "condition", "policy"), 91000),
     ("feedback", "evaluate_feedback.py", [], "feedback-v1",
@@ -87,6 +89,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--quick", action="store_true", help="first 40 graphs of each experiment")
     ap.add_argument("--only", nargs="+", choices=[e[0] for e in EXPERIMENTS])
+    ap.add_argument("--out-md", type=Path, default=None,
+                    help="write the receipt here instead of reviews/ (verify.sh uses a temp path)")
     args = ap.parse_args()
     graphs = 40 if args.quick else 200
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
@@ -147,9 +151,23 @@ def main():
         lines += [f"- `{cmd}` → exit {code}, {sec:.0f}초"]
         if code:
             lines += ["", "```", tail, "```"]
-    out_md = OUT_MD if not args.only else OUT_MD.with_name(f"role2_repro_result_{'_'.join(args.only)}.md")
+    out_md = (args.out_md if args.out_md is not None else
+              OUT_MD if not args.only else OUT_MD.with_name(f"role2_repro_result_{'_'.join(args.only)}.md"))
+    out_md.parent.mkdir(parents=True, exist_ok=True)
     out_md.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"\nWrote {out_md}")
+
+    # A receipt that says "실패" but exits 0 is how `verify.sh` used to pass a broken
+    # bundle. Exit non-zero whenever anything a reader would call a failure happened.
+    failed = tests_ok is False
+    for r in reports.values():
+        if r.get("error"):
+            failed = True
+        elif r["same"] != r["shared"] or r.get("sha_match") is False:
+            failed = True
+    if failed:
+        print("REPRO CHECK FAILED — see the table above", file=sys.stderr)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
