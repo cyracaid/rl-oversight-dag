@@ -32,7 +32,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission"
-VERSION = "6.0.6"
+VERSION = "6.0.7"
 GITHUB = "https://github.com/cyracaid/rl-oversight-dag"
 
 # Only what a reviewer needs to recompute a published number or rebuild the deck.
@@ -88,6 +88,35 @@ INCLUDE = [
     "deck",
 ]
 
+# The LMS zip carries exactly one deck. The audit build, the original _6, and the
+# scripts that rebuild them stay in the public tag; a teacher should never have to guess
+# which pptx is final.
+ZIP_EXCLUDE = {
+    "deck/6team_final_deck_v5.pptx",
+    "deck/6조_최종발표_최종_3.pptx",
+    "deck/6조_최종발표_최종_6.pptx",
+    "deck/6조_최종발표_대본_3.docx",
+    "deck/build_deck_v4.py",
+    "deck/make_script_docx.py",
+    "deck/patch_v6_page13.py",
+}
+
+DECK_README_SUBMISSION = """\
+# deck (LMS submission copy)
+
+**Final deck: `6team_final_deck_v6.pptx` (32 slides / 21 printed pages).**
+It differs from the team's original `_6` on printed page 13 only: the structural
+claim is scoped to Spike and Modular, and BA/ER keep the rule's advantage.
+
+This LMS copy contains exactly one deck. The 34-slide v5 audit build, the v3 base,
+the original `_6`, the patch script, and the v5 build script are kept in the public git tag
+`v6.0.7` and in the repository history, not here — so the upload cannot contain the
+wrong deck.
+
+Speaker script: `6조_최종발표_대본_v6.docx`.
+Number map: `DECK_SLIDE_MAP.md`.
+"""
+
 # Not code, not needed to recompute. PNGs are kept only for the paper figures.
 EXCLUDE_SUFFIX = {".pdf", ".jpg", ".jpeg", ".gif"}
 EXCLUDE_NAME = {"__pycache__", ".DS_Store", ".pytest_cache"}
@@ -118,7 +147,7 @@ SUBMISSION_README = """\
 **슬라이드 수치 → 근거 파일:줄** 대응을 담는다.
 
 - 공개 저장소: <https://github.com/cyracaid/rl-oversight-dag>
-- 공개 버전: tag `v6.0.6` (13쪽 문장 패치 + v6 대본 + 영문 README + IRB 고지 + 덱 숫자 검사기 91개)
+- 공개 버전: tag `v6.0.7` (13쪽 문장 패치 + v6 대본 + 영문 README + IRB 고지 + 덱 숫자 검사기 91개)
 - 라이선스: 코드 MIT, 문서·그림·집계표 CC BY 4.0 (`LICENSE`)
 - 데이터 범위: `DATA_CARD.md` — 수면 원자료와 `triage_bench` 원자료는 **없다**
 
@@ -179,12 +208,11 @@ role4 `--full --confirm` 까지: v2 재배선 10회와 새 블록 7100–7199 �
 ## 4. 발표 자료 자체
 
 - **최종 덱: `deck/6team_final_deck_v6.pptx` (32장)** — 조원 원본 `_6` 에서 13쪽
-  한 문장만 수정한 판본. 재생성: `python3 deck/patch_v6_page13.py`.
-- `deck/6team_final_deck_v5.pptx` (34장) 는 감사 수정본(13쪽 수정 + role4 대조·
-  재현 절차 2장 추가). 참고용.
-- `deck/6조_최종발표_최종_6.pptx` 는 조원 원본 그대로.
+  한 문장만 수정한 판본. **이 제출본에는 이 덱 하나만 들어 있다.**
+- 34장 v5 감사본, v3 원본, `_6` 원본, 패치/빌드 스크립트는 공개 tag `v6.0.7`에만 있고
+  LearnUS zip에는 넣지 않았다(다른 덱을 올리는 사고 방지).
 - 대본: **`deck/6조_최종발표_대본_v6.docx`** (v6 노트에서 생성, 17개 발표 구간 +
-  예상 질문 7개). v5용 `deck/6조_최종발표_대본_3.docx` 도 함께 들어 있다.
+  예상 질문 7개).
 
 ## 재현할 수 없는 것 (미리 밝힘)
 
@@ -341,6 +369,8 @@ def build(name: str, with_deck: bool) -> Path:
                             capture_output=True, text=True, check=True).stdout.strip()
     include = [p for p in INCLUDE if with_deck or not p.startswith("deck")]
     files = sorted({f for f in tracked(include) if wanted(f)})
+    if with_deck:
+        files = [f for f in files if f not in ZIP_EXCLUDE]
 
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -350,6 +380,9 @@ def build(name: str, with_deck: bool) -> Path:
         dst = OUT / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / rel, dst)
+
+    if with_deck:
+        (OUT / "deck" / "README.md").write_text(DECK_README_SUBMISSION)
 
     (OUT / "requirements.txt").write_text(REQUIREMENTS)
     (OUT / "SUBMISSION_README.md").write_text(SUBMISSION_README)

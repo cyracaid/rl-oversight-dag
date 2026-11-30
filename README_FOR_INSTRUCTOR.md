@@ -4,8 +4,8 @@
 A benchmark for review scheduling on dependency graphs, a negative structural result
 with a mechanism, and a measured boundary on real sleep data.
 
-**Version.** v6.0.6
-**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.6>
+**Version.** v6.0.7
+**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.7>
 **Scope.** The code, frozen artifacts, and guards needed to recompute every number in
 the final 32-slide deck and in the paper draft. The zip is a snapshot for the LMS; the
 git tag is the canonical copy and carries the full history.
@@ -25,6 +25,7 @@ KAIST diary is a separate, openly licensed dataset.
 | know which data is and is not included | `DATA_CARD.md` |
 | map a slide number to its source file:line | `deck/DECK_SLIDE_MAP.md` |
 | read the paper | `PAPER_DRAFT.md` (also `_KO`, `_CN`) |
+| open the final deck | `deck/6team_final_deck_v6.pptx` (32 slides; the LMS zip contains only this one) |
 | see the benchmark protocol and seed ledger | `BENCHMARK_SPEC.md` |
 | see what a second person must do to sign off | `REPRO_R1.md` |
 | see which numbers may no longer be quoted | `RETIRED_NUMBERS.md` |
@@ -94,7 +95,7 @@ triage_bench/         real review-queue code and ceiling analysis (data not incl
 claim_graph/          coverage-receipt layer for an external case repository
 figures/              the four paper figures and figure_data.json (every plotted value)
 runs/                 the seven run artifacts the paper guards read
-deck/                 final v6 deck, v5 audit build, speaker script, slide map
+deck/                 final v6 deck, speaker script, slide map (v3/v5/original only in the git tag)
 PAPER_DRAFT*.md       the paper in English, Korean, and Chinese
 BENCHMARK_SPEC.md     frozen suite, split allocation, and seed ledger
 REPRO_R1.md           exact commands and expected sha256 for a second-person receipt
