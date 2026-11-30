@@ -89,7 +89,7 @@ def load_pages() -> dict[int, str]:
 def check_deck_tokens(pages: dict[int, str]) -> None:
     specs = {
         11: ["1.1~1.2", "60000–60029", "500 에피소드"],
-        12: ["45.6%", "45.5%", "38.6%", "0.885", "1.262", "1.147"],
+        12: ["45.6%", "45.5%", "38.6%", "0.885", "1.262", "1.147", "0.66개", "0.84개"],
         13: ["+0.37", "+0.09", "0.66", "1.03", "0.21", "0.30", "2.00",
              "Spike·Modular에서만", "BA·ER"],
         14: ["1.065", "3.760", "56~75", "94%"],
@@ -124,6 +124,19 @@ def check_confirm() -> None:
           "p12 1.262 − 0.885 = 0.377 (the GNN is still worse at 3 seeds)")
     check(close(mean(gnn) - mean([r for r in matched if r["policy"] == "marginal"]), 0.377, 5e-4),
           "p12 gap: GNN − marginal = +0.377")
+
+    def recovery(policy_rows: list[dict[str, str]]) -> float:
+        initial = statistics.fmean(float(r["initial_sink_errors"]) for r in policy_rows)
+        final = statistics.fmean(float(r["sink_errors"]) for r in policy_rows)
+        flags = statistics.fmean(float(r["flags"]) for r in policy_rows)
+        return (initial - final) / flags
+
+    got_gnn = recovery(gnn)
+    got_marginal = recovery([r for r in matched if r["policy"] == "marginal"])
+    check(close(got_gnn, 0.66, 5e-3),
+          f"p12 GNN recovers {got_gnn:.3f} conclusions per correction (deck 0.66개)")
+    check(close(got_marginal, 0.84, 5e-3),
+          f"p12 marginal recovers {got_marginal:.3f} conclusions per correction (deck 0.84개)")
 
     ten = rows(CONFIRM_10X)
     ten_gnn = [r for r in ten if r["condition"] == "matched" and r["policy"].startswith("gnn")]

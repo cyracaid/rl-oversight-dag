@@ -4,8 +4,8 @@
 A benchmark for review scheduling on dependency graphs, a negative structural result
 with a mechanism, and a measured boundary on real sleep data.
 
-**Version.** v6.0.4
-**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.4>
+**Version.** v6.0.5
+**Public repository.** <https://github.com/cyracaid/rl-oversight-dag/tree/v6.0.5>
 **Scope.** The code, frozen artifacts, and guards needed to recompute every number in
 the final 32-slide deck and in the paper draft. The zip is a snapshot for the LMS; the
 git tag is the canonical copy and carries the full history.
@@ -65,7 +65,7 @@ from the committed per-episode CSV (role2 confirm/partial/confidence, role4 cont
 the DP episodes, the three training curves, and the sleep aggregate).
 
 ```bash
-python3 deck/check_v6_numbers.py     # 87 checks; exit 0 = PASS
+python3 deck/check_v6_numbers.py     # 91 checks; exit 0 = PASS
 ```
 
 To do the whole thing — unpack, fresh venv, full suite, deck check — in one command:
