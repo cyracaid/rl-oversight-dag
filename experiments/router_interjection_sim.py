@@ -84,9 +84,10 @@ class Project:
     conf_noise: list
     uniform: list
     horizon: int
+    history: tuple = ()   # per owner (items, revealed errors, expected revealed errors)
 
 
-def make_project(seed, drift_members=2, drift=0.10, offset_sd=0.8):
+def make_project(seed, drift_members=2, drift=0.10, offset_sd=0.8, history_projects=0):
     g = gen_spike(seed)
     rng = random.Random(seed * 7919 + 1)
     t_done = [3 * g.layers[i] + rng.randint(0, 2) for i in range(g.n)]
@@ -103,9 +104,32 @@ def make_project(seed, drift_members=2, drift=0.10, offset_sd=0.8):
         for u in ps:
             q[u, v] = 0.6
             coin[u, v] = rng.random() < 0.6
-    return Project(seed, g, t_done, owner, q, coin, base,
-                   [rng.gauss(0, SIGMA) for _ in range(g.n)],
-                   [rng.random() for _ in range(g.n)], max(t_done) + 1)
+    conf_noise = [rng.gauss(0, SIGMA) for _ in range(g.n)]
+    uniform = [rng.random() for _ in range(g.n)]
+    history = owner_history(seed, offs, drifting, drift, history_projects) if history_projects else ()
+    return Project(seed, g, t_done, owner, q, coin, base, conf_noise, uniform,
+                   max(t_done) + 1, history)
+
+
+def owner_history(seed, offs, drifting, drift, n_projects, reveal=0.5):
+    """What a Personal Router could know from the same team's earlier projects.
+
+    Same owner offsets, earlier projects of the same shape. Each own error of an
+    earlier item was revealed later (reopened, corrected) with probability
+    ``reveal``. Drift is a within-project trend and does not carry over.
+    """
+    rng = random.Random(seed * 15485863 + 11)
+    items, revealed, expected = [0] * MEMBERS, [0.0] * MEMBERS, [0.0] * MEMBERS
+    for k in range(n_projects):
+        g = gen_spike(10_000_000 + seed * 16 + k)
+        for i in range(g.n):
+            m = rng.randrange(MEMBERS)
+            p0 = g.rates[g.types[i]]
+            wrong = rng.random() < sigmoid(logit(p0) + offs[m])
+            items[m] += 1
+            revealed[m] += int(wrong and rng.random() < reveal)
+            expected[m] += p0 * reveal
+    return tuple(zip(items, revealed, expected))
 
 
 BASE_POLICIES = {
@@ -115,6 +139,7 @@ BASE_POLICIES = {
     'gain_now': dict(conf=True, harm=True),
 }
 SIGNALS = ('owner', 'escalation', 'time')
+HISTORY_PROJECTS = 3
 
 
 def anticipatory(*signals):
@@ -132,6 +157,9 @@ class Router:
 
     def owner_offset(self, m, t):
         off = 0.0
+        if self.spec.get('history') and self.p.history:
+            _, rev, exp = self.p.history[m]
+            off += math.log((rev + 1.0) / (exp + 1.0))
         if self.spec.get('owner'):
             a = 2.0
             rate = (self.flags[m] + 0.15 * a) / (self.flags[m] + self.clears[m] + a)
@@ -193,7 +221,7 @@ class Router:
             return cand[0] if cand else None
         if not cand:
             return None
-        if self.spec.get('owner') or self.spec.get('escalation'):
+        if self.spec.get('owner') or self.spec.get('escalation') or self.spec.get('history'):
             for i in cand:   # re-evaluate earlier outputs with current owner beliefs
                 self.post[i] = sigmoid(logit(self.prior(i, t)) + self.llr[i])
         scores = {i: self.score(i, t, finished) for i in cand}
