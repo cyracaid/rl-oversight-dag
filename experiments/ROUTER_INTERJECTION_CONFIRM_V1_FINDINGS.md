@@ -108,3 +108,12 @@ precision@k, lead time, reach-weighted harm prevented, false alarms per 100 even
    interruptions are costly.
 4. The conversational half (should I speak at this turn) and the step judge both need a model;
    cheap cues reach only 0.2–0.3 precision. Neither public benchmark can be passed with rules.
+
+## Note on source hashes (added 2026-12-16)
+
+After this run `main` moved the graph generator to `role3 improvement/`, and one path constant in
+`router_interjection_sim.py` was changed to match. The sha256 recorded in
+`runs/router-interjection-confirm-v1/results.json` is that of the file before the change
+(`git show 3397591:experiments/router_interjection_sim.py`). `python3
+experiments/router_interjection_headroom.py --gate-only` recomputes the 15 rows of section 1 from
+the current files and matches them.

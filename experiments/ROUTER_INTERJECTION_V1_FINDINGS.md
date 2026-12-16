@@ -11,7 +11,8 @@ behaviour rather than being optimised).
 
 ## Setup
 
-- Graph: the 80-node spike DAG from `role3_dag_implementation_v2` (type error rates, 0.6 edge
+- Graph: the 80-node spike DAG from `role3 improvement` (named `role3_dag_implementation_v2` when this
+  was run; type error rates, 0.6 edge
   propagation, sinks = last layer). Items finish layer by layer over about 12 steps.
 - New relative to the review environment: time. An item that finishes on a wrong parent inherits
   the error and keeps it, even if the parent is fixed later. Waiting therefore costs.

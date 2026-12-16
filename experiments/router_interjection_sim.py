@@ -1,7 +1,7 @@
 """When should a project-coordination agent interject? Synthetic timing study.
 
 Synthetic only: no participant data is read. Reuses the spike DAG generator
-(``role3_dag_implementation_v2/dag_role3/graphs.py``) and the confidence model
+(``role3 improvement/dag_role3/graphs.py``) and the confidence model
 of ``sample_episode``; adds time, item owners and owner drift.
 
 Model
@@ -50,7 +50,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROLE3 = Path(__file__).resolve().parents[1] / 'role3_dag_implementation_v2'
+ROLE3 = Path(__file__).resolve().parents[1] / 'role3 improvement'
 sys.path.insert(0, str(ROLE3))
 from dag_role3.graphs import gen_spike  # noqa: E402
 

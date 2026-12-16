@@ -166,3 +166,20 @@ By the third rule the earlier conclusions stand as written.
 - Allowing several items in one interjection is a new candidate suggested by the slot value. It
   changes the environment, so it needs its own setting and its own baseline.
 - Rollout planning and learned policies are not ruled out by A2, and nothing here speaks for them.
+
+## After the run: import path on `main`
+
+`main` moved the graph generator from `role3_dag_implementation_v2/` to `role3 improvement/`
+(commit 76f9b21). When this branch was merged with `main` on 2026-12-16, one path constant in
+`router_interjection_sim.py` was changed to the new folder; nothing else in the simulator changed.
+
+The sha256 values in `results.json` (`router_interjection_sim.py` `b2072494…`,
+`dag_role3/graphs.py` `b64fb4e5…`) therefore describe the files at commit 3397591, not the files
+on `main`. `git show 3397591:experiments/router_interjection_sim.py` returns the exact bytes that
+were run. The protocol's statement that the simulator stays unedited holds for the run itself;
+this edit came after it.
+
+Check after the change: `python3 experiments/router_interjection_headroom.py --gate-only`, run on
+the merged tree with the new path and `main`'s copy of `graphs.py` (which adds code and does not
+touch `gen_spike`), again reproduces the 15 confirmation rows, thresholds identical and means
+within 1e-12. The full study was not rerun.
