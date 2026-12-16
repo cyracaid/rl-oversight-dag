@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or the benchmark, please cite the repository and the paper draft."
+title: "The Signal, Not the Scheduler: Budgeted review of dependent AI outputs"
+abstract: >-
+  A benchmark for review scheduling on dependency graphs, a negative structural
+  result with a mechanism, and a measured boundary on real sleep data.
+type: software
+version: "6.0.0"
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/cyracaid/rl-oversight-dag"
+url: "https://github.com/cyracaid/rl-oversight-dag"
+keywords:
+  - reinforcement learning
+  - review scheduling
+  - dependency graph
+  - reproducibility
+authors:
+  - family-names: "Tak"
+    given-names: "Jiho"
+  - family-names: "Han"
+    given-names: "Gwanghee"
+  - family-names: "Dong"
+    given-names: "Cai"
+  - family-names: "Moon"
+    given-names: "Gyuri"
+  - family-names: "Oh"
+    given-names: "Hyunseok"

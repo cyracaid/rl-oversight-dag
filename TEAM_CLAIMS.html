@@ -51,21 +51,21 @@
   <div class="langs">
     <a href="index.html">Home</a>
     <a class="here" href="#">摘要 / summary</a>
-    <a href="TEAM_CLAIMS_EN.html">English</a>
     <a href="TEAM_CLAIMS_KO.html">한국어</a>
+    <a href="TEAM_CLAIMS_EN.html">English</a>
     <a href="TEAM_CLAIMS_CN.html">中文全文</a>
   </div>
 </nav>
 
 <main>
-<div class="box amber"><b>2026-11-12 · Sleep data handoff / 수면 데이터 인계 / 睡眠数据交接</b><p><a href="schema/TEAM_HANDOFF.md">39-column headers, parsing types, member deliverables</a> · <a href="schema/sleep_headers.csv">Header-only CSV</a>. Historical BC table and JSON conflict: parity awaits reproduction; credit assignment remains a hypothesis. Boundary experiment code and preregistration are under local validation and are not included in this handoff commit.</p></div>
+<div class="box amber"><b>2026-11-12 · 수면 데이터 인계 / Sleep data handoff / 睡眠数据交接</b><p><a href="schema/TEAM_HANDOFF_KO.md">한국어 인계 안내</a> · <a href="schema/SLEEP_SCHEMA_KO.md">39개 헤더·자료형 설명</a> · <a href="TEAM_CLAIMS_KO.html">한국어 역할 분담</a> · <a href="schema/sleep_headers.csv">헤더만 있는 CSV</a></p><p>기존 BC 표와 JSON이 불일치하므로 재현 대기이며, credit assignment는 가설입니다. 경계 실험 코드와 사전등록은 로컬 검증 중이고 이번 인계에는 포함하지 않습니다.</p><p><a href="schema/TEAM_HANDOFF.md">English / 中文 handoff</a></p></div>
 
 <h1>谁负责什么 / Who owns what / 누가 무엇을 맡나</h1>
 <p class="lead">5 个人 · 两条线 · 论文 11/23 发表。先做论文，SciForge 随后。</p>
 
 <div class="box green">
   <p><b>一句话</b>：一堆 AI 结果互相依赖，人只能抽查几个，我们研究<b>先看哪个最划算</b>。</p>
-  <p>第一条真实数据：睡眠日记（Maia ten Brink，Stanford）。第二个目标：SciForge（Zhangyang Gao，上海 AI Lab）。</p>
+  <p>第一条真实数据：睡眠日记（实验室合作者，某大学）。第二个目标：SciForge（Zhangyang Gao，上海 AI Lab）。</p>
 </div>
 
 <h2>先看这些词</h2>
@@ -205,7 +205,7 @@
 <h2>数据：有什么、缺什么</h2>
 <table>
   <tr><th>数据</th><th>有吗</th><th>谁碰</th></tr>
-  <tr><td>睡眠日记 13,990 行 / 237 人</td><td>有（Maia，一年）</td><td>5 号（计数）、3 号（N=21 图）</td></tr>
+  <tr><td>睡眠日记 13,990 行 / 237 人</td><td>有（实验室合作者，一年）</td><td>5 号（计数）、3 号（N=21 图）</td></tr>
   <tr><td>75 条纠错（76% order_error，27/48）</td><td>有</td><td>5 号（动机）、4 号（拆分）</td></tr>
   <tr><td>合成图 80 / 500</td><td>有（代码）</td><td>3 号</td></tr>
   <tr><td>真实流程 N=21</td><td>有（手工编码）</td><td>3 号</td></tr>

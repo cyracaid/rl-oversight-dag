@@ -4,10 +4,21 @@
 data/
 data-raw/
 
+# ===== 结果表例外：合成基准的 CSV 必须入库（红线只针对真实数据） =====
+# 合成图、无参与者信息；缺表则数字无法核对。role2 自己用本地 .gitignore 白名单。
+!role3 improvement/outputs/**/*.csv
+!role4_controls/results/**/*.csv
+
 # ===== Python =====
 __pycache__/
 *.pyc
 *.pyo
+
+# ===== 凭据：绝不提交 =====
+.env
+.env.*
+*.key
+secrets/
 
 # ===== 系统文件 =====
 .DS_Store
@@ -34,3 +45,18 @@ triage_bench/outputs/*.jsonl
 # Local synthetic experiment artifacts; publish reports and hash receipts instead.
 /runs/proposal-gaps-*/
 /proposal-gaps-*.log
+
+# ===== Python packaging =====
+*.egg-info/
+build/
+dist/
+
+# ===== External case tables (fetched at run time, pinned by digest) =====
+claim_graph/.cache/
+
+# ===== v6 submission bundles (build artifacts, not source) =====
+# Rebuild with `python3 tools/make_v6_release.py`; upload the zip, do not commit it.
+/submission/
+/Team6_v6_repro*.zip
+/submission_rl_oversight_*.zip
+

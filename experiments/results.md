@@ -1,5 +1,10 @@
 # Empirical Results Summary (Final)
 
+> **Canonical numbers live elsewhere since 2026-11-24.** `role3 improvement/` (tag `role3-env-v3`) is the
+> frozen environment; `role2_규리/results/` holds the canonical measurements. This file is the earlier,
+> smaller replica: keep it for provenance, the real-data replays and the N=21 sleep DAG, and do not mix its
+> raw means with the other two lines. See `../CROSS_IMPLEMENTATION_VALIDATION.md`.
+
 > Code: `verify_clustering.py`, `spike_active_selection.py`, `rl_methods_compare.py`, `rl_cmdp_gnn.py`, `rl_final.py`
 > Figures: `results_bar.png`, `learning_curves.png`; table: `final_table.md`
 
@@ -133,7 +138,13 @@ Types and rates match the 75 corrections (order_error 0.35/node, then the others
 | no review | 2.12 |
 | random | 1.88 |
 | **conf threshold** | **0.50** |
-| hub (children) | 1.75 |
+| hub (children) | 1.88 |
+
+Hub equals random: degree-based selection carries no gain on this DAG (the
+earlier 1.75 came from an edge-counting bug, fixed 2026-11-23). Threshold is the
+only policy that separates: paired against random it gains 1.38 sink errors
+(95 % CI 0.12–2.63, t on 8 paired seeds), and one seed still ends at 3 errors, so
+the mean hides a real spread.
 
 **This is the application-value answer:** on the *actual* lab pipeline (not a synthetic 500-node graph), a calibrated confidence threshold nearly clears conclusion errors. The 500-node scale-free result says what to do when the evidence graph is large; this 21-node result says what to do on *our* data today.
 
@@ -160,3 +171,216 @@ Not done yet: evaluate the policy separately on consensus-verified vs single-ann
 - **Meaningful**: sink errors on a real sleep-research pipeline, not a toy classifier.
 - **Trustworthy**: 75 human corrections (27 consensus / 48 agree); never AI-stamped.
 - **Non-saturated**: even oracle conf leaves 0.72 (reviewer miss rate p_catch = 0.9) — room in review *quality*, not just scheduling.
+
+---
+
+## 12. Real-data replays (2026-11-23): the graph is smaller than the simulator assumed
+
+Two replays now use our own records instead of a simulator with copied type rates.
+Both are pilots on our own records (12a: 53 corrected rows / 36 participants; 12b: the
+full 13,990-row panel), not package-official output.
+
+### 12a. Within record: 75 human corrections
+
+`replay_manual_corrections.py` → `runs/replay-manual-corrections/results.json`,
+written up in `REPLAY_MANUAL_CORRECTIONS_INTERPRETATION.md`.
+
+53 of 75 rows have four complete timestamps (22 dropped); 36 participants; 14-node
+reduction of the 21-node DAG. Validation gate: our recomputed `bed_sleep_diff_h`,
+`sleep_awake_diff_h`, `awake_getup_diff_h` match the CSV's own columns in **159/159
+cells** (0.02 h tolerance). No error is sampled — node values come from the record,
+truth from `column_to_correct` + `correct_value`.
+
+| statistic | value |
+|---|---|
+| wrong nodes per record | 5.92 / 14 (42 %) |
+| sink errors before review | 1.53 / 4 |
+| sink errors, rows with exactly one source defect (n = 37) | **1.84 / 4** |
+
+Sink errors by budget (root-cause reviewer, mean of 30 seeds):
+
+| budget | random | threshold | structural | oracle |
+|---|---|---|---|---|
+| 1 | 0.90 | 0.42 | **0.19** | 0.14 |
+| 2 | 0.52 | 0.08 | 0.10 | 0.01 |
+| 8 | 0.01 | 0.00 | 0.00 | 0.00 |
+
+* Propagation is real and now measured on our data (1 source defect → 1.84 of 4 conclusions).
+* **Within a record there is almost no scheduling problem**: two reviews clear it, so the
+  budget of 8/21 is 4–8× the requirement.
+* Structure pays only at budget ≈ 1 (0.19 vs 0.42); it disappears at budget 2.
+* If the reviewer cannot trace root cause (local model), `leaf_first` wins at every budget
+  (b1 0.56 vs threshold 1.36): open the raw fields first.
+
+### 12b. Across records: does one bad night survive aggregation?
+
+`cross_record_replay.py` → `runs/cross-record-replay/results.json`,
+written up in `CROSS_RECORD_REPLAY_INTERPRETATION.md`.
+
+2,652 nights / 237 participants (196 with ≥ 10 nights, median 12); 4 conclusions per
+participant (short sleep, low efficiency, irregular midpoint, data quality).
+
+| corruption | C1 | C2 | C3 | C4* | QC flags it |
+|---|---|---|---|---|---|
+| visible (±12 h, order_error) | 0.2 % | 25.3 % | 0.6 % | 89.1 % | **99.8 %** |
+| silent (WASO→0) | 0.2 % | 0.5 % | 0.0 % | 0.0 % | 2.9 % |
+
+\* definitional: the corruption breaks the order rules by construction.
+
+Sink errors, budget 1 of ~12 nights: none 0.582, random 0.524, extreme-value 0.472,
+**QC rule 0.014**, oracle 0.000.
+
+* A one-line rule on the existing QC flags is within 0.014 of the oracle; anything
+  adaptive has to beat *that*, not random.
+* Systematic bias is the real risk: 25 % of a participant's nights corrupted →
+  80.7 % of participants change a conclusion; 50 % → 94.0 %.
+* Default population cuts do not discriminate in this cohort: 82.7 % / 79.1 % / 80.6 %
+  of participants already meet the short-sleep / low-efficiency / irregular cuts.
+
+**Consequence for the proposal.** Per-node review scheduling is not supported by our
+own data at either level. The defensible formulation is *block* review: given a
+participant's nights and a small budget, choose which contiguous block to open,
+because a defect that matters is shared. That experiment has now been run at pilot
+scale — §12d — and the short answer is that the **unit** (night vs block) is not the
+bottleneck: the **score** is. Block actions pay off only when the budget is smaller
+than the corrupted run and the score is a cross-night one.
+
+### 12c. Numbers that must not be reused
+
+* `order_error` = **57/75 = 76 %**, not 85.1 % (85.1 % = 57/67, 8 rows unlabeled).
+* REINFORCE 1.40 / PPO 1.60 / threshold 2.30 / structural 1.80 are **legacy seeds 1–20**.
+  On 200 held-out graphs: threshold 1.41, structural 1.45, **belief greedy 1.14**,
+  GNN+REINFORCE 1.56. Do not quote the legacy column as the method comparison.
+
+### 12d. Block review MDP: the unit is not the bottleneck, the score is
+
+`block_review_mdp.py` (11/11 tests) → `runs/block-review-mdp/`;
+full write-up and the bug that invalidated the first pass in `BLOCK_REVIEW_NOTE.md`.
+
+196 participants / 2,372 nights (median 12); one contiguous 4-night run corrupted;
+20 paired seeds (every policy sees the identical corrupted record); 178–188 usable
+records per cell. **Budget unit = nights read**, so a 3-night window costs 3.
+Reward = −(number of the 4 conclusions that disagree with the truth).
+
+| corruption | budget | none | night QC | night mid | block3 QC | block3 mid | oracle |
+|---|---|---|---|---|---|---|---|
+| visible ±12 h (57/75 real) | 2 | 1.73 | 0.20 | 1.06 | **0.15** | 1.35 | 0.16 |
+| | 4 | 1.73 | **0.00** | 1.06 | 0.00 | 1.08 | 0.00 |
+| | 6 | 1.73 | **0.00** | 0.54 | 0.01 | 0.59 | 0.00 |
+| silent 90 min offset (hypothetical) | 2 | 0.23 | 0.18 | 0.12 | 0.13 | **0.09** | 0.09 |
+| | 4 | 0.23 | 0.08 | 0.05 | 0.10 | 0.06 | 0.03 |
+| | 6 | 0.23 | 0.04 | **0.02** | 0.05 | 0.04 | 0.02 |
+| silent WASO→0 (2/75 real) | 4 | 0.05 | 0.03 | 0.03 | 0.04 | 0.03 | 0.01 |
+| | 6 | 0.05 | **0.02** | 0.02 | 0.02 | 0.02 | 0.01 |
+
+\* At a 2-night budget a "block3" policy can only afford a 2-night window, so the
+budget-2 block rows are really block2. Everywhere else the window is 3 nights.
+
+Paired deltas vs night QC (bootstrap over 20 seeds, 95 % CI):
+
+* visible, budget 2: block3 QC **−0.050 [−0.08, −0.03]**; budget 4: +0.002 [0.00, 0.00].
+* silent 90 min, budget 2: block3 mid **−0.050 [−0.06, −0.04]**; budget 4: +0.016.
+* WASO→0: every delta inside ±0.005.
+
+Reading:
+
+1. **Visible defects (the real 76 %):** one line on the existing QC flags is already
+   at the oracle. A contiguous window of the affordable length buys 5 points of sink
+   errors at budget 2 (0.15 vs 0.20, oracle 0.16) and nothing from budget 4 on,
+   where both are 0.00.
+2. **Silent, consequence-bearing defects:** at budget 2 the block + cross-night score
+   is *exactly* the oracle (0.09) where per-night QC gets 0.18. But at budget 4 the
+   per-night mid policy overtakes it (0.05 vs 0.06) and at 6 it ties the oracle.
+   The advantage is a **budget < run-length** effect, not a structural one.
+3. **Silent, no-consequence defects:** every policy lands in 0.02–0.05 and even the
+   oracle only reaches 0.01. Nothing to schedule — that defect has to be fixed at
+   capture time.
+4. **Cost unit matters more than the action unit:** if an "attempt" (opening the
+   record) reveals 3 adjacent nights, block3 QC reaches 99.5 % clean at 2 attempts vs
+   86.6 % for night QC (`results_attempts.json`). That is the assumption doing the
+   work, so it is reported as a sensitivity analysis, never as a finding.
+
+**Correction-log check.** Do real corrections cluster? `correction_clustering.py`:
+1 adjacent corrected-night pair vs 0.97 expected if scattered — but only 13 corrected
+nights of the 12 multi-night records fall inside the export's day window, so the test
+has no power. It neither supports nor refutes the block hypothesis.
+
+**Verdict.** Neither "node" nor "block" is the right headline. The review scheduler
+needs a **cross-night consistency score**; once it has one, the action unit is a free
+parameter that only matters when the budget is below the run length. This is the same
+conclusion as §7 (the confidence signal is the bottleneck), reached from different data.
+
+### 12e. What no scheduler can fix: the capture side
+
+`capture_checks.py` (6/6 tests) → `runs/capture-checks/results.json`; write-up in
+`CAPTURE_CHECKS_INTERPRETATION.md`. 196 participants / 2,372 nights.
+
+| defect class | prevalence | where it can be fixed |
+|---|---|---|
+| WASO = 0 on every night | 7 records, 3.6 % (82 nights) | intake; suppress C2, do not review |
+| WASO = 0 on ≥ 50 % of nights | 81 records, 41.3 % | analysis; report the zero share |
+| nights reporting WASO = 0 | 933 nights, 39.3 % | — |
+| ≥ 3 consecutive WASO = 0 nights | 88 records, 44.9 % vs **69.3 expected under a permutation null** | re-prompt, after the null |
+| one ±12 h shift repairs an order-breaking night | 20 records, 10.2 % (21 nights) | validation rule (the `order_error` family) |
+| coverage (nights / span) | median 91.7 %, 21.4 % of records below 0.8 | report the denominator |
+
+Reading: three of the four defect classes are cheaper to fix *outside* the
+scheduler, and one of them (missing WASO) is impossible to fix inside it. The
+44.9 % run figure looks alarming and is not: with WASO zero on 39 % of nights, a
+3-night run happens 35.4 % of the time by chance. The excess is ~18 records out of
+196, so any rule that fires on a 3-night zero run is wrong about two thirds of the
+time unless it carries its null.
+
+This is the concrete form of the §12d sentence. The reviewable population is the
+residual, not the bulk of the errors.
+
+### 12f. The cross-night score is learnable
+
+`learned_window_scorer.py` (8/8 tests) → `runs/learned-window-scorer/results.json`;
+full write-up in `LEARNED_WINDOW_SCORER_INTERPRETATION.md`. 118 train / 78
+held-out participants, 11 observable window features, logistic regression.
+
+| corruption | budget | night QC | hand-crafted shift score | learned | pooled (one score) |
+|---|---|---|---|---|---|
+| visible ±12 h | 2 | 0.180 | 1.354 | 0.214 | 0.170 |
+| | 4 | 0.000 | 1.054 | 0.005 | 0.009 |
+| silent WASO→0 | 2 | 0.039 | 0.034 | **0.014** | 0.015 |
+| | 4 | 0.032 | 0.033 | **0.013** | 0.013 |
+| silent 90 min shift | 2 | 0.162 | **0.071** | 0.083 | 0.091 |
+| | 4 | 0.056 | 0.043 | **0.041** | 0.058 |
+
+Held-out AUC 0.991 / 0.816 / 0.840 per family, 0.981 / 0.749 / 0.720 for the
+single pooled model. Paired deltas vs night QC at budget 2: WASO −0.025
+[−0.027, −0.023], shift −0.079 [−0.096, −0.062], visible +0.034 [−0.006, +0.077].
+
+Reading: on the visible family the learned scorer reconstructs the QC flags and
+adds nothing — the useful null. On the silent families it beats the per-night rule
+by 1.5–2.9×, and one pooled score with no family label keeps most of that gain.
+The hand-crafted formula was a good guess at `mid_dev`; the learned model finds
+the same feature plus the ones the guess omitted (`waso_zero_frac`). The greedy
+oracle is a reference point, not a bound: on the WASO family the learned policy
+beats it, because it ignores the two-night evidence requirement.
+
+
+## 13. Credit assignment: one training result, one deployment null (not one withdrawal)
+
+Earlier revisions of this file said credit assignment had been "withdrawn". That was too coarse, and the
+Role 2 experiments now separate the two claims:
+
+| Claim | Evidence | Verdict |
+|---|---|---|
+| Per-review reward allocation improves the trained model | `role2_규리/results/credit-v1/`: 4.549 → 2.926 errors, −1.623 [−2.136, −1.033], same direction in 5/5 training seeds | **supported** |
+| The improved model beats the simple rule in the field | Same study, held-out 200 graphs: model 2.945 vs two-step rule 2.765, rule ahead by 0.180 [0.021, 0.377] | **contradicted** |
+
+Both statements are true at once. The training change works; the learned policy still loses to a deterministic
+two-step rule. Any slide that says only one of them is wrong.
+
+Adjacent nulls from the same line, which belong in the same paragraph:
+
+* Two-step planning vs one-step mixture: +0.035 [−0.025, +0.100] — not supported
+  (`role2_규리/results/planning-v1/`).
+* Residual GNN on top of `marginal`: +0.022 [−0.018, +0.072] — not supported
+  (`role2_규리/results/residual-v1/`).
+* Two nights per participant on the public KAIST diaries: +0.000014 [−0.0014, +0.0012] vs the existing QC rule
+  — not supported (`role2_규리/results/sleep-v1/`).
+

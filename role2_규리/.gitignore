@@ -1,0 +1,20 @@
+/runs/
+/results/**/*.partial
+# Paired outcomes from the synthetic Spike experiment.
+!/results/confidence-v1/episodes.csv
+!/results/confirm-v1/episodes.csv
+!/results/confirm-10x/episodes.csv
+!/results/corruption-v1/episodes.csv
+!/results/verify-v1/episodes.csv
+!/results/shrink-v1/episodes.csv
+!/results/scope-v1/episodes.csv
+!/results/scope-robust-v1/episodes.csv
+!/results/scope-within-v1/episodes.csv
+!/results/feedback-v1/episodes.csv
+!/results/residual-v1/eval/episodes.csv
+!/results/planning-v1/episodes.csv
+!/results/planning-v1/trace.csv
+!/results/partial-v1/episodes.csv
+!/results/credit-v1/seed-*/episodes.csv
+!/results/credit-v1/confirmation/episodes.csv
+!/results/credit-v1/curves.csv

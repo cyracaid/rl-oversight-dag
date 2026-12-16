@@ -5,11 +5,13 @@ layout: default
 
 # 팀 분담 — 누가 무엇을 맡는가
 
-<p><b>언어:</b> <a href="https://cyracaid.github.io/rl-oversight-dag/TEAM_CLAIMS_EN.html">English</a> · <b>한국어</b> · <a href="https://cyracaid.github.io/rl-oversight-dag/TEAM_CLAIMS_CN.html">中文</a></p>
+<p><b>언어:</b> <b>한국어</b> · <a href="https://cyracaid.github.io/rl-oversight-dag/TEAM_CLAIMS_EN.html">English</a> · <a href="https://cyracaid.github.io/rl-oversight-dag/TEAM_CLAIMS_CN.html">中文</a></p>
+
+**수면 데이터 바로가기:** [한국어 인계 안내](schema/TEAM_HANDOFF_KO.md) · [39개 필드·자료형](schema/SLEEP_SCHEMA_KO.md) · [헤더만 있는 CSV](schema/sleep_headers.csv).
 
 > 5명 · 두 트랙 · **11/23** 발표
 > 한 문장: 우리는 **사람이 어디를 먼저 봐야 하는지** 연구한다 — AI 결과가 서로 의존하는 체인에서.
-> 첫 실제 데이터: 수면 일기(Maia ten Brink, Stanford). 두 번째 목표: SciForge(Zhangyang Gao, Shanghai AI Lab).
+> 첫 실제 데이터: 수면 일기(연구실 협력자, 한 대학). 두 번째 목표: SciForge(Zhangyang Gao, Shanghai AI Lab).
 
 ---
 
@@ -89,9 +91,15 @@ layout: default
 ### 2번 — 실험과 "왜"
 **목적:** 논문이 보고할 비교를 돌리고, 격차를 설명하는 문단을 쓴다.
 
-**왜:** 논문의 주장은 부정적이다. 그래서 두 가지에만 달려 있다: 비교가 공정한가, 설명이 정직한가. 이 줄이 그 일이다.
+**상태 2026-11-24:** 둘 다 끝났고 비교도 닫혔다. 규칙이 이기고, 계산량을 늘려도 바뀌지 않는다
+(`CROSS_IMPLEMENTATION_VALIDATION.md`). 이 줄의 산출물은 이제 `EVIDENCE_CHAIN_DESIGN.md` §8의 신뢰 사슬이다.
+사전 등록한 다섯 단계이고, 그중 둘은 스스로 선언한 실패다. 이 줄이 할 수 있는 문장:
+*검토 16회 예산에서 정책은 자기 신뢰도 점수를 쓸 수 있는지 추정하고, 쓸 수 없을 때 안전하게 행동한다.*
 
-**이번 주:** 홀드아웃에서 표준 비교를 다시 돌린다.
+**왜:** 이 줄이 받치는 주장은 부정적이다 — 학습 스케줄러가 이기지 못한다 — 그래서 두 가지에만 달려 있다:
+비교가 공정한가, 설명이 정직한가. 이 줄이 그 일이다.
+
+**이번 주:** 홀드아웃에서 표준 비교를 다시 돌린다 — 완료했고 닫혔다. 이 줄에서 아직 열린 것은 2번이 아닌 사람의 재실행이다.
 
 **무엇을 어떤 순서로:**
 1. 보고할 변형을 고정한다: 신뢰도 임계값, 구조적 그리디, belief greedy, GNN static, GNN observed. 이번 주에는 새 변형 없음.
@@ -257,6 +265,7 @@ POST /suggest/review-order
 | "직접 선례 없음" — 다시 검색 | 5번 |
 | 인용 논문 전문 | 5번 |
 | GNN vs belief greedy, 모델이 틀렸을 때의 belief greedy | 2번 |
+| 신뢰 사슬: 게이트 경계, `verify` 실패, `shrink`, `scope`, 경계, `p_catch` | 2번 |
 | GNN + PPO 수렴 | 2번 |
 | 이중 critic CMDP | 2번 |
 | SciForge에 신뢰도 필드가 있는지, 그래프 크기 | 5번 |
@@ -294,7 +303,7 @@ POST /suggest/review-order
 
 | 데이터 | 있나 | 누가 만지나 |
 |---|---|---|
-| 수면 일기 13,990행 / 237명 | 있음(Maia, 1년) | 5번(집계), 3번(N=21 그래프) |
+| 수면 일기 13,990행 / 237명 | 있음(연구실 협력자, 1년) | 5번(집계), 3번(N=21 그래프) |
 | 교정 75건(76% `order_error`, 27 합의 / 48 동의) | 있음 | 5번(동기), 4번(분리) |
 | 합성 그래프 80 / 500 | 있음(코드) | 3번 |
 | 실제 파이프라인 N=21 | 있음(수작업 인코딩) | 3번 |

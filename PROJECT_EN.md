@@ -7,8 +7,10 @@ layout: default
 
 <p><b>Language:</b> <b>English</b> · <a href="https://cyracaid.github.io/rl-oversight-dag/PROJECT_KO.html">한국어</a> · <a href="https://cyracaid.github.io/rl-oversight-dag/PROJECT_CN.html">中文</a></p>
 
-> STA3145 Reinforcement Learning · Group project · Deepened 2026-11-09
-> Sleep data: one year of collaboration with Maia ten Brink (Stanford Psychophysiology Lab)
+<p><b>Short version:</b> the paper — <a href="https://cyracaid.github.io/rl-oversight-dag/PAPER_DRAFT.html">The Signal, Not the Scheduler</a>. This narrative is the long way round to the same three results (§7c maps one to the other).</p>
+
+> STA3145 Reinforcement Learning · Group project · Deepened 2026-11-09 · paper added 2026-11-25
+> Sleep data: one year of collaboration with a university sleep-research lab
 > Application: SciForge, developed by Zhangyang Gao (AI4Science, Shanghai AI Lab)
 > Repo: https://github.com/cyracaid/rl-oversight-dag
 
@@ -23,6 +25,9 @@ layout: default
 1. **From bandit to MDP.** V1 decided pass-or-review per item. That flattens the graph: a calibrated threshold (2.81) beat tabular Q-learning (3.38). Now the agent picks the next node of a dependency graph; a review changes what happens downstream.
 2. **From a proxy dataset to our own data + a synthetic graph.** Real corrections (75 rows) motivate the problem; the main experiments use a synthetic graph.
 3. **From a plan to results, then to an upgrade and an honest negative.** We have numbers, controls, a reported failure, a method upgrade whose single-run win does not survive multi-seed (see §8), and an ablation that locates the remaining error in the confidence signal.
+4. **From a pile of results to a paper.** The three findings now exist as a three-language paper with a frozen
+   claim ladder (`PROJECT_POSITIONING.md` §4), four generated figures, and tests that fail when the prose drifts
+   from an artifact (§7c).
 
 ## 2. Topic
 Under a limited review budget, learn which node of a dependency graph to review first.
@@ -176,6 +181,64 @@ Figures: `experiments/results_bar.png`, `experiments/learning_curves.png`, `expe
 
 Learning curves are real training logs (`rl_gnn_multiseed.py`, `rl_methods_compare.py`), plotted by `rl_final.py`. An earlier version of this figure was a hand-drawn placeholder.
 
+## 7b. The trust chain (2026-11-24) — what replaced the negative
+
+The tables above answer "which scheduler". They also close that question: the rule wins and more compute does
+not change it. The question that produced a usable result is different — **which signal should be trusted, and
+what should the policy do when it cannot be trusted.** Five steps, each frozen in a `PREREGISTER_*.md` before
+its first seed, each on a graph block no earlier run had used, each judged by code rather than by eye:
+
+| Step | Question | Fresh graphs | Frozen verdict | Main paired result (policy − trusting; positive = more errors) |
+|---|---|---|---|---|
+| global gate | is the whole score vector corrupted? | 3000–3199 | boundary measured | harmless −1: fires 195/200, +1.82; masked +3: 0/200, +3.21 |
+| gate repair (`verify`) | if so, can the ranking be restored? | 3200–3399 | **failure** | −1 loss removed (−0.015), but 5 of 13 fired cells worse than trusting |
+| per-node (`shrink`) | which node moved? | 3400–3599 | success | +0.105 on −1; **−0.370 where errors are masked**; +0.45/+0.72 on a harmless global +2/+3 |
+| per-graph (`scope`) | did the whole graph move, and by how much? | 3600–3799 | success | +0.005 at +3 (per-node +0.81); 112-cell mean 1.303 → 1.203; −4 returns to the clean oracle (0.94 vs 3.86) |
+| boundary | where does the graph model stop? | 3800–3899 | **partial success** | off-grid δ holds (mean \|δ error\| 0.174, 12/12 cells beat per-node); two δ collapse (−0.016 vs per-node, trust 2.15 / per-node 1.89 / per-graph 1.87) |
+
+Two of the five are self-declared failures and stay in the table. The gate result is the one that forced the
+reframe: a binary "trust / discard" decision is wrong in both directions, so the decision variable had to move
+down to the node and then up to the graph. The per-graph model's own boundary was then measured without
+refitting anything: it survives a δ that is not on its grid, and it does not survive two simultaneous δ.
+
+Finally, every run above held the reviewer hit rate at 0.9. Re-running at 0.60 / 0.75 / 0.90 / 1.00
+(`PREREGISTER_P_CATCH.md`, seeds 4000–4199) kept the direction — the rule beats confidence ordering in all four
+cells, +0.255 to +0.530, every interval excluding zero — and **inverted** the pre-registered size prediction:
+the lead is largest when reviewers are most reliable.
+
+## 7c. The paper (2026-11-25) — three results, one pipeline
+
+The sections above answer "which scheduler". The paper turns that answer into claims the repository can police,
+and it states them once per stage instead of reading one number three ways:
+
+| Stage | Claim | Paper | Artifact the figure reads |
+|---|---|---|---|
+| structure | a learned policy does not beat the best one-line rule, and the deficit grows with graph size | §4.1, Fig. 2 | `outputs/v3-learned/learned_vs_marginal.json` |
+| delivery | the queue has a provable ceiling, and what is missing is a detector problem, not an allocation problem | §7.7, Fig. 3 | `triage_bench/outputs/ceiling.json` |
+| signal | the published flag ranks consequences, not causes | §7.8, Fig. 4 | `runs/real-confidence-ranking/results.json` |
+
+<img src="figures/fig4_where_the_results_sit.png" alt="Pipeline schematic: the paper's three results sit on three stages of one pipeline">
+
+*Figure 1 of the paper. The three results are stages of one pipeline, not three views of one stage.*
+
+**What it does not claim.** "RL reduces human review by X %" appears nowhere; it came from legacy seeds
+1–20, and `RETIRED_NUMBERS.md` lists it with every other retired value. The paper does not claim a deployed
+saving either: the sleep corrections are replayed, not rerun with a policy in the loop. The mechanism in §4.1
+— that multi-hop propagation has to be re-derived from terminal reward — is stated as a hypothesis this data
+does not separate from alternatives.
+
+**Why the numbers stay put.** `experiments/test_published_numbers.py` (19 checks) fails when the prose and its
+artifact disagree, `experiments/test_figures.py` (6 checks) re-derives every plotted value from the committed
+JSON/CSV, `experiments/test_retired_numbers.py` (3 checks) fails if a superseded value returns to any tracked
+markdown file, and `experiments/test_landing_pages.py` (4 checks) keeps the three language pages carrying the
+same numbers, each linking its own draft. The three drafts are held to the same numbers: 630 numeric tokens
+each.
+
+Read it: [English](https://cyracaid.github.io/rl-oversight-dag/PAPER_DRAFT.html) ·
+[한국어](https://cyracaid.github.io/rl-oversight-dag/PAPER_DRAFT_KO.html) ·
+[中文](https://cyracaid.github.io/rl-oversight-dag/PAPER_DRAFT_CN.html). The claim ladder it obeys is
+`PROJECT_POSITIONING.md` §4.
+
 ## 8. Ablation: the confidence signal is the bottleneck
 
 GNN + REINFORCE under three confidence conditions (3 seeds × 12k episodes):
@@ -246,7 +309,7 @@ Encoded from splsleep SCHEMA (`real_pipeline_graph.py`): raw diary leaves → pa
 | no review | 2.12 |
 | random | 1.88 |
 | **conf threshold** | **0.50** |
-| hub | 1.75 |
+| hub | 1.88 |
 
 ![Real sleep-pipeline DAG](experiments/real_pipeline.png)
 
@@ -312,12 +375,16 @@ HealthBench is the closest *evaluation-philosophy* precedent, not a scheduling p
 3. "No direct precedent" — search again; phrase as "we did not find one."
 4. Full texts of cited papers (we read abstracts only).
 5. Whether BestReject in arXiv:2409.20489 equals our calibrated threshold (claim dropped as unverified).
-6. Belief greedy assumes the confidence model and edge probabilities are known exactly; test it under misspecification.
+6. Belief greedy assumes the confidence model and edge probabilities are known exactly; test it under misspecification. **Half closed (2026-11-24):** the gate, per-node, per-graph and boundary steps in §7b are exactly that test, frozen in advance and run on fresh blocks. The scheduling conclusion survives (the rule still wins), and the two-way gate failure is why the contribution moved to signal trust. What is still open is misspecification of the edge model, not of the confidence model.
 7. GNN vs belief greedy on held-out graphs (done: GNN worse by 0.42 ± 0.15); a stronger learner (deeper GNN, per-step credit) is untested.
 8. GNN + PPO convergence.
 9. Dual-critic CMDP.
 10. SciForge: confidence field on nodes; real graph size / edge types.
 11. Consensus / Hard split of the 75 corrections (27 / 48) — labels exist, evaluation not run.
+12. **Paper numbers are guarded, not re-read.** 19 checks tie each published number to an artifact, 6 tie each
+    figure to its JSON, 3 keep retired values out, and 4 keep the three language landing pages at parity with
+    the English draft; all four run on a clean clone. What still has no second pair of eyes is the
+    interpretation, not the arithmetic.
 
 ## 13. Roles and timeline
 
