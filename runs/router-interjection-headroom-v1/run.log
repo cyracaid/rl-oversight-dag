@@ -1,0 +1,170 @@
+== integrity gate
+drift_owner  none/R0/notime         th=0.50 sink=2.730 used=6.49 prec=0.78
+drift_owner  none/R0/time           th=0.40 sink=2.598 used=6.46 prec=0.79
+drift_owner  owner/R1/notime        th=0.55 sink=2.776 used=6.57 prec=0.76
+drift_owner  history/R1/notime      th=0.50 sink=2.728 used=6.47 prec=0.79
+drift_owner  history/R1/time        th=0.45 sink=2.586 used=6.25 prec=0.80
+owner_only   none/R0/notime         th=0.40 sink=2.018 used=6.53 prec=0.73
+owner_only   none/R0/time           th=0.40 sink=1.948 used=6.11 prec=0.77
+owner_only   owner/R1/notime        th=0.45 sink=2.058 used=6.61 prec=0.71
+owner_only   history/R1/notime      th=0.50 sink=2.040 used=6.12 prec=0.77
+owner_only   history/R1/time        th=0.25 sink=1.942 used=6.75 prec=0.72
+independent  none/R0/notime         th=0.45 sink=1.576 used=6.09 prec=0.73
+independent  none/R0/time           th=0.30 sink=1.480 used=6.35 prec=0.72
+independent  owner/R1/notime        th=0.55 sink=1.632 used=5.99 prec=0.72
+independent  history/R1/notime      th=0.40 sink=1.572 used=6.27 prec=0.72
+independent  history/R1/time        th=0.25 sink=1.496 used=6.56 prec=0.71
+gate passed: 5 policies x 3 settings reproduce the confirmation run
+
+== drift_owner
+drift_owner  none/R1/notime         th=0.50 sink=2.728 used=6.49 prec=0.78
+drift_owner  none/R2/notime         th=0.50 sink=2.730 used=6.49 prec=0.78
+drift_owner  owner/R0/notime        th=0.55 sink=2.738 used=6.51 prec=0.77
+drift_owner  owner/R2/notime        th=0.55 sink=2.776 used=6.57 prec=0.76
+drift_owner  history/R0/notime      th=0.50 sink=2.730 used=6.47 prec=0.79
+drift_owner  history/R2/notime      th=0.50 sink=2.730 used=6.47 prec=0.79
+drift_owner  none/R1/time           th=0.40 sink=2.594 used=6.46 prec=0.79
+drift_owner  none/R2/time           th=0.40 sink=2.598 used=6.46 prec=0.79
+drift_owner  owner/R0/time          th=0.45 sink=2.574 used=6.40 prec=0.78
+drift_owner  owner/R1/time          th=0.45 sink=2.588 used=6.49 prec=0.77
+drift_owner  owner/R2/time          th=0.45 sink=2.588 used=6.49 prec=0.77
+drift_owner  history/R0/time        th=0.45 sink=2.590 used=6.25 prec=0.80
+drift_owner  history/R2/time        th=0.45 sink=2.590 used=6.25 prec=0.80
+drift_owner  oracle_belief/time     th=0.45 sink=2.012 used=6.51 prec=0.90
+  L0           2.598
+  L1           2.012
+  L2           1.328
+  L2_noslot    0.588
+  L2_nobudget  1.320
+  G_total      +1.270 [+1.164, +1.380]
+  G_belief     +0.586 [+0.504, +0.668]
+  G_decision   +0.684 [+0.594, +0.778]
+  slot_value   +0.740 [+0.656, +0.828]
+  budget_value +0.008 [+0.002, +0.016]
+  -- contrasts, time off
+  C1           -0.002 [-0.006, +0.000]
+  C2           +0.000 [+0.000, +0.000]
+  C3@R0        +0.008 [-0.044, +0.066]
+  C3@R1        +0.048 [-0.010, +0.106]
+  C3@R2        +0.046 [-0.012, +0.104]
+  C4@R0        +0.000 [-0.044, +0.046]
+  C4@R1        +0.000 [-0.044, +0.046]
+  C4@R2        +0.000 [-0.044, +0.046]
+  H5_as_run    +0.046 [-0.012, +0.104]
+  H3_as_run    -0.002 [-0.046, +0.046]
+  -- contrasts, time on
+  C1           -0.004 [-0.012, +0.000]
+  C2           +0.000 [+0.000, +0.000]
+  C3@R0        -0.024 [-0.082, +0.034]
+  C3@R1        -0.006 [-0.070, +0.056]
+  C3@R2        -0.010 [-0.072, +0.052]
+  C4@R0        -0.008 [-0.062, +0.046]
+  C4@R1        -0.008 [-0.062, +0.046]
+  C4@R2        -0.008 [-0.062, +0.046]
+  H5_as_run    -0.010 [-0.072, +0.052]
+  H3_as_run    -0.012 [-0.066, +0.042]
+
+== owner_only
+owner_only   none/R1/notime         th=0.40 sink=2.018 used=6.53 prec=0.73
+owner_only   none/R2/notime         th=0.40 sink=2.018 used=6.53 prec=0.73
+owner_only   owner/R0/notime        th=0.45 sink=2.044 used=6.54 prec=0.72
+owner_only   owner/R2/notime        th=0.45 sink=2.058 used=6.61 prec=0.71
+owner_only   history/R0/notime      th=0.50 sink=2.040 used=6.12 prec=0.77
+owner_only   history/R2/notime      th=0.50 sink=2.040 used=6.12 prec=0.77
+owner_only   none/R1/time           th=0.40 sink=1.948 used=6.11 prec=0.77
+owner_only   none/R2/time           th=0.40 sink=1.948 used=6.11 prec=0.77
+owner_only   owner/R0/time          th=0.35 sink=1.940 used=6.50 prec=0.73
+owner_only   owner/R1/time          th=0.35 sink=1.980 used=6.56 prec=0.71
+owner_only   owner/R2/time          th=0.35 sink=1.980 used=6.56 prec=0.71
+owner_only   history/R0/time        th=0.25 sink=1.942 used=6.75 prec=0.72
+owner_only   history/R2/time        th=0.25 sink=1.942 used=6.75 prec=0.72
+owner_only   oracle_belief/time     th=0.40 sink=1.356 used=6.02 prec=0.90
+  L0           1.948
+  L1           1.356
+  L2           0.880
+  L2_noslot    0.368
+  L2_nobudget  0.868
+  G_total      +1.068 [+0.964, +1.174]
+  G_belief     +0.592 [+0.504, +0.678]
+  G_decision   +0.476 [+0.402, +0.556]
+  slot_value   +0.512 [+0.440, +0.586]
+  budget_value +0.012 [+0.002, +0.026]
+  -- contrasts, time off
+  C1           +0.000 [+0.000, +0.000]
+  C2           +0.000 [+0.000, +0.000]
+  C3@R0        +0.026 [-0.026, +0.078]
+  C3@R1        +0.040 [-0.016, +0.094]
+  C3@R2        +0.040 [-0.016, +0.094]
+  C4@R0        +0.022 [-0.030, +0.074]
+  C4@R1        +0.022 [-0.030, +0.074]
+  C4@R2        +0.022 [-0.030, +0.074]
+  H5_as_run    +0.040 [-0.016, +0.094]
+  H3_as_run    +0.022 [-0.030, +0.074]
+  -- contrasts, time on
+  C1           +0.000 [+0.000, +0.000]
+  C2           +0.000 [+0.000, +0.000]
+  C3@R0        -0.008 [-0.058, +0.042]
+  C3@R1        +0.032 [-0.022, +0.084]
+  C3@R2        +0.032 [-0.022, +0.084]
+  C4@R0        -0.006 [-0.070, +0.056]
+  C4@R1        -0.006 [-0.070, +0.056]
+  C4@R2        -0.006 [-0.070, +0.056]
+  H5_as_run    +0.032 [-0.022, +0.084]
+  H3_as_run    -0.006 [-0.070, +0.056]
+
+== independent
+independent  none/R1/notime         th=0.45 sink=1.576 used=6.09 prec=0.73
+independent  none/R2/notime         th=0.45 sink=1.576 used=6.09 prec=0.73
+independent  owner/R0/notime        th=0.45 sink=1.600 used=6.33 prec=0.70
+independent  owner/R2/notime        th=0.55 sink=1.632 used=5.99 prec=0.72
+independent  history/R0/notime      th=0.40 sink=1.572 used=6.27 prec=0.72
+independent  history/R2/notime      th=0.40 sink=1.572 used=6.27 prec=0.72
+independent  none/R1/time           th=0.30 sink=1.480 used=6.35 prec=0.72
+independent  none/R2/time           th=0.30 sink=1.480 used=6.35 prec=0.72
+independent  owner/R0/time          th=0.30 sink=1.540 used=6.58 prec=0.68
+independent  owner/R1/time          th=0.35 sink=1.534 used=6.39 prec=0.69
+independent  owner/R2/time          th=0.35 sink=1.534 used=6.39 prec=0.69
+independent  history/R0/time        th=0.25 sink=1.496 used=6.56 prec=0.71
+independent  history/R2/time        th=0.25 sink=1.496 used=6.56 prec=0.71
+independent  oracle_belief/time     th=0.35 sink=0.962 used=5.75 prec=0.90
+  L0           1.480
+  L1           0.962
+  L2           0.658
+  L2_noslot    0.296
+  L2_nobudget  0.654
+  G_total      +0.822 [+0.730, +0.918]
+  G_belief     +0.518 [+0.444, +0.594]
+  G_decision   +0.304 [+0.246, +0.368]
+  slot_value   +0.362 [+0.302, +0.424]
+  budget_value +0.004 [+0.000, +0.010]
+  -- contrasts, time off
+  C1           +0.000 [+0.000, +0.000]
+  C2           +0.000 [+0.000, +0.000]
+  C3@R0        +0.024 [-0.020, +0.066]
+  C3@R1        +0.056 [+0.008, +0.102]
+  C3@R2        +0.056 [+0.008, +0.102]
+  C4@R0        -0.004 [-0.048, +0.040]
+  C4@R1        -0.004 [-0.048, +0.040]
+  C4@R2        -0.004 [-0.048, +0.040]
+  H5_as_run    +0.056 [+0.008, +0.102]
+  H3_as_run    -0.004 [-0.048, +0.040]
+  -- contrasts, time on
+  C1           +0.000 [+0.000, +0.000]
+  C2           +0.000 [+0.000, +0.000]
+  C3@R0        +0.060 [+0.020, +0.100]
+  C3@R1        +0.054 [+0.010, +0.100]
+  C3@R2        +0.054 [+0.010, +0.100]
+  C4@R0        +0.016 [-0.028, +0.058]
+  C4@R1        +0.016 [-0.028, +0.058]
+  C4@R2        +0.016 [-0.028, +0.058]
+  H5_as_run    +0.054 [+0.010, +0.100]
+  H3_as_run    +0.016 [-0.028, +0.058]
+
+== fixed rules
+A1_stop_all_new_policies: not fired
+A2_drop_rollout_and_learned: not fired
+A3_demote_belief_completion: not fired
+owner_harm_is_rescoring_artifact: {'drift_owner': False, 'owner_only': False, 'independent': False}
+signal_may_help_once_rescoring_is_right: {'drift_owner': False, 'owner_only': False, 'independent': False}
+side_effect_negligible: True
+programs not proven optimal: 0
