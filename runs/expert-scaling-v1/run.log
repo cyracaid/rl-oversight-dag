@@ -1,0 +1,18 @@
+gate: 1800 benchmark episodes reproduce the frozen v3 file; generators match
+gate: graph_scale seeds 1-5 reproduce scale500_table.md; instrumented belief loop agrees
+protocol commit 56fce10580b89efad3367250958bf49d90baaf3c; 8 worker(s)
+collecting 3000 graphs x 7 policies
+  size 2000: done, 14233s elapsed
+  size 1000: done, 15202s elapsed
+  size 500: done, 15479s elapsed
+  size 200: done, 15510s elapsed
+  size 100: done, 15519s elapsed
+hard checks passed: {'endpoint_mismatches': 0, 'monotone_violations': 0, 'prefix_and_trace_comparisons': 600, 'episodes': 21000}
+  ba: scaling law, confidence = proportional; scaling law, marginal = sublinear; amplification = reduces the budget; amplification with size = changes with size; fixed budget = falls with size; gain shrinks with budget = shrinks with budget; replication = replicates
+  er: scaling law, confidence = not determined; scaling law, marginal = proportional; amplification = reduces the budget; amplification with size = changes with size; fixed budget = falls with size; gain shrinks with budget = shrinks with budget; replication = replicates
+  modular: scaling law, confidence = not determined; scaling law, marginal = not determined; amplification = not determined; amplification with size = constant factor within resolution; fixed budget = falls with size; gain shrinks with budget = shrinks with budget; replication = replicates
+  all families: scaling law, confidence = families disagree; scaling law, marginal = families disagree; amplification = families disagree; amplification with size = families disagree; fixed budget = falls with size; gain shrinks with budget = shrinks with budget; replication = replicates
+  part C ba: threshold - belief = +3.54, not supported
+  part C er: threshold - belief = -1.74, not supported
+  part C modular: threshold - belief = -2.64, not supported
+finished in 15630s
