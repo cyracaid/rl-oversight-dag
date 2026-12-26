@@ -98,15 +98,15 @@ This is the "trade-off engineering victory" the talk should land on: we did not 
 
 ## 8b. Scaled experiments: N=500, three graph families
 
-Intervention model P(X_v=0 | X_u=0) = 1 − e^(−λw), Zipf types, budget 50 (10%), 5 seeds (`graph_scale.py`, `scale500.png`):
+Intervention model P(X_v=0 | X_u=0) = 1 − e^(−λw), Zipf types, budget 50 (10%), 200 seeds 1001–1200 (`graph_scale.py`; `../runs/expert-scaling-v1/results.json`, `part_c`). The 5-seed table that stood here is retired (`../RETIRED_NUMBERS.md`); `scale500_table.md` and `scale500.png` still show it:
 
-| family | no review | random | threshold | hub | **belief greedy** | oracle greedy |
+| family | no review | random | threshold | hub | belief greedy | oracle greedy |
 |---|---|---|---|---|---|---|
-| modular (10×50) | 24.0 | 22.6 | 9.2 | 21.0 | **8.4** | 2.0 |
-| scale-free (BA) | 80.6 | 78.2 | 37.6 | 29.2 | **12.8** | 3.6 |
-| sparse (ER) | 42.6 | 42.0 | 21.4 | 34.0 | **19.2** | 7.8 |
+| modular (10×50) | 35.280 | 32.755 | 10.160 | 27.520 | 12.800 | 4.140 |
+| scale-free (BA) | 82.955 | 77.685 | 29.775 | 40.495 | 26.240 | 13.440 |
+| sparse (ER) | 44.080 | 42.685 | 21.655 | 38.980 | 23.395 | 10.090 |
 
-Every policy replays the same catch stream (`scale500_table.md`). Belief greedy cuts scale-free errors 81→13 (84%; threshold 53%); on modular/ER it is only slightly better than the threshold. Oracle greedy reads the true error state — a ceiling, not a policy; the old "95% down" was this. Random ≈ no review. Conf threshold unstable on scale-free (6–76). **These numbers are heuristics, not RL.**
+Every policy replays the same catch stream. Paired difference, threshold minus belief greedy (positive favours belief greedy): scale-free +3.535 [-1.901, 9.560], sparse -1.740 [-2.925, -0.585], modular -2.640 [-3.460, -1.905]. Belief greedy is not shown to beat the threshold on any family: not separated on scale-free, worse on sparse and modular. The 5-seed table that showed a large scale-free win did not survive (`EXPERT_SCALING_V1_FINDINGS.md`, Part C). Oracle greedy reads the true error state — a ceiling, not a policy; the old "95% down" was this. Random ≈ no review. **These numbers are heuristics, not RL.**
 
 ## 8c. Decision guide (when to use which rule)
 
@@ -116,7 +116,7 @@ Every policy replays the same catch stream (`scale500_table.md`). Belief greedy 
 | Confidence signal is noisy / uncalibrated | **Do not use RL** — a static per-type threshold is more robust (noise 3.78 > threshold 2.30) |
 | No belief model available | Confidence threshold (≈ structural greedy on unseen graphs, and simpler) |
 | You can afford to improve the predictor | Improving conf calibration buys more than improving the policy (oracle 0.72 vs normal 1.38) |
-| Graph is large (500) and scale-free | **Belief greedy** — 81→13 on BA; random does nothing; threshold unstable |
+| Graph is large (500) | Not belief greedy by default: on 200 seeds it is not separated from the confidence threshold on scale-free graphs (+3.535 [-1.901, 9.560]) and is worse on sparse and modular ones. See §8b |
 | Real sleep-pipeline DAG (N=21, from SCHEMA) | **Conf threshold** — 2.12 → 0.50; the actual lab pipeline is small enough that a calibrated threshold nearly clears it |
 
 ## 8d. Real sleep-pipeline DAG (application)

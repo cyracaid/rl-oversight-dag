@@ -125,7 +125,7 @@ $$
 ## 6. Data and controls
 
 - **Real data (motivation, internal, never committed).** `deidentified_intervalvars_forCD_111325.rds` = **13,990 rows / 237 participants** of daily sleep logs. **75 corrections (0.54%)**, of which `order_error` = **57/75 = 76%** (the old 85.1% was 57/67, 8 rows unlabeled), entropy 0.612, p < 0.0001. Per SciForge raw-data protection, the CSV never enters git and is never handed whole to an agent.
-- **Synthetic graph (main experiments).** ≈80 nodes, type-clustered errors, downstream propagation. Scaled: **N=500** modular / BA / ER; deployable belief greedy 80.6→12.8 on scale-free (oracle 3.6). **Transfer (specified, not yet run):** KAIST HRV diary (1,372 rows / 49 adults, Figshare 28509740, CC BY) and Manchester diary — adapt scripts in `splsleep/validation/external/`. Frozen GNN vs retrained GNN, both reported.
+- **Synthetic graph (main experiments).** ≈80 nodes, type-clustered errors, downstream propagation. Scaled: **N=500** modular / BA / ER; on 200 seeds deployable belief greedy is not shown to beat the confidence threshold on any family (scale-free: threshold minus belief greedy +3.535 [-1.901, 9.560]; §8b). **Transfer (specified, not yet run):** KAIST HRV diary (1,372 rows / 49 adults, Figshare 28509740, CC BY) and Manchester diary — adapt scripts in `splsleep/validation/external/`. Frozen GNN vs retrained GNN, both reported.
 - **Broader-bio (specified, teammates to search):** GO molecular-function slice — nodes = GO MF terms (a real DAG), items = gene-term annotations, AI = IEA, human = biocurator. Same review-scheduling task, broader bio. **Not protein-function prediction.** Search first whether GO-annotation review scheduling already exists.
 - **Controls.** Shuffle which items are wrong → advantage disappears. Flatten the graph → advantage disappears. The advantage comes from clustering + propagation, not a rigged simulator.
 
@@ -279,26 +279,28 @@ A noisy signal hurts the tail more than the mean (worst − mean: noise 1.42 vs 
 
 ## 8b. Scaled experiments: N = 500, three graph families
 
-Same intervention model (P(X_v=0 | X_u=0) = 1 − e^(−λw)), Zipf type rates, budget 50 (10%). Five seeds. Policies: no review, random, confidence threshold, hub (highest out-degree), **belief greedy** (deployable, adaptive), **oracle greedy** (reads the true error state; ceiling only). Every policy replays the same catch-randomness stream.
+Same intervention model (P(X_v=0 | X_u=0) = 1 − e^(−λw)), Zipf type rates, budget 50 (10%). 200 seeds (1001–1200); the 5-seed table this section used to show is retired (`RETIRED_NUMBERS.md`). Policies: no review, random, confidence threshold, hub (highest out-degree), **belief greedy** (deployable, adaptive), **oracle greedy** (reads the true error state; ceiling only). Every policy replays the same catch-randomness stream.
 
-| family | no review | random | threshold | hub | **belief greedy** | oracle greedy |
+| family | no review | random | threshold | hub | belief greedy | oracle greedy |
 |---|---|---|---|---|---|---|
-| modular (10×50) | 24.0 | 22.6 | 9.2 | 21.0 | **8.4** | 2.0 |
-| scale-free (BA) | 80.6 | 78.2 | 37.6 | 29.2 | **12.8** | 3.6 |
-| sparse (ER) | 42.6 | 42.0 | 21.4 | 34.0 | **19.2** | 7.8 |
+| modular (10×50) | 35.280 | 32.755 | 10.160 | 27.520 | 12.800 | 4.140 |
+| scale-free (BA) | 82.955 | 77.685 | 29.775 | 40.495 | 26.240 | 13.440 |
+| sparse (ER) | 44.080 | 42.685 | 21.655 | 38.980 | 23.395 | 10.090 |
 
-Figure: `experiments/scale500.png`. Script: `graph_scale.py`.
+Mean sink errors over the 200 seeds (`runs/expert-scaling-v1/results.json`, `part_c`). Paired difference, threshold minus belief greedy, with a 95% bootstrap interval (positive favours belief greedy): scale-free +3.535 [-1.901, 9.560], sparse -1.740 [-2.925, -0.585], modular -2.640 [-3.460, -1.905]. Script: `graph_scale.py`; full account in `experiments/EXPERT_SCALING_V1_FINDINGS.md`.
+
+The figure below is the retired 5-seed run (`experiments/scale500.png`), kept for the record. Its ordering is not supported on 200 seeds.
 
 ![Scaled experiments](experiments/scale500.png)
 
 **What the scale says (the X-factor at 500 nodes):**
 
-1. **Structure pays most on scale-free graphs** — deployable belief greedy cuts sink errors 81→13 (84%), versus 53% for the threshold. On modular and sparse graphs it is only slightly better than the threshold; 5 seeds cannot separate them. The old "95% reduction" was the oracle greedy, which reads the true error state.
+1. **Belief greedy is not shown to beat the threshold at this scale.** On 200 seeds it is not separated from the threshold on scale-free graphs (+3.535 [-1.901, 9.560]) and is worse on sparse and modular graphs. The 5-seed table suggested a large scale-free win; it did not survive. The old "95% reduction" was the oracle greedy, which reads the true error state.
 2. **Random ≈ no review** everywhere. Attention without a structure-aware rule does nothing at this scale.
-3. **The confidence threshold is unstable on scale-free graphs** (per-seed 6 to 76). A static rule that ignores topology either wins big or does nothing.
+3. **The confidence threshold is unstable on scale-free graphs** (per-seed 6 to 76 in the 5-seed run). A static rule that ignores topology either wins big or does nothing.
 4. **Hub defense helps on scale-free but is still far from belief greedy.** Degree is a good prior; expected sink reduction under a belief is better.
 
-**Honest scope:** these 500-node numbers are **heuristics, not RL**. RL on this scale has not been trained. The claim is: the problem is interesting at scale, belief greedy is the deployable baseline, and any learned policy must beat it — which our GNN does not do even at 80 nodes.
+**Honest scope:** these 500-node numbers are **heuristics, not RL**. RL on this scale has not been trained. The claim is: the problem is interesting at scale, belief greedy and the confidence threshold are the deployable baselines, and any learned policy must beat both — which our GNN does not do even at 80 nodes.
 
 ## 8c. Real sleep-pipeline DAG (application)
 
@@ -423,7 +425,7 @@ HealthBench is the closest *evaluation-philosophy* precedent, not a scheduling p
 12. Roles + Q&A
 
 **Likely Q&A.**
-- Why not the threshold? It cannot see the graph; deployable belief greedy beats it (held-out 1.14 vs 1.41; BA at N=500 12.8 vs 37.6). Our RL does not beat belief greedy yet — and the ablation says invest in the signal.
+- Why not the threshold? It cannot see the graph; deployable belief greedy beats it on held-out N=80 graphs (1.14 vs 1.41). At N=500 that is not shown on 200 seeds (BA: threshold minus belief greedy +3.535 [-1.901, 9.560]); there the evidence that the graph matters is `marginal` over `confidence` in `dag_role3` (ba: 13.270 [8.954, 18.180] fewer sink errors). Our RL does not beat belief greedy yet — and the ablation says invest in the signal.
 - Real gain or tuning? Shuffle/flatten kill the advantage.
 - Difference from L2D? Per-item bandit vs graph node selection (MDP + sparse delayed reward).
 - Scale? Methodology demo; extendable to the real evidence graph.

@@ -267,13 +267,15 @@ Hidden 32, lr 0.003 / 0.001, 12k–20k episodes, conf_bins = 8 for the tabular v
 4. Anything that reads the true `X_v` is labelled oracle and kept apart from deployable policies.
 5. If a policy uses validation data to pick a threshold, every policy gets the same tuning budget.
 
-**Already-run N=500 means (5 seeds, budget 50, λ=0.8):**
+**Already-run N=500 means (200 seeds 1001–1200, budget 50, λ=0.8; the earlier 5-seed table is retired, see `RETIRED_NUMBERS.md`):**
 
-| family | no review | random | threshold | hub | **belief greedy** | oracle greedy |
+| family | no review | random | threshold | hub | belief greedy | oracle greedy |
 |---|---|---|---|---|---|---|
-| modular | 24.0 | 22.6 | 9.2 | 21.0 | **8.4** | 2.0 |
-| BA | 80.6 | 78.2 | 37.6 | 29.2 | **12.8** | 3.6 |
-| ER | 42.6 | 42.0 | 21.4 | 34.0 | **19.2** | 7.8 |
+| modular | 35.280 | 32.755 | 10.160 | 27.520 | 12.800 | 4.140 |
+| BA | 82.955 | 77.685 | 29.775 | 40.495 | 26.240 | 13.440 |
+| ER | 44.080 | 42.685 | 21.655 | 38.980 | 23.395 | 10.090 |
+
+Threshold minus belief greedy, paired (positive favours belief greedy): BA +3.535 [-1.901, 9.560], ER -1.740 [-2.925, -0.585], modular -2.640 [-3.460, -1.905]. Belief greedy is not shown to beat the threshold on any family (`experiments/EXPERT_SCALING_V1_FINDINGS.md`).
 
 Real pipeline (8 seeds, budget 8, λ=0.9): no review 2.12, random 1.88, hub 1.88, **threshold 0.50**. Hub equals random, so degree-based selection carries no gain on this DAG.
 
@@ -390,7 +392,7 @@ Do not add a new method without a new file and a new seed protocol.
 | Difficulty | Response |
 |---|---|
 | GNN does not beat belief greedy | Already the case at N=80. Report it. The claim is *a deployable belief greedy is the bar*; beating it (e.g. under a misspecified belief) is the open RL problem. Do not force a win. |
-| Someone cites the old "greedy 95%" | That was oracle greedy (reads true errors). Deployable number: BA 80.6 → 12.8 (84%). |
+| Someone cites the old "greedy 95%" | That was oracle greedy (reads true errors). The 5-seed deployable figure is retired too: on 200 seeds belief greedy is not shown to beat the threshold (BA: threshold minus belief greedy +3.535 [-1.901, 9.560]). |
 | Dual-critic CMDP still fails | Report the naive 2.15 (4.85 unseeded) and the reason (terminal-only credit). Cite FALCON as the recipe we did not finish. |
 | Real pipeline is too small (N=21) for GNN | That is fine. It is the application-value table, not the RL table. Threshold 0.50 is the result. |
 | Consensus/hard split has only 27 consensus rows | Report as a split of the motivation data, not as a powered experiment. |

@@ -72,13 +72,13 @@ layout: default
 - Reliability (HealthBench worst-of-n): one unreviewed error can invalidate a conclusion. Worst seed of 3: normal 1.95, noise 5.20, oracle 0.80 — **a noisy signal hurts the tail more than the mean.**
 
 ## Slide 8c — Scale: N=500, three graph families
-| family | no | threshold | **belief greedy** | oracle greedy |
+| family | no | threshold | belief greedy | oracle greedy |
 |---|---|---|---|---|
-| modular | 24 | 9.2 | **8.4** | 2.0 |
-| scale-free (BA) | 81 | 38 | **12.8** | 3.6 |
-| sparse (ER) | 43 | 21 | **19.2** | 7.8 |
-- Figure: `scale500.png`
-- Say: deployable belief greedy cuts scale-free errors by 84% (threshold 53%); on modular/ER it is only slightly better than the threshold. Oracle greedy reads the true errors — a ceiling, not a policy (the old "95%" was this). Random ≈ no review; threshold unstable on scale-free. **These are heuristics, not RL** — any learned policy must beat belief greedy. Math: P(X_v=0|X_u=0)=1−e^(−λw); CMDP Lagrangian; Zipf types.
+| modular | 35.280 | 10.160 | 12.800 | 4.140 |
+| scale-free (BA) | 82.955 | 29.775 | 26.240 | 13.440 |
+| sparse (ER) | 44.080 | 21.655 | 23.395 | 10.090 |
+- Figure: `scale500.png` is the retired 5-seed run; the table above is 200 seeds (1001–1200).
+- Say: on 200 seeds deployable belief greedy is not shown to beat the threshold: not separated on scale-free (threshold minus belief greedy +3.535 [-1.901, 9.560]), worse on ER (-1.740 [-2.925, -0.585]) and modular (-2.640 [-3.460, -1.905]). The 5-seed table that showed a large scale-free win did not survive. Oracle greedy reads the true errors — a ceiling, not a policy (the old "95%" was this). Random ≈ no review. **These are heuristics, not RL** — any learned policy must beat the better of the threshold and belief greedy. Math: P(X_v=0|X_u=0)=1−e^(−λw); CMDP Lagrangian; Zipf types.
 
 ## Slide 9 — Controls (anti-self-fulfilling)
 - Shuffle errors (break clustering) → advantage gone; flatten graph (break propagation) → advantage gone
@@ -101,7 +101,7 @@ layout: default
 
 ## Likely Q&A (top 5)
 
-1. **"Why not just the per-type threshold?"** → the threshold cannot see graph structure; deployable belief greedy beats it (held-out 1.14 vs 1.41; scale-free N=500 12.8 vs 37.6), proving the graph has value. Our RL does not beat belief greedy yet.
+1. **"Why not just the per-type threshold?"** → the threshold cannot see graph structure; deployable belief greedy beats it on held-out N=80 graphs (1.14 vs 1.41). At N=500 that is not shown on 200 seeds (scale-free: threshold minus belief greedy +3.535 [-1.901, 9.560]); there the evidence that the graph has value is `marginal` over `confidence` in `dag_role3` (ba: 13.270 [8.954, 18.180] fewer sink errors). Our RL does not beat belief greedy yet.
 2. **"Real gain or a tuned artifact?"** → shuffle-errors / flatten-graph kill the advantage, proving it is not rigged.
 3. **"Difference from learning-to-defer?"** → L2D defers per item independently (bandit); we select nodes on a graph (MDP + sparse delayed reward).
 4. **"Meaningful at this scale?"** → admit the limitation; it is a methodology demo, extendable to a real evidence graph and GNN at scale.

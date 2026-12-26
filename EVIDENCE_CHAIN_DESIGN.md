@@ -180,15 +180,15 @@ Worst seed of 3 (HealthBench worst-of-n lens; `rl_ablation.py`): normal 1.95 / n
 
 ### 5.5 Scale: N = 500, three graph families
 
-Heuristics, not RL (`scale500_table.md`; every policy replays the same catch stream; 5 seeds):
+Heuristics, not RL (`runs/expert-scaling-v1/results.json`, `part_c`; every policy replays the same catch stream; 200 seeds, 1001–1200; the 5-seed `scale500_table.md` is retired):
 
-| family | no review | threshold | hub | **belief greedy (deployable)** | oracle greedy (reads truth) |
+| family | no review | threshold | hub | belief greedy (deployable) | oracle greedy (reads truth) |
 |---|---|---|---|---|---|
-| modular | 24.0 | 9.2 | 21.0 | **8.4** | 2.0 |
-| scale-free (BA) | 80.6 | 37.6 | 29.2 | **12.8** (84% down) | 3.6 |
-| sparse (ER) | 42.6 | 21.4 | 34.0 | **19.2** | 7.8 |
+| modular | 35.280 | 10.160 | 27.520 | 12.800 | 4.140 |
+| scale-free (BA) | 82.955 | 29.775 | 40.495 | 26.240 | 13.440 |
+| sparse (ER) | 44.080 | 21.655 | 38.980 | 23.395 | 10.090 |
 
-Random ≈ no review. Threshold unstable on scale-free (6–76). Structure clearly pays on scale-free graphs; on modular and sparse graphs belief greedy is only slightly better than the threshold, and 5 seeds cannot separate them. The old "95% down" was the oracle. Any learned policy must beat **belief greedy**, not the oracle.
+Random ≈ no review. Paired difference, threshold minus belief greedy (positive favours belief greedy): scale-free +3.535 [-1.901, 9.560], sparse -1.740 [-2.925, -0.585], modular -2.640 [-3.460, -1.905]. So belief greedy is not shown to beat the threshold on any family: not separated on scale-free, worse on sparse and modular. The 5-seed table that showed a large scale-free win did not survive 200 seeds. In the 5-seed run the threshold ranged 6–76 on scale-free. The old "95% down" was the oracle. Any learned policy must beat **the better of the threshold and belief greedy**, not the oracle.
 
 ### 5.6 Real sleep-pipeline DAG (N=21) — the application-value table
 
@@ -282,7 +282,7 @@ A teammate can, from this repo, without the real RDS/CSV:
 3. Reproduce `gnn_vs_greedy_table.md` (static vs observed GNN vs belief greedy on 200 held-out graphs), or update every table if it moves.
 4. Point at the three boundaries and say "the machine does not stamp."
 
-A professor can ask "why not just the threshold" and get: the threshold cannot see the graph; deployable belief greedy shows the graph has value (84% fewer sink errors than no review on BA at N=500, versus 53% for the threshold; at N=80 on held-out graphs 1.14 vs 1.41). Our GNN does not beat belief greedy yet. The ablation says invest in the signal.
+A professor can ask "why not just the threshold" and get: the threshold cannot see the graph; deployable belief greedy shows the graph has value at N=80 (held-out graphs, 1.14 vs 1.41). At N=500 that is not shown: on 200 seeds belief greedy does not beat the threshold on any family (§5.5), and the N=500 evidence is `marginal` over `confidence` in `dag_role3` (`experiments/EXPERT_SCALING_V1_FINDINGS.md`). Our GNN does not beat belief greedy yet. The ablation says invest in the signal.
 
 A reviewer can ask "is this just FALCON on a graph" and get: FALCON has no error propagation, no delayed sink penalty, no dependency graph; our naive CMDP on this graph *fails*, which is why we did not claim FALCON's recipe as a win.
 

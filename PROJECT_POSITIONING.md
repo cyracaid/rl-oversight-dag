@@ -19,7 +19,7 @@ sentences and the evidence separates them cleanly:
 | Level | Evidence | Verdict |
 |---|---|---|
 | **A benchmark exists and is solvable** | `BENCHMARK_SPEC.md`, 6 families, 5 baseline layers | yes |
-| **Graph-aware rules beat flat heuristics when the graph is large** | scale-free 80.6 → 12.8 (belief greedy), modular 24.0 → 8.4 | yes |
+| **Graph-aware rules beat flat heuristics when the graph is large** | N=500, 200 new graphs, `dag_role3`: `marginal` leaves 13.270 [8.954, 18.180] (ba), 4.480 [3.505, 5.485] (er), 1.335 [0.825, 1.865] (modular) fewer sink errors than `confidence`. Not shown for belief greedy over the threshold on 200 seeds: +3.535 [-1.901, 9.560], -1.740 [-2.925, -0.585], -2.640 [-3.460, -1.905] | yes for `marginal`; **no** for belief greedy |
 | **RL beats the best simple rule** | 200 held-out graphs: belief greedy 1.14 vs GNN+REINFORCE 1.56; no learned seed beats `marginal` on any family | **no** |
 | **A better reward improves the trained model** | credit assignment: 4.549 → 2.926 errors, 5/5 seeds | yes (training only) |
 | **The improvement survives deployment** | same study, two-step rule still ahead by 0.180 [0.021, 0.377] | **no** |
