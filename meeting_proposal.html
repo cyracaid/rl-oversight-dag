@@ -176,14 +176,14 @@
   <h2><span class="num">6</span>放大：500 节点</h2>
   <p>三种 500 节点图：模块化、无标度（少数 hub）、稀疏随机。预算 50（10%）。</p>
   <div class="figure"><img src="experiments/scale500.png" alt="scale">
-    <figcaption>可部署的信念贪心把无标度图的结论错误从 81 降到 12.8（降 84%）。旧的「降 95%」是读真值的 oracle 贪心。</figcaption></div>
+    <figcaption>这张图是已作废的 5 种子结果。换 200 个种子后，没有显示信念贪心好于阈值（见下表）。旧的「降 95%」是读真值的 oracle 贪心。</figcaption></div>
   <table>
     <tr><th>图族</th><th>不审</th><th>阈值</th><th>信念贪心</th><th>oracle 贪心</th></tr>
-    <tr><td>模块化</td><td>24.0</td><td>9.2</td><td class="best">8.4</td><td>2.0</td></tr>
-    <tr><td>无标度 (BA)</td><td>80.6</td><td>37.6</td><td class="best">12.8</td><td>3.6</td></tr>
-    <tr><td>稀疏 (ER)</td><td>42.6</td><td>21.4</td><td class="best">19.2</td><td>7.8</td></tr>
+    <tr><td>模块化</td><td>35.280</td><td>10.160</td><td>12.800</td><td>4.140</td></tr>
+    <tr><td>无标度 (BA)</td><td>82.955</td><td>29.775</td><td>26.240</td><td>13.440</td></tr>
+    <tr><td>稀疏 (ER)</td><td>44.080</td><td>21.655</td><td>23.395</td><td>10.090</td></tr>
   </table>
-  <div class="card"><b>诚实</b>：这批 500 节点数字是<b>启发式，不是 RL</b>。模块化和稀疏图上信念贪心只比阈值好一点。学到的策略必须打赢的是信念贪心，不是 oracle。</div>
+  <div class="card"><b>诚实</b>：这批 500 节点数字是<b>启发式，不是 RL</b>。表里是 200 个种子（1001–1200）的平均值。阈值减信念贪心的配对差：无标度 +3.535 [-1.901, 9.560]，稀疏 -1.740 [-2.925, -0.585]，模块化 -2.640 [-3.460, -1.905]（正数才对信念贪心有利）。无标度图上两者分不开，稀疏和模块化图上阈值更好。学到的策略必须打赢阈值和信念贪心中更好的那个，不是 oracle。</div>
 </section>
 
 <section>
@@ -340,14 +340,14 @@ Back end    SciForge evidence DAG + receipts                 → machine never s
   <h2><span class="num">6</span>Bigger graph: 500 nodes</h2>
   <p>Three 500-node graphs: modular, scale-free, sparse random. Budget 50 (10%).</p>
   <div class="figure"><img src="experiments/scale500.png" alt="scale">
-    <figcaption>Deployable belief greedy cuts scale-free conclusion errors 81 → 12.8 (84% down). The old "95%" was the oracle greedy, which reads the true errors.</figcaption></div>
+    <figcaption>This figure is the retired 5-seed run. On 200 seeds belief greedy is not shown to beat the threshold (table below). The old "95%" was the oracle greedy, which reads the true errors.</figcaption></div>
   <table>
     <tr><th>Family</th><th>No review</th><th>Threshold</th><th>Belief greedy</th><th>Oracle greedy</th></tr>
-    <tr><td>Modular</td><td>24.0</td><td>9.2</td><td class="best">8.4</td><td>2.0</td></tr>
-    <tr><td>Scale-free (BA)</td><td>80.6</td><td>37.6</td><td class="best">12.8</td><td>3.6</td></tr>
-    <tr><td>Sparse (ER)</td><td>42.6</td><td>21.4</td><td class="best">19.2</td><td>7.8</td></tr>
+    <tr><td>Modular</td><td>35.280</td><td>10.160</td><td>12.800</td><td>4.140</td></tr>
+    <tr><td>Scale-free (BA)</td><td>82.955</td><td>29.775</td><td>26.240</td><td>13.440</td></tr>
+    <tr><td>Sparse (ER)</td><td>44.080</td><td>21.655</td><td>23.395</td><td>10.090</td></tr>
   </table>
-  <div class="card"><b>Honestly</b>: these are <b>heuristics, not RL</b>. On modular and sparse graphs belief greedy is only slightly better than the threshold. Any learned policy must beat belief greedy, not the oracle.</div>
+  <div class="card"><b>Honestly</b>: these are <b>heuristics, not RL</b>. The table is the mean over 200 seeds (1001–1200). Threshold minus belief greedy, paired: scale-free +3.535 [-1.901, 9.560], sparse -1.740 [-2.925, -0.585], modular -2.640 [-3.460, -1.905] (positive favours belief greedy). The two are not separated on scale-free graphs; the threshold is better on sparse and modular graphs. Any learned policy must beat the better of the threshold and belief greedy, not the oracle.</div>
 </section>
 
 <section>
@@ -504,14 +504,14 @@ Back end    SciForge 증거 DAG + 영수증                  → 기계 도장 �
   <h2><span class="num">6</span>그래프 키우기: 500 노드</h2>
   <p>세 가지 500노드 그래프: 모듈형, 스케일프리, 희소 무작위. 예산 50(10%).</p>
   <div class="figure"><img src="experiments/scale500.png" alt="scale">
-    <figcaption>배포 가능한 신념 그리디가 스케일프리 결론 오류를 81 → 12.8로 줄입니다(84% 감소). 예전 "95%"는 실제 오류를 읽는 오라클 그리디였습니다.</figcaption></div>
+    <figcaption>이 그림은 폐기한 5시드 결과입니다. 시드 200개에서는 신념 그리디가 임계값보다 낫다는 것이 확인되지 않았습니다(아래 표). 예전 "95%"는 실제 오류를 읽는 오라클 그리디였습니다.</figcaption></div>
   <table>
     <tr><th>족</th><th>무검토</th><th>임계값</th><th>신념 그리디</th><th>오라클 그리디</th></tr>
-    <tr><td>모듈형</td><td>24.0</td><td>9.2</td><td class="best">8.4</td><td>2.0</td></tr>
-    <tr><td>스케일프리 (BA)</td><td>80.6</td><td>37.6</td><td class="best">12.8</td><td>3.6</td></tr>
-    <tr><td>희소 (ER)</td><td>42.6</td><td>21.4</td><td class="best">19.2</td><td>7.8</td></tr>
+    <tr><td>모듈형</td><td>35.280</td><td>10.160</td><td>12.800</td><td>4.140</td></tr>
+    <tr><td>스케일프리 (BA)</td><td>82.955</td><td>29.775</td><td>26.240</td><td>13.440</td></tr>
+    <tr><td>희소 (ER)</td><td>44.080</td><td>21.655</td><td>23.395</td><td>10.090</td></tr>
   </table>
-  <div class="card"><b>솔직히</b>: 이 500노드 수치는 <b>휴리스틱이지 RL이 아닙니다</b>. 모듈형과 희소 그래프에서 신념 그리디는 임계값보다 조금 나을 뿐입니다. 학습 정책은 오라클이 아니라 신념 그리디를 이겨야 합니다.</div>
+  <div class="card"><b>솔직히</b>: 이 500노드 수치는 <b>휴리스틱이지 RL이 아닙니다</b>. 표는 시드 200개(1001–1200)의 평균입니다. 임계값 − 신념 그리디의 짝지은 차이: 스케일프리 +3.535 [-1.901, 9.560], 희소 -1.740 [-2.925, -0.585], 모듈형 -2.640 [-3.460, -1.905](양수일 때만 신념 그리디가 유리). 스케일프리에서는 둘이 구분되지 않고, 희소와 모듈형에서는 임계값이 더 낫습니다. 학습된 정책은 임계값과 신념 그리디 중 더 나은 쪽을 이겨야 합니다. 오라클이 아닙니다.</div>
 </section>
 
 <section>
