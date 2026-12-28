@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "evidence": "descriptive small-graph development",
+  "source_sha256": "5db70a1282a94de13446d3428bc0a1a683599889307f52cdc6b3ffb8915b25ed",
+  "protocol_sha256": "f4d8af2ffbd41b84f63011fe33de804f0b43e6a00695857651e0d366f4f5ebcd",
+  "propagation": 0.6,
+  "catch": 0.9,
+  "budgets": [
+    1,
+    2,
+    3
+  ],
+  "numpy": "2.4.4",
+  "cases": 96,
+  "seconds": 0.7189868749992456,
+  "output_sha256": {
+    "summary.json": "59f340fafed0955a4c52f5bb626c2ca81f2cca9c0309f1014c0e4b36966d141f",
+    "cases.json": "0db0500604c2415d843531536bbff36e2d6d600e81dd581675eb7708aa09972c"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "input_sha256": {
+    "runs/small-graph-conditioned-v1/cases.json": "2c0dcfc49af0cedd7462a7f58fedf80b3ee84c2e31b134049de312226e33e6d6",
+    "runs/exact-particle-policy-v1/cases.json": "982f81b2315d2ec27dcd71bd3ed46de531c5878ccabffa39c484a2f8b021f250",
+    "runs/policy-cost-v1/cases.json": "bd4e1d42f8a995a4d45670206a2a033c647a4dce571b0bd230022ab8f118185b",
+    "runs/outcome-averaged-v1-retry1/cases.json": "b810bcb7a78059c6c9da0c39340d10adfb3928ceeba1ac37e5b3c1118272e4e1"
+  },
+  "source_sha256": {
+    "/Users/sloblucyra/Documents/rl-proposal-gaps/experiments/policy_leaf_audit.py": "d8268262a96d99103139fd8348a7dcc8d1cb3d2770e5e16577a2dbba591cc6fc"
+  },
+  "output_sha256": {
+    "summary.json": "64e1d511fcda2830ad45ccd592b00e47f08112b82a912214b43e5f32ce377c92",
+    "cases.json": "26a6b1cc456f161dd76a6e351b3726cdd7b1aba4a3bf2348b295e500da2f974e"
+  }
+}

@@ -1,0 +1,5378 @@
+[
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "greedy",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "rollout",
+    "decisions": 7
+  },
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "guarded",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "64",
+    "decisions": 7
+  },
+  {
+    "run": "policy-cost-v1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "256",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32000,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32001,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32002,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32003,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32004,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32005,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32006,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32007,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32008,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32009,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32010,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 0,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 1,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 2,
+    "method": "sampled-control",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "averaged",
+    "decisions": 7
+  },
+  {
+    "run": "outcome-averaged-v1-retry1",
+    "graph": 32011,
+    "profile": "type-prior",
+    "seed": 3,
+    "method": "sampled-control",
+    "decisions": 7
+  }
+]

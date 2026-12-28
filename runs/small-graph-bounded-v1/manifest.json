@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "cases": 216,
+  "input_manifest_sha256": "7ede938d90e2df1dcbb8264f50f8b6bf65633bb0665953c60af0d4b92ae88c88",
+  "source_sha256": {
+    "compare_bounded_planning.py": "d0e94112f6a4536c73e9b8d204e1b604b0b6c12eef82d0c2d2e9bda1656063bc",
+    "exact_small_graph.py": "ab0b02d5bf61e169c4d933cbe9d3fb8c7d5678d4e2bb5cc3f6684fd85cb67b72",
+    "BOUNDED_PLANNING_PROTOCOL.md": "3f25224b4f7aec3852c649c3e6d187bf0ad291b3f69dc915bf79b09186b76703"
+  },
+  "output_sha256": {
+    "summary.json": "a2e06fe70b9d4e07bdff1d4818bbfd79a34bf798f60b0826e485ffc4c07f9f29",
+    "cases.json": "89ff111bf8f5cdb9086bfb39161a340c4623a908ff9ab0124f800c0ac5a2a417"
+  }
+}

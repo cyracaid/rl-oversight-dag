@@ -1,0 +1,403 @@
+[
+  {
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "averaged",
+    "exact_optimal": 0.13901553291092006,
+    "greedy_errors": 0.13901553291092006,
+    "reference_1024_errors": 0.13901553291092006,
+    "errors": 0.13901553291092006,
+    "leaf_mass": 1.0,
+    "expected_simulated_reviews": 5977.848346058875,
+    "expected_degeneracies": 0.0,
+    "tree_seconds": 1.473494915990159,
+    "tree": [
+      {
+        "history": [],
+        "mass": 1.0000000000000002,
+        "action": 3,
+        "detail": {
+          "search": {
+            "candidate_values": {
+              "3": 0.14946874999999998,
+              "0": 0.14946874999999998,
+              "1": 0.34296875,
+              "2": 0.14946874999999998,
+              "4": 0.34296874999999993,
+              "5": 0.34296874999999993
+            },
+            "samples": 128,
+            "averaged": true,
+            "candidates": 6,
+            "greedy": 3,
+            "simulated_reviews": 3974,
+            "posterior_updates": 6547,
+            "posterior_copies": 7315,
+            "max_mass_error": 0.0,
+            "review_bound": 5376,
+            "world_indices_sha256": "4cfb81b88344934fe30aa9c6dff39d0bda105b68a784af58e2aa15328f68a3b4",
+            "posterior_seed_base": 9200000
+          },
+          "simulated_reviews": 3974
+        }
+      },
+      {
+        "history": [
+          [
+            3,
+            0
+          ]
+        ],
+        "mass": 0.34175855228477675,
+        "action": 2,
+        "detail": {
+          "search": {
+            "candidate_values": {
+              "2": 0.299765625,
+              "0": 0.299765625,
+              "1": 0.38203125000000004,
+              "4": 0.38203125000000004,
+              "5": 0.38203125000000004
+            },
+            "samples": 128,
+            "averaged": true,
+            "candidates": 5,
+            "greedy": 2,
+            "simulated_reviews": 1480,
+            "posterior_updates": 2152,
+            "posterior_copies": 2792,
+            "max_mass_error": 0.0,
+            "review_bound": 1920,
+            "world_indices_sha256": "c7ef5ccc3d2405cbce3736891259c27021f8c224d54d4a9dc7155d4974e75087",
+            "posterior_seed_base": 10200000
+          },
+          "simulated_reviews": 1480
+        }
+      },
+      {
+        "history": [
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "mass": 0.13429996724407614,
+        "action": 0,
+        "detail": {
+          "search": {
+            "candidate_values": {
+              "0": 0.33125,
+              "1": 0.359375,
+              "4": 0.359375,
+              "5": 0.35234375
+            },
+            "samples": 128,
+            "averaged": true,
+            "candidates": 4,
+            "greedy": 0,
+            "simulated_reviews": 512,
+            "posterior_updates": 603,
+            "posterior_copies": 1115,
+            "max_mass_error": 0.0,
+            "review_bound": 512,
+            "world_indices_sha256": "3da22e53a5fdf30c0d528a8f128d10f3b5a0390d1fe2cf566ba0363a1137ad88",
+            "posterior_seed_base": 11200000
+          },
+          "simulated_reviews": 512
+        }
+      },
+      {
+        "history": [
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "mass": 0.09406298005594214,
+        "weighted_errors": 0.030128937540477404
+      },
+      {
+        "history": [
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "mass": 0.04023698718813398,
+        "weighted_errors": 0.014736768349302272
+      },
+      {
+        "history": [
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "mass": 0.20745858504070058,
+        "action": 0,
+        "detail": {
+          "search": {
+            "candidate_values": {
+              "0": 0.2109375,
+              "1": 0.421875,
+              "4": 0.421875,
+              "5": 0.421875
+            },
+            "samples": 128,
+            "averaged": true,
+            "candidates": 4,
+            "greedy": 0,
+            "simulated_reviews": 512,
+            "posterior_updates": 641,
+            "posterior_copies": 1153,
+            "max_mass_error": 0.0,
+            "review_bound": 512,
+            "world_indices_sha256": "3da22e53a5fdf30c0d528a8f128d10f3b5a0390d1fe2cf566ba0363a1137ad88",
+            "posterior_seed_base": 11200000
+          },
+          "simulated_reviews": 512
+        }
+      },
+      {
+        "history": [
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "mass": 0.09653702732798711,
+        "weighted_errors": 0.029913494782347408
+      },
+      {
+        "history": [
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "mass": 0.11092155771271348,
+        "weighted_errors": 0.028942688354428175
+      },
+      {
+        "history": [
+          [
+            3,
+            1
+          ]
+        ],
+        "mass": 0.6582414477152232,
+        "action": 2,
+        "detail": {
+          "search": {
+            "candidate_values": {
+              "2": 0.05570312499999999,
+              "0": 0.05570312499999999,
+              "1": 0.17734375000000002,
+              "4": 0.17734375000000002,
+              "5": 0.171015625
+            },
+            "samples": 128,
+            "averaged": true,
+            "candidates": 5,
+            "greedy": 2,
+            "simulated_reviews": 1498,
+            "posterior_updates": 2313,
+            "posterior_copies": 2953,
+            "max_mass_error": 0.0,
+            "review_bound": 1920,
+            "world_indices_sha256": "c7ef5ccc3d2405cbce3736891259c27021f8c224d54d4a9dc7155d4974e75087",
+            "posterior_seed_base": 10200000
+          },
+          "simulated_reviews": 1498
+        }
+      },
+      {
+        "history": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "mass": 0.25866377162865933,
+        "action": 0,
+        "detail": {
+          "search": {
+            "candidate_values": {
+              "0": 0.0875,
+              "1": 0.1015625,
+              "4": 0.1015625,
+              "5": 0.1015625
+            },
+            "samples": 128,
+            "averaged": true,
+            "candidates": 4,
+            "greedy": 0,
+            "simulated_reviews": 512,
+            "posterior_updates": 564,
+            "posterior_copies": 1076,
+            "max_mass_error": 0.0,
+            "review_bound": 512,
+            "world_indices_sha256": "3da22e53a5fdf30c0d528a8f128d10f3b5a0390d1fe2cf566ba0363a1137ad88",
+            "posterior_seed_base": 11200000
+          },
+          "simulated_reviews": 512
+        }
+      },
+      {
+        "history": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "mass": 0.18116654672839388,
+        "weighted_errors": 0.01320422766003881
+      },
+      {
+        "history": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "mass": 0.07749722490026545,
+        "weighted_errors": 0.009733621195125068
+      },
+      {
+        "history": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "mass": 0.3995776760865638,
+        "action": 0,
+        "detail": {
+          "search": {
+            "candidate_values": {
+              "0": 0.0375,
+              "1": 0.234375,
+              "4": 0.22734375,
+              "5": 0.22734375
+            },
+            "samples": 128,
+            "averaged": true,
+            "candidates": 4,
+            "greedy": 0,
+            "simulated_reviews": 512,
+            "posterior_updates": 623,
+            "posterior_copies": 1135,
+            "max_mass_error": 0.0,
+            "review_bound": 512,
+            "world_indices_sha256": "3da22e53a5fdf30c0d528a8f128d10f3b5a0390d1fe2cf566ba0363a1137ad88",
+            "posterior_seed_base": 11200000
+          },
+          "simulated_reviews": 512
+        }
+      },
+      {
+        "history": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "mass": 0.1859371408199641,
+        "weighted_errors": 0.011332480360350786
+      },
+      {
+        "history": [
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "mass": 0.2136405352665998,
+        "weighted_errors": 0.0010233146688501536
+      }
+    ],
+    "expected_posterior_updates": 9413.763965741913,
+    "expected_posterior_copies": 11333.763965741913
+  }
+]

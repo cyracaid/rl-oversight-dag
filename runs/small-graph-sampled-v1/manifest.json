@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "input_sha256": "2c0dcfc49af0cedd7462a7f58fedf80b3ee84c2e31b134049de312226e33e6d6",
+  "source_sha256": {
+    "run_sampled_planning.py": "b27c66b9cfa4c6f739abe215ed69688dd37e50fe01e9ea9cd9e216864cb00457",
+    "sampled_planning.py": "db2ad52272f50a86e0d50ffe0bdf7463e0616c9a78cb2b919377de58527f180f",
+    "belief.py": "4b5e6bac5175dc80b4bfcd87ac6b4daa1c672fc4c1819d64037134ba1d870edd",
+    "SAMPLED_PLANNING_PROTOCOL.md": "51dbf3c1bd8aa98241c5ce6ce5054018bca95e6bd382fcd85940c92d10e82cb4"
+  },
+  "cases": 128,
+  "output_sha256": {
+    "summary.json": "a8d59b2015d7b5f6ea14d5f21b87a950bfb52e6e67549b6d236348f19e153d8d",
+    "cases.json": "c02f579b43e58201eee5d39f5e48095edb8d49803e5b6c62ca350e6039e1d26c"
+  }
+}

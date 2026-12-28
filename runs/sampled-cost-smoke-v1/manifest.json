@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "seed": 1000,
+  "confidence": "normal",
+  "odds": 1.0,
+  "n": 80,
+  "budget": 16,
+  "particles": 1024,
+  "samples": 2,
+  "candidates": 2,
+  "evidence": "single development execution-cost smoke",
+  "source_sha256": {
+    "run_sampled_cost_smoke.py": "7360e632f3e345ce8b8a274f12a9e7e1467576a18b123008fc0a5a4287184248",
+    "sampled_planning.py": "db2ad52272f50a86e0d50ffe0bdf7463e0616c9a78cb2b919377de58527f180f",
+    "belief.py": "4b5e6bac5175dc80b4bfcd87ac6b4daa1c672fc4c1819d64037134ba1d870edd",
+    "proposal_gaps.py": "9cfcec7859047a8eda4ad3fb1084196563bf91f93503406021857456a9123325",
+    "spike_active_selection.py": "6dc57ba720d9bc8e8170ca28b6c80ebe2ced079e43bbec420706d0f62a2d01c3",
+    "rl_gnn_multiseed.py": "72d26d6dd6e7e4152b6e1c9638527283a8d4a11063b2074210c718775ef48721",
+    "rl_boundary.py": "6ad6a333b1eb00826d1c266d88a04ee14b6401b6ad6d0c1fced2264687f28482",
+    "SAMPLED_PLANNING_PROTOCOL.md": "51dbf3c1bd8aa98241c5ce6ce5054018bca95e6bd382fcd85940c92d10e82cb4"
+  },
+  "output_sha256": {
+    "cases.json": "1ae6445e8680a01156079f1a6c10bf9454bf55061eaac24380743d477cea13e8"
+  }
+}

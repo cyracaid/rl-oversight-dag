@@ -1,0 +1,46 @@
+[
+  {
+    "profile": "normal-confidence",
+    "samples": 4,
+    "episodes": 32,
+    "errors": 0.0625,
+    "delta": 0.0,
+    "seconds": 0.027278578057121194,
+    "degeneracies": 0.0,
+    "greedy_errors": 0.0625,
+    "greedy_seconds": 8.968484598881332e-05
+  },
+  {
+    "profile": "normal-confidence",
+    "samples": 16,
+    "episodes": 32,
+    "errors": 0.0625,
+    "delta": 0.0,
+    "seconds": 0.03789791528197384,
+    "degeneracies": 0.0,
+    "greedy_errors": 0.0625,
+    "greedy_seconds": 8.968484598881332e-05
+  },
+  {
+    "profile": "type-prior",
+    "samples": 4,
+    "episodes": 32,
+    "errors": 0.0,
+    "delta": 0.0,
+    "seconds": 0.028648644472013984,
+    "degeneracies": 0.0,
+    "greedy_errors": 0.0,
+    "greedy_seconds": 9.430206682736753e-05
+  },
+  {
+    "profile": "type-prior",
+    "samples": 16,
+    "episodes": 32,
+    "errors": 0.03125,
+    "delta": 0.03125,
+    "seconds": 0.040118415310644195,
+    "degeneracies": 0.0,
+    "greedy_errors": 0.0,
+    "greedy_seconds": 9.430206682736753e-05
+  }
+]

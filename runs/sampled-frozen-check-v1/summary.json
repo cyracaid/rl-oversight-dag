@@ -1,0 +1,28 @@
+[
+  {
+    "profile": "normal-confidence",
+    "particles": 1024,
+    "samples": 1024,
+    "decisions": 32,
+    "paired_rmse": 0.004796949791145482,
+    "selected_excess": 0.00035702625766743213,
+    "gain_over_exact_greedy": 5.0357609831378964e-05,
+    "gain_over_particle_greedy": 5.583661860411734e-05,
+    "seconds": 1.3598225767791519,
+    "worse_than_exact_greedy": 4,
+    "optimal_choices": 15
+  },
+  {
+    "profile": "type-prior",
+    "particles": 1024,
+    "samples": 1024,
+    "decisions": 32,
+    "paired_rmse": 0.01194812946848168,
+    "selected_excess": 0.0020244767277235697,
+    "gain_over_exact_greedy": 0.0033649965112915667,
+    "gain_over_particle_greedy": 0.0033649965112915667,
+    "seconds": 1.5031366874682135,
+    "worse_than_exact_greedy": 1,
+    "optimal_choices": 24
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.4776500422669765,
+    "greedy": 0.4776500422669765,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.28246456277022747,
+    "greedy": 0.28246456277022747,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 0.0,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.13901553291092006,
+    "greedy": 0.13901553291092011,
+    "optimal_first": 0
+  },
+  {
+    "graph": 32000,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.37786331996,
+    "greedy": 0.37786331996,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32000,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 2.7755575615628914e-17,
+    "greedy_error": 8.326672684688674e-17,
+    "optimal": 0.1827248459479999,
+    "greedy": 0.1827248459479999,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32000,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.10875781479994637,
+    "greedy": 0.10875781479994637,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 1.3877787807814457e-16,
+    "greedy_error": 1.3877787807814457e-16,
+    "optimal": 0.23210928331796152,
+    "greedy": 0.23210928331796152,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 8.326672684688674e-17,
+    "greedy_error": 8.326672684688674e-17,
+    "optimal": 0.12643581608921867,
+    "greedy": 0.12643581608921867,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32001,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 8.326672684688674e-17,
+    "greedy_error": 8.326672684688674e-17,
+    "optimal": 0.12602704162295345,
+    "greedy": 0.12602785866370925,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32001,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.13583337126105605,
+    "greedy": 0.13583337126105605,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32001,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 2.0816681711721685e-17,
+    "greedy_error": 0.0,
+    "optimal": 0.058626157198579214,
+    "greedy": 0.0702598736941056,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32001,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 6.938893903907228e-18,
+    "greedy_error": 0.0,
+    "optimal": 0.03443948187840701,
+    "greedy": 0.03847642645856256,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 2.7755575615628914e-17,
+    "greedy_error": 2.7755575615628914e-17,
+    "optimal": 0.10737552103211008,
+    "greedy": 0.10737552103211008,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 4.163336342344337e-17,
+    "greedy_error": 1.3877787807814457e-17,
+    "optimal": 0.08753495351176419,
+    "greedy": 0.08753495351176425,
+    "optimal_first": 1
+  },
+  {
+    "graph": 32002,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 4.163336342344337e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.08175891305851085,
+    "greedy": 0.08182860066167073,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32002,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 6.106226635438361e-16,
+    "greedy_error": 6.106226635438361e-16,
+    "optimal": 0.4132333909942404,
+    "greedy": 0.4132333909942404,
+    "optimal_first": 0
+  },
+  {
+    "graph": 32002,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.27335540728438396,
+    "greedy": 0.27335540728438396,
+    "optimal_first": 0
+  },
+  {
+    "graph": 32002,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 8.326672684688674e-17,
+    "greedy_error": 1.1102230246251565e-16,
+    "optimal": 0.1550514318754592,
+    "greedy": 0.1866611953299584,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 1.1102230246251565e-16,
+    "greedy_error": 1.1102230246251565e-16,
+    "optimal": 0.5443436279754698,
+    "greedy": 0.5443436279754698,
+    "optimal_first": 0
+  },
+  {
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 0.0,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.26454577129545664,
+    "greedy": 0.33117966172473035,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32003,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 0.0,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.14804355057465252,
+    "greedy": 0.15657508210953275,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32003,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.2548745399999999,
+    "greedy": 0.2548745399999999,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32003,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 2.7755575615628914e-17,
+    "greedy_error": 2.7755575615628914e-17,
+    "optimal": 0.13607973633504,
+    "greedy": 0.13607973633504,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32003,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.08008684563403198,
+    "greedy": 0.08343359759726399,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 3.469446951953614e-18,
+    "greedy_error": 3.469446951953614e-18,
+    "optimal": 0.008201797492923886,
+    "greedy": 0.008201797492923886,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.0042835766299646775,
+    "greedy": 0.0042835766299646775,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32004,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 4.336808689942018e-19,
+    "greedy_error": 2.168404344971009e-18,
+    "optimal": 0.001990335946088203,
+    "greedy": 0.0031022679320623246,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32004,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 2.7755575615628914e-17,
+    "greedy_error": 2.7755575615628914e-17,
+    "optimal": 0.19476622501094396,
+    "greedy": 0.19476622501094396,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32004,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 4.163336342344337e-17,
+    "greedy_error": 2.7755575615628914e-17,
+    "optimal": 0.12002328860854503,
+    "greedy": 0.12779632620430073,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32004,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 1.3877787807814457e-17,
+    "greedy_error": 0.0,
+    "optimal": 0.07416180326163493,
+    "greedy": 0.08050959902404606,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 6.938893903907228e-18,
+    "greedy_error": 6.938893903907228e-18,
+    "optimal": 0.021947499766745537,
+    "greedy": 0.021947499766745537,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.011983253042830698,
+    "greedy": 0.011983253042830698,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32005,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 8.673617379884035e-19,
+    "greedy_error": 8.673617379884035e-19,
+    "optimal": 0.00617855778710858,
+    "greedy": 0.00617855778710858,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32005,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.34017757363231993,
+    "greedy": 0.34017757363231993,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32005,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 0.0,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.191788081967744,
+    "greedy": 0.1983482926752319,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32005,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 2.7755575615628914e-17,
+    "greedy_error": 1.3877787807814457e-17,
+    "optimal": 0.1110539405790944,
+    "greedy": 0.1167944558325632,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.01703940131238327,
+    "greedy": 0.01703940131238327,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.016798693798727726,
+    "greedy": 0.016798693798727726,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32006,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 0.0,
+    "greedy_error": 3.469446951953614e-18,
+    "optimal": 0.016732021831007242,
+    "greedy": 0.01673392429936074,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32006,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.05379325999999998,
+    "greedy": 0.05379325999999998,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32006,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.03872959729999999,
+    "greedy": 0.03872959729999999,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32006,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 3.469446951953614e-18,
+    "greedy_error": 3.469446951953614e-18,
+    "optimal": 0.028653707599999984,
+    "greedy": 0.029903555419999985,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.0588130746240283,
+    "greedy": 0.0588130746240283,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 6.245004513516506e-17,
+    "greedy_error": 6.245004513516506e-17,
+    "optimal": 0.05681701911358602,
+    "greedy": 0.05681701911358602,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32007,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 2.0816681711721685e-17,
+    "optimal": 0.05673029457807591,
+    "greedy": 0.056730319784496615,
+    "optimal_first": 0
+  },
+  {
+    "graph": 32007,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 4.163336342344337e-17,
+    "greedy_error": 4.163336342344337e-17,
+    "optimal": 0.12431439088000001,
+    "greedy": 0.12431439088000001,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32007,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 2.7755575615628914e-17,
+    "greedy_error": 2.7755575615628914e-17,
+    "optimal": 0.075047985088,
+    "greedy": 0.07504798508800001,
+    "optimal_first": 0
+  },
+  {
+    "graph": 32007,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 6.938893903907228e-18,
+    "greedy_error": 1.3877787807814457e-17,
+    "optimal": 0.05043786644927772,
+    "greedy": 0.053499357812458403,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 3.469446951953614e-18,
+    "greedy_error": 3.469446951953614e-18,
+    "optimal": 0.016334645089492783,
+    "greedy": 0.016334645089492783,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 2.6020852139652106e-18,
+    "greedy_error": 0.0,
+    "optimal": 0.004996032303284681,
+    "greedy": 0.008086430224299694,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32008,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 4.336808689942018e-19,
+    "greedy_error": 0.0,
+    "optimal": 0.0030422008899790003,
+    "greedy": 0.0030422008899790008,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32008,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 1.1102230246251565e-16,
+    "greedy_error": 1.1102230246251565e-16,
+    "optimal": 0.33616244906495996,
+    "greedy": 0.33616244906495996,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32008,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 1.6653345369377348e-16,
+    "greedy_error": 1.6653345369377348e-16,
+    "optimal": 0.23031666762964983,
+    "greedy": 0.23031666762964983,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32008,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 4.163336342344337e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.11868062463232816,
+    "greedy": 0.1522777746588549,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 1.1102230246251565e-16,
+    "greedy_error": 1.1102230246251565e-16,
+    "optimal": 0.3717376844604795,
+    "greedy": 0.3717376844604795,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.19716731622624178,
+    "greedy": 0.19716731622624178,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32009,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.1322687098111177,
+    "greedy": 0.13422780805894935,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32009,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 5.551115123125783e-17,
+    "optimal": 0.452099057936,
+    "greedy": 0.452099057936,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32009,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 0.0,
+    "optimal": 0.22902430661290402,
+    "greedy": 0.234103389697544,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32009,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 2.7755575615628914e-17,
+    "optimal": 0.14213754341168,
+    "greedy": 0.14213754341168,
+    "optimal_first": 0
+  },
+  {
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 2.220446049250313e-16,
+    "greedy_error": 2.220446049250313e-16,
+    "optimal": 0.6740219036876766,
+    "greedy": 0.6740219036876766,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.27138190496069037,
+    "greedy": 0.27138190496069037,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32010,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 2.7755575615628914e-17,
+    "greedy_error": 0.0,
+    "optimal": 0.20953111030758637,
+    "greedy": 0.20953111030758642,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32010,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 1.1102230246251565e-16,
+    "greedy_error": 1.1102230246251565e-16,
+    "optimal": 0.45185743276768003,
+    "greedy": 0.45185743276768003,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32010,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 0.0,
+    "greedy_error": 0.0,
+    "optimal": 0.2613687054242205,
+    "greedy": 0.2613687054242205,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32010,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 2.7755575615628914e-17,
+    "greedy_error": 0.0,
+    "optimal": 0.1524894027328763,
+    "greedy": 0.15898883188288093,
+    "optimal_first": 2
+  },
+  {
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "budget": 1,
+    "optimal_error": 1.734723475976807e-17,
+    "greedy_error": 1.734723475976807e-17,
+    "optimal": 0.023061693230395593,
+    "greedy": 0.023061693230395593,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "budget": 2,
+    "optimal_error": 6.938893903907228e-18,
+    "greedy_error": 3.469446951953614e-18,
+    "optimal": 0.017454941801893803,
+    "greedy": 0.01903193463276511,
+    "optimal_first": 4
+  },
+  {
+    "graph": 32011,
+    "profile": "normal-confidence",
+    "budget": 3,
+    "optimal_error": 3.469446951953614e-18,
+    "greedy_error": 6.938893903907228e-18,
+    "optimal": 0.015975055215546527,
+    "greedy": 0.01621446019473586,
+    "optimal_first": 3
+  },
+  {
+    "graph": 32011,
+    "profile": "type-prior",
+    "budget": 1,
+    "optimal_error": 1.6653345369377348e-16,
+    "greedy_error": 1.6653345369377348e-16,
+    "optimal": 0.38657389745760007,
+    "greedy": 0.38657389745760007,
+    "optimal_first": 5
+  },
+  {
+    "graph": 32011,
+    "profile": "type-prior",
+    "budget": 2,
+    "optimal_error": 5.551115123125783e-17,
+    "greedy_error": 8.326672684688674e-17,
+    "optimal": 0.19620280144176,
+    "greedy": 0.19620280144176003,
+    "optimal_first": 1
+  },
+  {
+    "graph": 32011,
+    "profile": "type-prior",
+    "budget": 3,
+    "optimal_error": 1.3877787807814457e-17,
+    "greedy_error": 2.7755575615628914e-17,
+    "optimal": 0.12139844967847677,
+    "greedy": 0.12305739672055678,
+    "optimal_first": 1
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "source_sha256": {
+    "exact_conditioned_graph.py": "fc56ef1776b46775c30769b766e9f863c4e90c75d02a49e9f9ad454590b9faa0",
+    "exact_small_graph.py": "ab0b02d5bf61e169c4d933cbe9d3fb8c7d5678d4e2bb5cc3f6684fd85cb67b72",
+    "belief.py": "4b5e6bac5175dc80b4bfcd87ac6b4daa1c672fc4c1819d64037134ba1d870edd",
+    "spike_active_selection.py": "6dc57ba720d9bc8e8170ca28b6c80ebe2ced079e43bbec420706d0f62a2d01c3",
+    "SMALL_GRAPH_CONDITIONED_PROTOCOL.md": "fb4c3b5aa01ab5c23c14049e8a7a616c81f0530ceb9bfc523fe85d369620627d"
+  },
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "numpy": "2.4.4",
+  "n": 6,
+  "layers": 3,
+  "seeds": [
+    32000,
+    32001,
+    32002,
+    32003,
+    32004,
+    32005,
+    32006,
+    32007,
+    32008,
+    32009,
+    32010,
+    32011
+  ],
+  "budgets": [
+    1,
+    2,
+    3
+  ],
+  "propagation": 0.6,
+  "catch": 0.9,
+  "evidence": "conditional exact development expectations",
+  "cases": 72,
+  "seconds": 0.6499002909986302,
+  "output_sha256": {
+    "summary.json": "de6fbcd83ed588c6120c640c1044c616e62b3f01f143e2f6df038e94db8ed912",
+    "cases.json": "2c0dcfc49af0cedd7462a7f58fedf80b3ee84c2e31b134049de312226e33e6d6"
+  }
+}

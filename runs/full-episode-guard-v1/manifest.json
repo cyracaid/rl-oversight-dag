@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "input_sha256": {
+    "runs/small-graph-conditioned-v1/cases.json": "2c0dcfc49af0cedd7462a7f58fedf80b3ee84c2e31b134049de312226e33e6d6"
+  },
+  "source_sha256": {
+    "run_full_episode_guard.py": "df7073019fccd25d4e392b6a9d91f9156d363d0dc31ca8eb8f7a9b76013b524b",
+    "sampled_planning.py": "ebb877d592d3342b32c0884f9d661d08ae2fb2a837b270080bc15f531b4adf1e",
+    "belief.py": "4b5e6bac5175dc80b4bfcd87ac6b4daa1c672fc4c1819d64037134ba1d870edd",
+    "validate_selection_guard.py": "ab6f0353f628fb217c4469d2ea5a88db8486a8b66e6507c7de43cee8bcbc3d1b",
+    "FULL_EPISODE_GUARD_PROTOCOL.md": "8fa141515e62a7b12e4bde02a3833eb72b3f36a8a207beb3d3bff00f3c5561ac"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "particles": 1024,
+  "samples": 1024,
+  "budget": 3,
+  "paired_triples": 96,
+  "output_sha256": {
+    "summary.json": "55de6c85b347de815878411d78a80945027d59bcb91722a5f64cf031cd2c4c4e",
+    "cases.json": "2597050786957b7aa9c1476d7ad27ead3e6d01987d4dc336a920961c0d8f782e"
+  }
+}

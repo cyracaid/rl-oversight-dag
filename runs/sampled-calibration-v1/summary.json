@@ -1,0 +1,34 @@
+[
+  {
+    "profile": "normal-confidence",
+    "samples": 4,
+    "rmse": 0.14489047839777994,
+    "independent_rmse": 0.0480929387274699,
+    "selected_excess": 0.0021503047845099904,
+    "shortlist_excess": 8.710950394973105e-06
+  },
+  {
+    "profile": "normal-confidence",
+    "samples": 16,
+    "rmse": 0.09601590175442375,
+    "independent_rmse": 0.0480929387274699,
+    "selected_excess": 0.0018836944240449849,
+    "shortlist_excess": 8.710950394973105e-06
+  },
+  {
+    "profile": "type-prior",
+    "samples": 4,
+    "rmse": 0.11334180385087152,
+    "independent_rmse": 0.04590505233435343,
+    "selected_excess": 0.00840951312071197,
+    "shortlist_excess": 0.003779217387032397
+  },
+  {
+    "profile": "type-prior",
+    "samples": 16,
+    "rmse": 0.06866841611726884,
+    "independent_rmse": 0.04590505233435343,
+    "selected_excess": 0.006337589504642771,
+    "shortlist_excess": 0.003779217387032397
+  }
+]

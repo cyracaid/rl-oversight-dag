@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "caveat": "Exact-belief continuation differs from simulated particle-greedy continuation; RMSE includes posterior and policy approximation.",
+  "input_sha256": {
+    "runs/small-graph-sampled-v1/cases.json": "c02f579b43e58201eee5d39f5e48095edb8d49803e5b6c62ca350e6039e1d26c",
+    "runs/small-graph-conditioned-v1/cases.json": "2c0dcfc49af0cedd7462a7f58fedf80b3ee84c2e31b134049de312226e33e6d6"
+  },
+  "source_sha256": {
+    "calibrate_sampled_planning.py": "58565c6dd448f9266039b11758f9a35c2377f11f5be9376d2f2e1386be0341ef",
+    "exact_small_graph.py": "ab0b02d5bf61e169c4d933cbe9d3fb8c7d5678d4e2bb5cc3f6684fd85cb67b72"
+  },
+  "output_sha256": {
+    "summary.json": "855d30be8e5cbe39d145e956d8f811c272a31a88d9ea4fae4ff0c9150915a036",
+    "cases.json": "4f38a73801be9039cbabff955e22e05b0070aa067df412626958423611278118"
+  }
+}

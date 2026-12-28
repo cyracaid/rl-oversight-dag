@@ -1,0 +1,58 @@
+[
+  {
+    "profile": "normal-confidence",
+    "samples": 64,
+    "cases": 48,
+    "errors": 0.08159072126763843,
+    "expected_simulated_reviews": 2048.0,
+    "tree_seconds": 0.2627876770839066,
+    "gain": -0.001642903134864152,
+    "reference_1024_gain": 0.0010472464215829232,
+    "retained_gain_fraction": -1.5687837179533044,
+    "wins": 7,
+    "losses": 7,
+    "ties": 34
+  },
+  {
+    "profile": "normal-confidence",
+    "samples": 256,
+    "cases": 48,
+    "errors": 0.0799163405492264,
+    "expected_simulated_reviews": 8192.0,
+    "tree_seconds": 1.0311937031043878,
+    "gain": 3.1477583547883e-05,
+    "reference_1024_gain": 0.0010472464215829232,
+    "retained_gain_fraction": 0.03005747539371328,
+    "wins": 9,
+    "losses": 10,
+    "ties": 29
+  },
+  {
+    "profile": "type-prior",
+    "samples": 64,
+    "cases": 48,
+    "errors": 0.11286807218646677,
+    "expected_simulated_reviews": 2048.0,
+    "tree_seconds": 0.299136555519605,
+    "gain": -0.006303387020668287,
+    "reference_1024_gain": 0.005650419294344251,
+    "retained_gain_fraction": -1.115560933146611,
+    "wins": 9,
+    "losses": 28,
+    "ties": 11
+  },
+  {
+    "profile": "type-prior",
+    "samples": 256,
+    "cases": 48,
+    "errors": 0.10494186374344949,
+    "expected_simulated_reviews": 8192.0,
+    "tree_seconds": 1.1949469721027224,
+    "gain": 0.001622821422349017,
+    "reference_1024_gain": 0.005650419294344251,
+    "retained_gain_fraction": 0.2872037167176902,
+    "wins": 25,
+    "losses": 18,
+    "ties": 5
+  }
+]

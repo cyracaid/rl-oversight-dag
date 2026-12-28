@@ -1,0 +1,674 @@
+[
+  {
+    "condition": "normal/matched",
+    "episodes": 200,
+    "errors": 1.4,
+    "seconds": 0.0058351254239096305,
+    "degeneracies": 0.0,
+    "type_fractions": [
+      0.0203125,
+      0.065,
+      0.16625,
+      0.2915625,
+      0.456875
+    ],
+    "comparisons": [
+      {
+        "policy": "belief greedy",
+        "seed": null,
+        "delta": 0.38,
+        "wins": 10,
+        "ties": 130,
+        "losses": 60
+      },
+      {
+        "policy": "type belief greedy",
+        "seed": null,
+        "delta": -1.495,
+        "wins": 147,
+        "ties": 46,
+        "losses": 7
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 1,
+        "delta": 0.015,
+        "wins": 34,
+        "ties": 127,
+        "losses": 39
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 2,
+        "delta": 0.185,
+        "wins": 24,
+        "ties": 129,
+        "losses": 47
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 3,
+        "delta": 0.25,
+        "wins": 20,
+        "ties": 135,
+        "losses": 45
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 4,
+        "delta": 0.03,
+        "wins": 32,
+        "ties": 129,
+        "losses": 39
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 5,
+        "delta": 0.24,
+        "wins": 20,
+        "ties": 132,
+        "losses": 48
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 1,
+        "delta": 0.2,
+        "wins": 25,
+        "ties": 125,
+        "losses": 50
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 2,
+        "delta": 0.15,
+        "wins": 26,
+        "ties": 129,
+        "losses": 45
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 3,
+        "delta": 0.125,
+        "wins": 26,
+        "ties": 126,
+        "losses": 48
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 4,
+        "delta": 0.14,
+        "wins": 20,
+        "ties": 139,
+        "losses": 41
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 5,
+        "delta": 0.11,
+        "wins": 23,
+        "ties": 134,
+        "losses": 43
+      }
+    ]
+  },
+  {
+    "condition": "normal/linear_odds_1_to_2",
+    "episodes": 200,
+    "errors": 2.22,
+    "seconds": 0.004322806059935829,
+    "degeneracies": 0.0,
+    "type_fractions": [
+      0.0278125,
+      0.070625,
+      0.1653125,
+      0.2878125,
+      0.4484375
+    ],
+    "comparisons": [
+      {
+        "policy": "belief greedy",
+        "seed": null,
+        "delta": 0.665,
+        "wins": 9,
+        "ties": 100,
+        "losses": 91
+      },
+      {
+        "policy": "type belief greedy",
+        "seed": null,
+        "delta": -1.935,
+        "wins": 159,
+        "ties": 34,
+        "losses": 7
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 1,
+        "delta": 0.105,
+        "wins": 38,
+        "ties": 103,
+        "losses": 59
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 2,
+        "delta": 0.3,
+        "wins": 28,
+        "ties": 110,
+        "losses": 62
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 3,
+        "delta": 0.285,
+        "wins": 25,
+        "ties": 112,
+        "losses": 63
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 4,
+        "delta": 0.095,
+        "wins": 41,
+        "ties": 98,
+        "losses": 61
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 5,
+        "delta": 0.32,
+        "wins": 26,
+        "ties": 103,
+        "losses": 71
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 1,
+        "delta": 0.185,
+        "wins": 34,
+        "ties": 99,
+        "losses": 67
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 2,
+        "delta": 0.215,
+        "wins": 36,
+        "ties": 98,
+        "losses": 66
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 3,
+        "delta": 0.22,
+        "wins": 41,
+        "ties": 91,
+        "losses": 68
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 4,
+        "delta": 0.185,
+        "wins": 30,
+        "ties": 105,
+        "losses": 65
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 5,
+        "delta": 0.175,
+        "wins": 27,
+        "ties": 113,
+        "losses": 60
+      }
+    ]
+  },
+  {
+    "condition": "noise/matched",
+    "episodes": 200,
+    "errors": 3.505,
+    "seconds": 0.0046743821003474295,
+    "degeneracies": 0.0,
+    "type_fractions": [
+      0.0771875,
+      0.1165625,
+      0.2,
+      0.2684375,
+      0.3378125
+    ],
+    "comparisons": [
+      {
+        "policy": "belief greedy",
+        "seed": null,
+        "delta": -0.46,
+        "wins": 72,
+        "ties": 87,
+        "losses": 41
+      },
+      {
+        "policy": "type belief greedy",
+        "seed": null,
+        "delta": 0.61,
+        "wins": 44,
+        "ties": 59,
+        "losses": 97
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 1,
+        "delta": 0.205,
+        "wins": 58,
+        "ties": 71,
+        "losses": 71
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 2,
+        "delta": -0.18,
+        "wins": 76,
+        "ties": 61,
+        "losses": 63
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 3,
+        "delta": 0.07,
+        "wins": 67,
+        "ties": 68,
+        "losses": 65
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 4,
+        "delta": -0.045,
+        "wins": 66,
+        "ties": 80,
+        "losses": 54
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 5,
+        "delta": 0.09,
+        "wins": 70,
+        "ties": 57,
+        "losses": 73
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 1,
+        "delta": 0.18,
+        "wins": 61,
+        "ties": 67,
+        "losses": 72
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 2,
+        "delta": -0.085,
+        "wins": 72,
+        "ties": 75,
+        "losses": 53
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 3,
+        "delta": 0.085,
+        "wins": 67,
+        "ties": 58,
+        "losses": 75
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 4,
+        "delta": -0.025,
+        "wins": 68,
+        "ties": 60,
+        "losses": 72
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 5,
+        "delta": -0.055,
+        "wins": 66,
+        "ties": 78,
+        "losses": 56
+      }
+    ]
+  },
+  {
+    "condition": "noise/linear_odds_1_to_2",
+    "episodes": 200,
+    "errors": 4.84,
+    "seconds": 0.004514038566267118,
+    "degeneracies": 0.0,
+    "type_fractions": [
+      0.078125,
+      0.1159375,
+      0.19875,
+      0.268125,
+      0.3390625
+    ],
+    "comparisons": [
+      {
+        "policy": "belief greedy",
+        "seed": null,
+        "delta": -0.48,
+        "wins": 77,
+        "ties": 85,
+        "losses": 38
+      },
+      {
+        "policy": "type belief greedy",
+        "seed": null,
+        "delta": 0.685,
+        "wins": 52,
+        "ties": 42,
+        "losses": 106
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 1,
+        "delta": 0.33,
+        "wins": 59,
+        "ties": 59,
+        "losses": 82
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 2,
+        "delta": -0.165,
+        "wins": 82,
+        "ties": 50,
+        "losses": 68
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 3,
+        "delta": 0.17,
+        "wins": 70,
+        "ties": 51,
+        "losses": 79
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 4,
+        "delta": -0.04,
+        "wins": 70,
+        "ties": 65,
+        "losses": 65
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 5,
+        "delta": 0.27,
+        "wins": 63,
+        "ties": 49,
+        "losses": 88
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 1,
+        "delta": 0.285,
+        "wins": 60,
+        "ties": 53,
+        "losses": 87
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 2,
+        "delta": -0.09,
+        "wins": 78,
+        "ties": 57,
+        "losses": 65
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 3,
+        "delta": 0.115,
+        "wins": 69,
+        "ties": 51,
+        "losses": 80
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 4,
+        "delta": 0.11,
+        "wins": 66,
+        "ties": 52,
+        "losses": 82
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 5,
+        "delta": 0.05,
+        "wins": 67,
+        "ties": 63,
+        "losses": 70
+      }
+    ]
+  },
+  {
+    "condition": "oracle/matched",
+    "episodes": 200,
+    "errors": 0.78,
+    "seconds": 0.004401000214857049,
+    "degeneracies": 0.0,
+    "type_fractions": [
+      0.0165625,
+      0.0525,
+      0.1559375,
+      0.3034375,
+      0.4715625
+    ],
+    "comparisons": [
+      {
+        "policy": "belief greedy",
+        "seed": null,
+        "delta": 0.075,
+        "wins": 0,
+        "ties": 188,
+        "losses": 12
+      },
+      {
+        "policy": "type belief greedy",
+        "seed": null,
+        "delta": -2.115,
+        "wins": 158,
+        "ties": 42,
+        "losses": 0
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 1,
+        "delta": 0.065,
+        "wins": 1,
+        "ties": 187,
+        "losses": 12
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 2,
+        "delta": 0.07,
+        "wins": 1,
+        "ties": 187,
+        "losses": 12
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 3,
+        "delta": 0.025,
+        "wins": 3,
+        "ties": 185,
+        "losses": 12
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 4,
+        "delta": 0.065,
+        "wins": 1,
+        "ties": 187,
+        "losses": 12
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 5,
+        "delta": 0.07,
+        "wins": 1,
+        "ties": 187,
+        "losses": 12
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 1,
+        "delta": 0.07,
+        "wins": 1,
+        "ties": 187,
+        "losses": 12
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 2,
+        "delta": 0.075,
+        "wins": 0,
+        "ties": 188,
+        "losses": 12
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 3,
+        "delta": 0.07,
+        "wins": 1,
+        "ties": 187,
+        "losses": 12
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 4,
+        "delta": 0.07,
+        "wins": 1,
+        "ties": 187,
+        "losses": 12
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 5,
+        "delta": 0.065,
+        "wins": 2,
+        "ties": 186,
+        "losses": 12
+      }
+    ]
+  },
+  {
+    "condition": "oracle/linear_odds_1_to_2",
+    "episodes": 200,
+    "errors": 1.22,
+    "seconds": 0.004333616055373568,
+    "degeneracies": 0.0,
+    "type_fractions": [
+      0.0215625,
+      0.0609375,
+      0.1603125,
+      0.309375,
+      0.4478125
+    ],
+    "comparisons": [
+      {
+        "policy": "belief greedy",
+        "seed": null,
+        "delta": 0.255,
+        "wins": 0,
+        "ties": 164,
+        "losses": 36
+      },
+      {
+        "policy": "type belief greedy",
+        "seed": null,
+        "delta": -2.935,
+        "wins": 180,
+        "ties": 20,
+        "losses": 0
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 1,
+        "delta": 0.155,
+        "wins": 9,
+        "ties": 160,
+        "losses": 31
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 2,
+        "delta": 0.15,
+        "wins": 9,
+        "ties": 160,
+        "losses": 31
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 3,
+        "delta": 0.035,
+        "wins": 17,
+        "ties": 152,
+        "losses": 31
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 4,
+        "delta": 0.115,
+        "wins": 13,
+        "ties": 156,
+        "losses": 31
+      },
+      {
+        "policy": "observed/nstep3",
+        "seed": 5,
+        "delta": 0.16,
+        "wins": 7,
+        "ties": 163,
+        "losses": 30
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 1,
+        "delta": 0.15,
+        "wins": 8,
+        "ties": 161,
+        "losses": 31
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 2,
+        "delta": 0.2,
+        "wins": 3,
+        "ties": 163,
+        "losses": 34
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 3,
+        "delta": 0.18,
+        "wins": 5,
+        "ties": 162,
+        "losses": 33
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 4,
+        "delta": 0.165,
+        "wins": 5,
+        "ties": 161,
+        "losses": 34
+      },
+      {
+        "policy": "gain/nstep3",
+        "seed": 5,
+        "delta": 0.175,
+        "wins": 6,
+        "ties": 161,
+        "losses": 33
+      }
+    ]
+  }
+]

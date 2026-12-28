@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "particles": 1024,
+  "samples": 1024,
+  "budget": 3,
+  "input_sha256": {
+    "runs/small-graph-conditioned-v1/cases.json": "2c0dcfc49af0cedd7462a7f58fedf80b3ee84c2e31b134049de312226e33e6d6"
+  },
+  "source_sha256": {
+    "integrate_particle_policy.py": "d15b6d90364eff1c948bb3b82ee17058972214053b5411feb8ed4e22cb0af46d",
+    "exact_small_graph.py": "ab0b02d5bf61e169c4d933cbe9d3fb8c7d5678d4e2bb5cc3f6684fd85cb67b72",
+    "belief.py": "4b5e6bac5175dc80b4bfcd87ac6b4daa1c672fc4c1819d64037134ba1d870edd",
+    "sampled_planning.py": "ebb877d592d3342b32c0884f9d661d08ae2fb2a837b270080bc15f531b4adf1e",
+    "run_full_episode_guard.py": "df7073019fccd25d4e392b6a9d91f9156d363d0dc31ca8eb8f7a9b76013b524b",
+    "validate_selection_guard.py": "ab6f0353f628fb217c4469d2ea5a88db8486a8b66e6507c7de43cee8bcbc3d1b",
+    "EXACT_POLICY_PROTOCOL.md": "018ba694a432a006a4dc7e1dba7e851485d2695c436b891229de6ab39c847acb"
+  },
+  "triples": 96,
+  "output_sha256": {
+    "summary.json": "045b594ce93d2d3734f83ec797948e4e7eb450b15c74dc626bde264e3b23f4fc",
+    "cases.json": "982f81b2315d2ec27dcd71bd3ed46de531c5878ccabffa39c484a2f8b021f250"
+  }
+}

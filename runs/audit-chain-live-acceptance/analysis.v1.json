@@ -1,0 +1,15 @@
+{
+  "input": {
+    "file": "sample.csv",
+    "sha256": "a021a86f1dba67fb358416493a3eed2545803898a75ac51e4bbe512569f710b0"
+  },
+  "method": {
+    "description": "Parsed the value column from the CSV as numeric values; count is the number of parsed values, sum is their arithmetic total, and mean is sum divided by count.",
+    "tool": "Python 3 standard library (csv and hashlib)"
+  },
+  "result": {
+    "count": 3,
+    "sum": 12,
+    "mean": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "status": "in_progress",
+  "expected_trees": 192,
+  "samples": 128,
+  "particles": 1024,
+  "budget": 3,
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "wall_limit_seconds": 1800,
+  "input_sha256": {
+    "runs/small-graph-conditioned-v1/cases.json": "2c0dcfc49af0cedd7462a7f58fedf80b3ee84c2e31b134049de312226e33e6d6",
+    "runs/exact-particle-policy-v1/cases.json": "982f81b2315d2ec27dcd71bd3ed46de531c5878ccabffa39c484a2f8b021f250"
+  },
+  "source_sha256": {
+    "run_outcome_averaged.py": "1bfa71de3584ca70efaa16259ee6867336e75aa0f8eb248da89a9417d69bf201",
+    "outcome_averaged_rollout.py": "8c98e3560f1de2a174a8ddfd0bf04f99c943dfacd455e77c3e458cd8d75db9af",
+    "belief.py": "4b5e6bac5175dc80b4bfcd87ac6b4daa1c672fc4c1819d64037134ba1d870edd",
+    "sampled_planning.py": "ebb877d592d3342b32c0884f9d661d08ae2fb2a837b270080bc15f531b4adf1e",
+    "exact_small_graph.py": "ab0b02d5bf61e169c4d933cbe9d3fb8c7d5678d4e2bb5cc3f6684fd85cb67b72",
+    "integrate_particle_policy.py": "d15b6d90364eff1c948bb3b82ee17058972214053b5411feb8ed4e22cb0af46d",
+    "run_full_episode_guard.py": "df7073019fccd25d4e392b6a9d91f9156d363d0dc31ca8eb8f7a9b76013b524b",
+    "validate_selection_guard.py": "ab6f0353f628fb217c4469d2ea5a88db8486a8b66e6507c7de43cee8bcbc3d1b",
+    "OUTCOME_AVERAGED_PROTOCOL.md": "178aceeb1c7ed73f85c9a11a392a29ce6ac261cbec5d45c1be6ce35b63273734",
+    "OUTCOME_AVERAGED_ROLLOUT_DESIGN.md": "d2a27565fb872fe73077d384ea1ee6b22b8e6f4ccf860a36d3c9d880897d7a17",
+    "test_outcome_averaged_rollout.py": "f0f23fff2ec572687df0160553fc3117aa28d15d86f02fb087aa59653f9adaa0"
+  },
+  "trees": 0,
+  "runner_seconds": 0.00023075001081451774,
+  "output_sha256": {
+    "summary.json": "16b4e6fa8d087d3e48131e8ba68fca0ce69b16351fcc9441275198b8742feb4d",
+    "cases.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "run": "exact-particle-policy-v1",
+    "graph": 32000,
+    "profile": "normal-confidence",
+    "seed": 0,
+    "method": "greedy",
+    "decisions": 7
+  }
+]

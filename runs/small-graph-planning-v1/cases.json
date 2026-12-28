@@ -1,0 +1,4592 @@
+[
+  {
+    "graph": "chain",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 1,
+    "initial": 0.21219630560271993,
+    "optimal": 0.09465519728353597,
+    "greedy": 0.09465519728353597,
+    "tie_aware_greedy": 0.09465519728353597,
+    "fixed": 0.09465519728353597,
+    "fixed_nodes": [
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "chain",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 2,
+    "initial": 0.21219630560271993,
+    "optimal": 0.04788588328845758,
+    "greedy": 0.04788588328845758,
+    "tie_aware_greedy": 0.04788588328845758,
+    "fixed": 0.05055231685209759,
+    "fixed_nodes": [
+      3,
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0026664335636400055,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "chain",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 3,
+    "initial": 0.21219630560271993,
+    "optimal": 0.03012324308006175,
+    "greedy": 0.030585860706964948,
+    "tie_aware_greedy": 0.030585860706964948,
+    "fixed": 0.03608371156226175,
+    "fixed_nodes": [
+      2,
+      3,
+      4
+    ],
+    "optimal_first": 3,
+    "greedy_first": 4,
+    "gap": 0.000462617626903198,
+    "tie_aware_gap": 0.000462617626903198,
+    "adaptivity_gap": 0.005960468482199999,
+    "gap_fraction_initial": 0.0021801398737324113,
+    "relative_gap": 0.015357497387437663,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "chain",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 0.9486108204,
+    "optimal": 0.5323584656399999,
+    "greedy": 0.5323584656399999,
+    "tie_aware_greedy": 0.5323584656399999,
+    "fixed": 0.5323584656399999,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "chain",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 0.9486108204,
+    "optimal": 0.3147112434839999,
+    "greedy": 0.3147112434839999,
+    "tie_aware_greedy": 0.3147112434839999,
+    "fixed": 0.3147112434839999,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "chain",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 0.9486108204,
+    "optimal": 0.20835216261959993,
+    "greedy": 0.20835216261959993,
+    "tie_aware_greedy": 0.20835216261959993,
+    "fixed": 0.20835216261959993,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 3,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "fork",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "prior": [
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03
+    ],
+    "budget": 1,
+    "initial": 0.60064,
+    "optimal": 0.37968999999999997,
+    "greedy": 0.37968999999999997,
+    "tie_aware_greedy": 0.37968999999999997,
+    "fixed": 0.37968999999999997,
+    "fixed_nodes": [
+      3
+    ],
+    "optimal_first": 3,
+    "greedy_first": 3,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "fork",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "prior": [
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03
+    ],
+    "budget": 2,
+    "initial": 0.60064,
+    "optimal": 0.22495597,
+    "greedy": 0.22495597,
+    "tie_aware_greedy": 0.22495597,
+    "fixed": 0.24711999999999998,
+    "fixed_nodes": [
+      2,
+      3
+    ],
+    "optimal_first": 3,
+    "greedy_first": 3,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.022164029999999973,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "fork",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "prior": [
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03
+    ],
+    "budget": 3,
+    "initial": 0.60064,
+    "optimal": 0.12977466423999995,
+    "greedy": 0.12977466423999998,
+    "tie_aware_greedy": 0.12977466423999998,
+    "fixed": 0.16871199999999997,
+    "fixed_nodes": [
+      0,
+      2,
+      3
+    ],
+    "optimal_first": 3,
+    "greedy_first": 3,
+    "gap": 2.7755575615628914e-17,
+    "tie_aware_gap": 2.7755575615628914e-17,
+    "adaptivity_gap": 0.038937335760000025,
+    "gap_fraction_initial": 4.6210002023889376e-17,
+    "relative_gap": 2.1387514872933046e-16,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "fork",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 2.6235,
+    "optimal": 1.8377999999999999,
+    "greedy": 1.8377999999999999,
+    "tie_aware_greedy": 1.8377999999999999,
+    "fixed": 1.8377999999999999,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "fork",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 2.6235,
+    "optimal": 1.2266999999999997,
+    "greedy": 1.2266999999999997,
+    "tie_aware_greedy": 1.2266999999999997,
+    "fixed": 1.2266999999999997,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "fork",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 2.6235,
+    "optimal": 0.7901999999999998,
+    "greedy": 0.7901999999999999,
+    "tie_aware_greedy": 0.7901999999999999,
+    "fixed": 0.7901999999999999,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 3,
+    "greedy_first": 5,
+    "gap": 1.1102230246251565e-16,
+    "tie_aware_gap": 1.1102230246251565e-16,
+    "adaptivity_gap": 1.1102230246251565e-16,
+    "gap_fraction_initial": 4.231839240042525e-17,
+    "relative_gap": 1.4049899071439596e-16,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "diamond",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08
+    ],
+    "budget": 1,
+    "initial": 0.4136294707040001,
+    "optimal": 0.2838148578992,
+    "greedy": 0.2838148578992,
+    "tie_aware_greedy": 0.2838148578992,
+    "fixed": 0.2838148578992,
+    "fixed_nodes": [
+      2
+    ],
+    "optimal_first": 2,
+    "greedy_first": 2,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "diamond",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08
+    ],
+    "budget": 2,
+    "initial": 0.4136294707040001,
+    "optimal": 0.18787722011552,
+    "greedy": 0.18787722011552,
+    "tie_aware_greedy": 0.18787722011552,
+    "fixed": 0.19956424543471998,
+    "fixed_nodes": [
+      1,
+      2
+    ],
+    "optimal_first": 2,
+    "greedy_first": 2,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.01168702531919999,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "diamond",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08
+    ],
+    "budget": 3,
+    "initial": 0.4136294707040001,
+    "optimal": 0.108282569161376,
+    "greedy": 0.11083635334064,
+    "tie_aware_greedy": 0.11083635334064,
+    "fixed": 0.130976216689376,
+    "fixed_nodes": [
+      1,
+      2,
+      5
+    ],
+    "optimal_first": 1,
+    "greedy_first": 2,
+    "gap": 0.002553784179263996,
+    "tie_aware_gap": 0.002553784179263996,
+    "adaptivity_gap": 0.022693647528000002,
+    "gap_fraction_initial": 0.0061740866165010885,
+    "relative_gap": 0.023584443914126497,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "diamond",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.7528747679999996,
+    "optimal": 1.2524461731999998,
+    "greedy": 1.2524461731999998,
+    "tie_aware_greedy": 1.2524461731999998,
+    "fixed": 1.2524461731999998,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "diamond",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.7528747679999996,
+    "optimal": 0.8632239327999999,
+    "greedy": 0.8632239327999999,
+    "tie_aware_greedy": 0.8632239327999999,
+    "fixed": 0.8632239327999999,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "diamond",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.7528747679999996,
+    "optimal": 0.5025254723199999,
+    "greedy": 0.5025254723199999,
+    "tie_aware_greedy": 0.5025254723199999,
+    "fixed": 0.5025254723199999,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 3,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "disconnected",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15
+    ],
+    "budget": 1,
+    "initial": 0.3978406,
+    "optimal": 0.27066196,
+    "greedy": 0.27066196,
+    "tie_aware_greedy": 0.27066196,
+    "fixed": 0.27066196,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "disconnected",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15
+    ],
+    "budget": 2,
+    "initial": 0.3978406,
+    "optimal": 0.13266959386635996,
+    "greedy": 0.13266959386635996,
+    "tie_aware_greedy": 0.13266959386635996,
+    "fixed": 0.14904045999999999,
+    "fixed_nodes": [
+      1,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.016370866133640027,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "disconnected",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15
+    ],
+    "budget": 3,
+    "initial": 0.3978406,
+    "optimal": 0.06859296368235998,
+    "greedy": 0.06859296368235998,
+    "tie_aware_greedy": 0.06859296368235998,
+    "fixed": 0.10212930999999997,
+    "fixed_nodes": [
+      0,
+      1,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.03353634631763999,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "disconnected",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.32111,
+    "optimal": 0.8950499999999998,
+    "greedy": 0.8950499999999998,
+    "tie_aware_greedy": 0.8950499999999998,
+    "fixed": 0.8950499999999998,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "disconnected",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.32111,
+    "optimal": 0.62131722354,
+    "greedy": 0.62131722354,
+    "tie_aware_greedy": 0.62131722354,
+    "fixed": 0.653481,
+    "fixed_nodes": [
+      2,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.032163776460000015,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "disconnected",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.32111,
+    "optimal": 0.4031660995739999,
+    "greedy": 0.4031660995739999,
+    "tie_aware_greedy": 0.4031660995739999,
+    "fixed": 0.4126949999999999,
+    "fixed_nodes": [
+      2,
+      4,
+      5
+    ],
+    "optimal_first": 2,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.00952890042600002,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31000",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25
+    ],
+    "budget": 1,
+    "initial": 0.6709487846559999,
+    "optimal": 0.475378784656,
+    "greedy": 0.475378784656,
+    "tie_aware_greedy": 0.475378784656,
+    "fixed": 0.475378784656,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31000",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25
+    ],
+    "budget": 2,
+    "initial": 0.6709487846559999,
+    "optimal": 0.26450326261146395,
+    "greedy": 0.27331028490868,
+    "tie_aware_greedy": 0.27331028490868,
+    "fixed": 0.29953007222559996,
+    "fixed_nodes": [
+      0,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.008807022297216027,
+    "tie_aware_gap": 0.008807022297216027,
+    "adaptivity_gap": 0.03502680961413601,
+    "gap_fraction_initial": 0.01312622140262382,
+    "relative_gap": 0.03329645997657466,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31000",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25
+    ],
+    "budget": 3,
+    "initial": 0.6709487846559999,
+    "optimal": 0.14485304618587597,
+    "greedy": 0.15149773685845597,
+    "tie_aware_greedy": 0.15149773685845597,
+    "fixed": 0.17559325428495995,
+    "fixed_nodes": [
+      0,
+      4,
+      5
+    ],
+    "optimal_first": 0,
+    "greedy_first": 5,
+    "gap": 0.00664469067258,
+    "tie_aware_gap": 0.00664469067258,
+    "adaptivity_gap": 0.030740208099083982,
+    "gap_fraction_initial": 0.009903424560172323,
+    "relative_gap": 0.045871942962480115,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31000",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.7705386359999997,
+    "optimal": 1.210828636,
+    "greedy": 1.210828636,
+    "tie_aware_greedy": 1.210828636,
+    "fixed": 1.210828636,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31000",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.7705386359999997,
+    "optimal": 0.8637131141272001,
+    "greedy": 0.8637131141272001,
+    "tie_aware_greedy": 0.8637131141272001,
+    "fixed": 0.8740697715999999,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.01035665747279979,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31000",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.7705386359999997,
+    "optimal": 0.4463743092399999,
+    "greedy": 0.4463743092399999,
+    "tie_aware_greedy": 0.4463743092399999,
+    "fixed": 0.4463743092399998,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 3,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": -5.551115123125783e-17,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31001",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 1,
+    "initial": 0.4716143184319998,
+    "optimal": 0.2797496927215999,
+    "greedy": 0.2797496927215999,
+    "tie_aware_greedy": 0.2797496927215999,
+    "fixed": 0.2797496927215999,
+    "fixed_nodes": [
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31001",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 2,
+    "initial": 0.4716143184319998,
+    "optimal": 0.12819043591855997,
+    "greedy": 0.12819043591855997,
+    "tie_aware_greedy": 0.12819043591855997,
+    "fixed": 0.12819043591855997,
+    "fixed_nodes": [
+      3,
+      4
+    ],
+    "optimal_first": 3,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31001",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 3,
+    "initial": 0.4716143184319998,
+    "optimal": 0.07352270674784747,
+    "greedy": 0.07352270674784747,
+    "tie_aware_greedy": 0.07352270674784747,
+    "fixed": 0.08720401319705597,
+    "fixed_nodes": [
+      2,
+      3,
+      4
+    ],
+    "optimal_first": 3,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.013681306449208494,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31001",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.7719005159999996,
+    "optimal": 1.233404416,
+    "greedy": 1.233404416,
+    "tie_aware_greedy": 1.233404416,
+    "fixed": 1.233404416,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31001",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.7719005159999996,
+    "optimal": 0.8940055995999999,
+    "greedy": 0.8940055995999999,
+    "tie_aware_greedy": 0.8940055995999999,
+    "fixed": 0.8940055995999999,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31001",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.7719005159999996,
+    "optimal": 0.4965281592399998,
+    "greedy": 0.4965281592399998,
+    "tie_aware_greedy": 0.4965281592399998,
+    "fixed": 0.4965281592399998,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 3,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31002",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03
+    ],
+    "budget": 1,
+    "initial": 0.46976595803199994,
+    "optimal": 0.23411316144159997,
+    "greedy": 0.23411316144159997,
+    "tie_aware_greedy": 0.23411316144159997,
+    "fixed": 0.23411316144159997,
+    "fixed_nodes": [
+      3
+    ],
+    "optimal_first": 3,
+    "greedy_first": 3,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31002",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03
+    ],
+    "budget": 2,
+    "initial": 0.46976595803199994,
+    "optimal": 0.13460904057375997,
+    "greedy": 0.13460904057375997,
+    "tie_aware_greedy": 0.13460904057375997,
+    "fixed": 0.15908053189455998,
+    "fixed_nodes": [
+      2,
+      3
+    ],
+    "optimal_first": 3,
+    "greedy_first": 3,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.02447149132080001,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31002",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03
+    ],
+    "budget": 3,
+    "initial": 0.46976595803199994,
+    "optimal": 0.08827149841206397,
+    "greedy": 0.09354723070470397,
+    "tie_aware_greedy": 0.09354723070470397,
+    "fixed": 0.11076659049145597,
+    "fixed_nodes": [
+      1,
+      2,
+      3
+    ],
+    "optimal_first": 2,
+    "greedy_first": 3,
+    "gap": 0.005275732292640001,
+    "tie_aware_gap": 0.005275732292640001,
+    "adaptivity_gap": 0.022495092079392,
+    "gap_fraction_initial": 0.011230554710140627,
+    "relative_gap": 0.05976710928834728,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31002",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.7719005159999996,
+    "optimal": 1.233404416,
+    "greedy": 1.233404416,
+    "tie_aware_greedy": 1.233404416,
+    "fixed": 1.233404416,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31002",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.7719005159999996,
+    "optimal": 0.8940055995999999,
+    "greedy": 0.8940055995999999,
+    "tie_aware_greedy": 0.8940055995999999,
+    "fixed": 0.8940055995999999,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31002",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.7719005159999996,
+    "optimal": 0.4965281592399998,
+    "greedy": 0.4965281592399998,
+    "tie_aware_greedy": 0.4965281592399998,
+    "fixed": 0.4965281592399998,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 3,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31003",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08
+    ],
+    "budget": 1,
+    "initial": 0.64953804,
+    "optimal": 0.42849649199999995,
+    "greedy": 0.42849649199999995,
+    "tie_aware_greedy": 0.42849649199999995,
+    "fixed": 0.42849649199999995,
+    "fixed_nodes": [
+      2
+    ],
+    "optimal_first": 2,
+    "greedy_first": 2,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31003",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08
+    ],
+    "budget": 2,
+    "initial": 0.64953804,
+    "optimal": 0.25349549664,
+    "greedy": 0.25349549664,
+    "tie_aware_greedy": 0.25349549664,
+    "fixed": 0.26689672919999996,
+    "fixed_nodes": [
+      1,
+      2
+    ],
+    "optimal_first": 2,
+    "greedy_first": 2,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.013401232559999976,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31003",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08
+    ],
+    "budget": 3,
+    "initial": 0.64953804,
+    "optimal": 0.14467318766399997,
+    "greedy": 0.147485494704,
+    "tie_aware_greedy": 0.147485494704,
+    "fixed": 0.17717943791999996,
+    "fixed_nodes": [
+      0,
+      1,
+      2
+    ],
+    "optimal_first": 1,
+    "greedy_first": 2,
+    "gap": 0.002812307040000017,
+    "tie_aware_gap": 0.002812307040000017,
+    "adaptivity_gap": 0.032506250255999986,
+    "gap_fraction_initial": 0.004329703368874311,
+    "relative_gap": 0.019439034180483622,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31003",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 2.2503563999999994,
+    "optimal": 1.6260618599999999,
+    "greedy": 1.6260618599999999,
+    "tie_aware_greedy": 1.6260618599999999,
+    "fixed": 1.6260618599999999,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31003",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 2.2503563999999994,
+    "optimal": 1.14049944,
+    "greedy": 1.14049944,
+    "tie_aware_greedy": 1.14049944,
+    "fixed": 1.14049944,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31003",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 2.2503563999999994,
+    "optimal": 0.7432844399999998,
+    "greedy": 0.7432844399999998,
+    "tie_aware_greedy": 0.7432844399999998,
+    "fixed": 0.7432844399999998,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 3,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31004",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15
+    ],
+    "budget": 1,
+    "initial": 0.44867215999999993,
+    "optimal": 0.314731856,
+    "greedy": 0.314731856,
+    "tie_aware_greedy": 0.314731856,
+    "fixed": 0.314731856,
+    "fixed_nodes": [
+      1
+    ],
+    "optimal_first": 1,
+    "greedy_first": 1,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31004",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15
+    ],
+    "budget": 2,
+    "initial": 0.44867215999999993,
+    "optimal": 0.17755793426575994,
+    "greedy": 0.18174470599999998,
+    "tie_aware_greedy": 0.18174470599999998,
+    "fixed": 0.18174470599999998,
+    "fixed_nodes": [
+      1,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 1,
+    "gap": 0.004186771734240036,
+    "tie_aware_gap": 0.004186771734240036,
+    "adaptivity_gap": 0.004186771734240036,
+    "gap_fraction_initial": 0.009331472080282486,
+    "relative_gap": 0.02357975019000549,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31004",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15
+    ],
+    "budget": 3,
+    "initial": 0.44867215999999993,
+    "optimal": 0.09148372332418638,
+    "greedy": 0.11538405559999997,
+    "tie_aware_greedy": 0.11538405559999997,
+    "fixed": 0.11538405559999997,
+    "fixed_nodes": [
+      1,
+      4,
+      5
+    ],
+    "optimal_first": 1,
+    "greedy_first": 1,
+    "gap": 0.02390033227581359,
+    "tie_aware_gap": 0.02390033227581359,
+    "adaptivity_gap": 0.02390033227581359,
+    "gap_fraction_initial": 0.053269033398046346,
+    "relative_gap": 0.2612522906519574,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31004",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.722337,
+    "optimal": 1.088755,
+    "greedy": 1.088755,
+    "tie_aware_greedy": 1.088755,
+    "fixed": 1.088755,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31004",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.722337,
+    "optimal": 0.6699246999999999,
+    "greedy": 0.6699246999999999,
+    "tie_aware_greedy": 0.6699246999999999,
+    "fixed": 0.6699246999999999,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31004",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.722337,
+    "optimal": 0.41658750815559986,
+    "greedy": 0.41658750815559986,
+    "tie_aware_greedy": 0.41658750815559986,
+    "fixed": 0.4482787299999999,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.03169122184440004,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31005",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25
+    ],
+    "budget": 1,
+    "initial": 0.5947740699999999,
+    "optimal": 0.3941344149999999,
+    "greedy": 0.3941344149999999,
+    "tie_aware_greedy": 0.3941344149999999,
+    "fixed": 0.3941344149999999,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31005",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25
+    ],
+    "budget": 2,
+    "initial": 0.5947740699999999,
+    "optimal": 0.20991694917796,
+    "greedy": 0.20991694917796,
+    "tie_aware_greedy": 0.20991694917796,
+    "fixed": 0.2550263515,
+    "fixed_nodes": [
+      0,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.045109402322040026,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31005",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25
+    ],
+    "budget": 3,
+    "initial": 0.5947740699999999,
+    "optimal": 0.12017041284169597,
+    "greedy": 0.12806456469999994,
+    "tie_aware_greedy": 0.12806456469999994,
+    "fixed": 0.12806456469999997,
+    "fixed_nodes": [
+      0,
+      4,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.007894151858303972,
+    "tie_aware_gap": 0.007894151858303972,
+    "adaptivity_gap": 0.007894151858304,
+    "gap_fraction_initial": 0.01327252188096225,
+    "relative_gap": 0.0656913101289181,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31005",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.7234835999999996,
+    "optimal": 1.09918906,
+    "greedy": 1.09918906,
+    "tie_aware_greedy": 1.09918906,
+    "fixed": 1.09918906,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31005",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.7234835999999996,
+    "optimal": 0.68035876,
+    "greedy": 0.68035876,
+    "tie_aware_greedy": 0.68035876,
+    "fixed": 0.68035876,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31005",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.7234835999999996,
+    "optimal": 0.42797655127383993,
+    "greedy": 0.42797655127383993,
+    "tie_aware_greedy": 0.42797655127383993,
+    "fixed": 0.45871278999999987,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.030736238726159937,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31006",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 1,
+    "initial": 0.5367759881599997,
+    "optimal": 0.32554337455999993,
+    "greedy": 0.32554337455999993,
+    "tie_aware_greedy": 0.32554337455999993,
+    "fixed": 0.32554337455999993,
+    "fixed_nodes": [
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31006",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 2,
+    "initial": 0.5367759881599997,
+    "optimal": 0.16391406902959996,
+    "greedy": 0.16391406902959996,
+    "tie_aware_greedy": 0.16391406902959996,
+    "fixed": 0.19376879455999996,
+    "fixed_nodes": [
+      3,
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0298547255304,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31006",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 3,
+    "initial": 0.5367759881599997,
+    "optimal": 0.09219469978652668,
+    "greedy": 0.09219469978652668,
+    "tie_aware_greedy": 0.09219469978652668,
+    "fixed": 0.11090893865599996,
+    "fixed_nodes": [
+      2,
+      3,
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.01871423886947328,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31006",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 2.2503563999999994,
+    "optimal": 1.6260618599999999,
+    "greedy": 1.6260618599999999,
+    "tie_aware_greedy": 1.6260618599999999,
+    "fixed": 1.6260618599999999,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31006",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 2.2503563999999994,
+    "optimal": 1.14049944,
+    "greedy": 1.14049944,
+    "tie_aware_greedy": 1.14049944,
+    "fixed": 1.14049944,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31006",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 2.2503563999999994,
+    "optimal": 0.7432844399999998,
+    "greedy": 0.7432844399999998,
+    "tie_aware_greedy": 0.7432844399999998,
+    "fixed": 0.7432844399999998,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 3,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31007",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03
+    ],
+    "budget": 1,
+    "initial": 0.41260870849599984,
+    "optimal": 0.27396147907359997,
+    "greedy": 0.27396147907359997,
+    "tie_aware_greedy": 0.27396147907359997,
+    "fixed": 0.27396147907359997,
+    "fixed_nodes": [
+      2
+    ],
+    "optimal_first": 2,
+    "greedy_first": 2,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31007",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03
+    ],
+    "budget": 2,
+    "initial": 0.41260870849599984,
+    "optimal": 0.12403921257567996,
+    "greedy": 0.12403921257567996,
+    "tie_aware_greedy": 0.12403921257567996,
+    "fixed": 0.15410199159567997,
+    "fixed_nodes": [
+      2,
+      3
+    ],
+    "optimal_first": 2,
+    "greedy_first": 2,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.030062779020000013,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31007",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03
+    ],
+    "budget": 3,
+    "initial": 0.41260870849599984,
+    "optimal": 0.07545493715708797,
+    "greedy": 0.07545493715708797,
+    "tie_aware_greedy": 0.07545493715708797,
+    "fixed": 0.08937329994956796,
+    "fixed_nodes": [
+      1,
+      2,
+      3
+    ],
+    "optimal_first": 2,
+    "greedy_first": 2,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.013918362792479988,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31007",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.7127775719999998,
+    "optimal": 1.219991572,
+    "greedy": 1.219991572,
+    "tie_aware_greedy": 1.219991572,
+    "fixed": 1.219991572,
+    "fixed_nodes": [
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31007",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.7127775719999998,
+    "optimal": 0.7942359051999999,
+    "greedy": 0.7942359051999999,
+    "tie_aware_greedy": 0.7942359051999999,
+    "fixed": 0.7942359051999999,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31007",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.7127775719999998,
+    "optimal": 0.5293997558905599,
+    "greedy": 0.5293997558905599,
+    "tie_aware_greedy": 0.5293997558905599,
+    "fixed": 0.5659805069199999,
+    "fixed_nodes": [
+      2,
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.03658075102944003,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31008",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08
+    ],
+    "budget": 1,
+    "initial": 0.3681037424,
+    "optimal": 0.25508174240000003,
+    "greedy": 0.25508174240000003,
+    "tie_aware_greedy": 0.25508174240000003,
+    "fixed": 0.25508174240000003,
+    "fixed_nodes": [
+      2
+    ],
+    "optimal_first": 2,
+    "greedy_first": 2,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31008",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08
+    ],
+    "budget": 2,
+    "initial": 0.3681037424,
+    "optimal": 0.1367953953392,
+    "greedy": 0.1367953953392,
+    "tie_aware_greedy": 0.1367953953392,
+    "fixed": 0.16705715024,
+    "fixed_nodes": [
+      1,
+      2
+    ],
+    "optimal_first": 2,
+    "greedy_first": 2,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.03026175490080002,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31008",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.08,
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08
+    ],
+    "budget": 3,
+    "initial": 0.3681037424,
+    "optimal": 0.08313553366340672,
+    "greedy": 0.0941186857866464,
+    "tie_aware_greedy": 0.0941186857866464,
+    "fixed": 0.09651623024,
+    "fixed_nodes": [
+      1,
+      2,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 2,
+    "gap": 0.010983152123239678,
+    "tie_aware_gap": 0.010983152123239678,
+    "adaptivity_gap": 0.013380696576593284,
+    "gap_fraction_initial": 0.02983711073305208,
+    "relative_gap": 0.13211140458552284,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31008",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.722337,
+    "optimal": 1.088755,
+    "greedy": 1.088755,
+    "tie_aware_greedy": 1.088755,
+    "fixed": 1.088755,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31008",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.722337,
+    "optimal": 0.6699246999999999,
+    "greedy": 0.6699246999999999,
+    "tie_aware_greedy": 0.6699246999999999,
+    "fixed": 0.6699246999999999,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31008",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        2
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.722337,
+    "optimal": 0.41658750815559986,
+    "greedy": 0.41658750815559986,
+    "tie_aware_greedy": 0.41658750815559986,
+    "fixed": 0.4482787299999999,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.03169122184440004,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31009",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15
+    ],
+    "budget": 1,
+    "initial": 0.6743233581599999,
+    "optimal": 0.44932335816,
+    "greedy": 0.44932335816,
+    "tie_aware_greedy": 0.44932335816,
+    "fixed": 0.44932335816,
+    "fixed_nodes": [
+      1
+    ],
+    "optimal_first": 1,
+    "greedy_first": 1,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31009",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15
+    ],
+    "budget": 2,
+    "initial": 0.6743233581599999,
+    "optimal": 0.25984434256678557,
+    "greedy": 0.312492291816,
+    "tie_aware_greedy": 0.312492291816,
+    "fixed": 0.312492291816,
+    "fixed_nodes": [
+      0,
+      1
+    ],
+    "optimal_first": 5,
+    "greedy_first": 1,
+    "gap": 0.052647949249214454,
+    "tie_aware_gap": 0.052647949249214454,
+    "adaptivity_gap": 0.052647949249214454,
+    "gap_fraction_initial": 0.07807522698438459,
+    "relative_gap": 0.20261341358887888,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31009",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.15,
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15
+    ],
+    "budget": 3,
+    "initial": 0.6743233581599999,
+    "optimal": 0.15023042517745627,
+    "greedy": 0.18187729712399994,
+    "tie_aware_greedy": 0.18187729712399994,
+    "fixed": 0.18187729712399997,
+    "fixed_nodes": [
+      0,
+      1,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 1,
+    "gap": 0.03164687194654367,
+    "tie_aware_gap": 0.03164687194654367,
+    "adaptivity_gap": 0.0316468719465437,
+    "gap_fraction_initial": 0.04693130018941842,
+    "relative_gap": 0.2106555440361799,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31009",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.9259727999999996,
+    "optimal": 1.4723177199999997,
+    "greedy": 1.4723177199999997,
+    "tie_aware_greedy": 1.4723177199999997,
+    "fixed": 1.4723177199999997,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31009",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.9259727999999996,
+    "optimal": 1.1194748799999998,
+    "greedy": 1.1194748799999998,
+    "tie_aware_greedy": 1.1194748799999998,
+    "fixed": 1.1194748799999998,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31009",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.9259727999999996,
+    "optimal": 0.7226514084997598,
+    "greedy": 0.7226514084997598,
+    "tie_aware_greedy": 0.7226514084997598,
+    "fixed": 0.7268240319999998,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.004172623500239947,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31010",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25
+    ],
+    "budget": 1,
+    "initial": 0.5922393699999998,
+    "optimal": 0.39730278999999996,
+    "greedy": 0.39730278999999996,
+    "tie_aware_greedy": 0.39730278999999996,
+    "fixed": 0.39730278999999996,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31010",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25
+    ],
+    "budget": 2,
+    "initial": 0.5922393699999998,
+    "optimal": 0.21421050732795996,
+    "greedy": 0.21421050732795996,
+    "tie_aware_greedy": 0.21421050732795996,
+    "fixed": 0.258697939,
+    "fixed_nodes": [
+      0,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.04448743167204003,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31010",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.25,
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25
+    ],
+    "budget": 3,
+    "initial": 0.5922393699999998,
+    "optimal": 0.12192686221249116,
+    "greedy": 0.12507060569271516,
+    "tie_aware_greedy": 0.12507060569271516,
+    "fixed": 0.12777083769999997,
+    "fixed_nodes": [
+      0,
+      4,
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.003143743480224004,
+    "tie_aware_gap": 0.003143743480224004,
+    "adaptivity_gap": 0.005843975487508812,
+    "gap_fraction_initial": 0.0053082311637336855,
+    "relative_gap": 0.02578384634179435,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31010",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.7022987999999994,
+    "optimal": 1.1638026999999997,
+    "greedy": 1.1638026999999997,
+    "tie_aware_greedy": 1.1638026999999997,
+    "fixed": 1.1638026999999997,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31010",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.7022987999999994,
+    "optimal": 0.6782402799999998,
+    "greedy": 0.6782402799999998,
+    "tie_aware_greedy": 0.6782402799999998,
+    "fixed": 0.6782402799999998,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31010",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.7022987999999994,
+    "optimal": 0.44219312816823986,
+    "greedy": 0.44219312816823986,
+    "tie_aware_greedy": 0.44219312816823986,
+    "fixed": 0.46136088999999986,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.01916776183176,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31011",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 1,
+    "initial": 0.40705435879999985,
+    "optimal": 0.19582174519999995,
+    "greedy": 0.19582174519999995,
+    "tie_aware_greedy": 0.19582174519999995,
+    "fixed": 0.19582174519999995,
+    "fixed_nodes": [
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31011",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 2,
+    "initial": 0.40705435879999985,
+    "optimal": 0.10002805770288606,
+    "greedy": 0.10002805770288606,
+    "tie_aware_greedy": 0.10002805770288606,
+    "fixed": 0.11754764467999997,
+    "fixed_nodes": [
+      3,
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.017519586977113907,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31011",
+    "profile": "type-prior",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.01,
+      0.03,
+      0.08,
+      0.15,
+      0.25,
+      0.01
+    ],
+    "budget": 3,
+    "initial": 0.40705435879999985,
+    "optimal": 0.06237773536556267,
+    "greedy": 0.06237773536556267,
+    "tie_aware_greedy": 0.06237773536556267,
+    "fixed": 0.07643397571999998,
+    "fixed_nodes": [
+      2,
+      3,
+      4
+    ],
+    "optimal_first": 4,
+    "greedy_first": 4,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.01405624035443731,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  },
+  {
+    "graph": "layered-31011",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 1,
+    "initial": 1.7022987999999994,
+    "optimal": 1.1638026999999997,
+    "greedy": 1.1638026999999997,
+    "tie_aware_greedy": 1.1638026999999997,
+    "fixed": 1.1638026999999997,
+    "fixed_nodes": [
+      5
+    ],
+    "optimal_first": 5,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 13
+  },
+  {
+    "graph": "layered-31011",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 2,
+    "initial": 1.7022987999999994,
+    "optimal": 0.6782402799999998,
+    "greedy": 0.6782402799999998,
+    "tie_aware_greedy": 0.6782402799999998,
+    "fixed": 0.6782402799999998,
+    "fixed_nodes": [
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.0,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 133
+  },
+  {
+    "graph": "layered-31011",
+    "profile": "heterogeneous",
+    "parents": [
+      [],
+      [],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "prior": [
+      0.05,
+      0.15,
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "budget": 3,
+    "initial": 1.7022987999999994,
+    "optimal": 0.44219312816823986,
+    "greedy": 0.44219312816823986,
+    "tie_aware_greedy": 0.44219312816823986,
+    "fixed": 0.46136088999999986,
+    "fixed_nodes": [
+      3,
+      4,
+      5
+    ],
+    "optimal_first": 4,
+    "greedy_first": 5,
+    "gap": 0.0,
+    "tie_aware_gap": 0.0,
+    "adaptivity_gap": 0.01916776183176,
+    "gap_fraction_initial": 0.0,
+    "relative_gap": 0.0,
+    "recursion_nodes": 1093
+  }
+]

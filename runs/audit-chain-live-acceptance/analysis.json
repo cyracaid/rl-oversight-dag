@@ -1,0 +1,15 @@
+{
+  "input": {
+    "file": "sample.csv",
+    "sha256": "889ab2e399b45c5943909a1aade9d5798e8a892845924cae48288e82e131bff0"
+  },
+  "method": {
+    "description": "Parsed value column; arithmetic count, sum and mean. Cross-checked with Python csv/hashlib.",
+    "tool": "Node.js and Python standard libraries"
+  },
+  "result": {
+    "count": 3,
+    "sum": 15,
+    "mean": 5
+  }
+}

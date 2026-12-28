@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "evidence": "post-hoc failure diagnosis, no tuning",
+  "input_sha256": {
+    "runs/sampled-frozen-check-v1/cases.json": "86e55105de4b384cde3b843d6cf94c80ba0e58ca7d3fbe5be368fd1273114844",
+    "runs/small-graph-conditioned-v1/cases.json": "2c0dcfc49af0cedd7462a7f58fedf80b3ee84c2e31b134049de312226e33e6d6"
+  },
+  "source_sha256": {
+    "diagnose_graph_32005.py": "0093eef6a105545dfd6dfc8c424791fe67ff88bc7ff33e5597420ab9cc8a3f77",
+    "sampled_planning.py": "ebb877d592d3342b32c0884f9d661d08ae2fb2a837b270080bc15f531b4adf1e",
+    "belief.py": "4b5e6bac5175dc80b4bfcd87ac6b4daa1c672fc4c1819d64037134ba1d870edd",
+    "exact_small_graph.py": "ab0b02d5bf61e169c4d933cbe9d3fb8c7d5678d4e2bb5cc3f6684fd85cb67b72",
+    "calibrate_sampled_planning.py": "58565c6dd448f9266039b11758f9a35c2377f11f5be9376d2f2e1386be0341ef"
+  },
+  "output_sha256": {
+    "cases.json": "4f7263c993a5af940a8382a40f5e55ec712ea32818e632f76cce432ac03dc246"
+  }
+}

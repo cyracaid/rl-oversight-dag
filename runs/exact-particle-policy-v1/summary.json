@@ -1,0 +1,80 @@
+[
+  {
+    "profile": "normal-confidence",
+    "method": "greedy",
+    "cases": 48,
+    "errors": 0.07994781813277428,
+    "expected_simulated_reviews": 0.0,
+    "expected_degeneracies": 6.262414996464423e-05,
+    "tree_seconds": 0.0018523246441570034,
+    "delta": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 48
+  },
+  {
+    "profile": "normal-confidence",
+    "method": "rollout",
+    "cases": 48,
+    "errors": 0.07890057171119136,
+    "expected_simulated_reviews": 32768.0,
+    "expected_degeneracies": 6.353233578731316e-05,
+    "tree_seconds": 4.187416993082176,
+    "delta": -0.0010472464215829232,
+    "wins": 11,
+    "losses": 7,
+    "ties": 30
+  },
+  {
+    "profile": "normal-confidence",
+    "method": "guarded",
+    "cases": 48,
+    "errors": 0.07928156644628503,
+    "expected_simulated_reviews": 35606.191175220854,
+    "expected_degeneracies": 6.248031353280383e-05,
+    "tree_seconds": 4.462706401831383,
+    "delta": -0.0006662516864892413,
+    "wins": 3,
+    "losses": 0,
+    "ties": 45
+  },
+  {
+    "profile": "type-prior",
+    "method": "greedy",
+    "cases": 48,
+    "errors": 0.10656468516579849,
+    "expected_simulated_reviews": 0.0,
+    "expected_degeneracies": 2.91595545e-05,
+    "tree_seconds": 0.0021478376887292447,
+    "delta": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "ties": 48
+  },
+  {
+    "profile": "type-prior",
+    "method": "rollout",
+    "cases": 48,
+    "errors": 0.10091426587145425,
+    "expected_simulated_reviews": 32768.0,
+    "expected_degeneracies": 0.0,
+    "tree_seconds": 4.856327440958921,
+    "delta": -0.005650419294344251,
+    "wins": 27,
+    "losses": 11,
+    "ties": 10
+  },
+  {
+    "profile": "type-prior",
+    "method": "guarded",
+    "cases": 48,
+    "errors": 0.10432145422971073,
+    "expected_simulated_reviews": 38447.102689837346,
+    "expected_degeneracies": 2.91595545e-05,
+    "tree_seconds": 5.423654083311097,
+    "delta": -0.002243230936087762,
+    "wins": 5,
+    "losses": 1,
+    "ties": 42
+  }
+]
