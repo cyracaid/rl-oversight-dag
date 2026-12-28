@@ -1,0 +1,21 @@
+supp_sketch.py sha256 5289976a8b5e392750e236971c442683203564dd3d0b62d3970ed7b17d719127
+方案A_固定清单对照_草稿.md sha256 e3c6d73caf4d17495bc3a0b12c3818976698f1450ef2d00cebd0c3575aee951e
+方案B_查出概率随位置变_草稿.md sha256 a53b5103ffce7b9e6d9167756b71a99295f9050aefc287560ac2d924b08c34d3
+gate 1: the analysis code against the point values of expert-scaling-v1
+  ba, replication: same point value as v1
+  ba, gain_shrinks_with_budget: same point value as v1
+  ba, fixed_budget: same point value as v1
+  er, replication: same point value as v1
+  er, gain_shrinks_with_budget: same point value as v1
+  er, fixed_budget: same point value as v1
+  modular, replication: same point value as v1
+  modular, gain_shrinks_with_budget: same point value as v1
+  modular, fixed_budget: same point value as v1
+gate 2: the simulation code against the saved curves of expert-scaling-v1
+reproduction of expert-scaling-v1 on 30 graphs: 0 difference(s)
+200 graphs per family, sizes and budgets {500: 200, 200: 50, 2000: 50}, 7 conditions
+  600 of 1800 graphs, 1256s
+  1200 of 1800 graphs, 2698s
+  1800 of 1800 graphs, 2890s
+hard checks: 0 failure(s)
+2900s

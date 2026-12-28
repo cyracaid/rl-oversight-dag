@@ -1,0 +1,11 @@
+supp_sketch.py sha256 5289976a8b5e392750e236971c442683203564dd3d0b62d3970ed7b17d719127
+方案A_固定清单对照_草稿.md sha256 e3c6d73caf4d17495bc3a0b12c3818976698f1450ef2d00cebd0c3575aee951e
+方案B_查出概率随位置变_草稿.md sha256 a53b5103ffce7b9e6d9167756b71a99295f9050aefc287560ac2d924b08c34d3
+learning the checklist on 200 graphs per family
+checklist frozen, sha256 0a9dc07a3aebbde323280e72dcf4241821f9bc719dc2ac62b8e9cd48247b53b7
+confirmation: 200 graphs per family
+  200 of 600 graphs, 159s
+  400 of 600 graphs, 356s
+  600 of 600 graphs, 470s
+hard checks: 0 failure(s)
+473s

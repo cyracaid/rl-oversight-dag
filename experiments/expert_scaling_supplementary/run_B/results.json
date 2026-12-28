@@ -1,0 +1,874 @@
+{
+ "meta": {
+  "study": "catch",
+  "seeds": [
+   202000,
+   202199
+  ],
+  "cells": {
+   "500": 200,
+   "200": 50,
+   "2000": 50
+  },
+  "profiles": {
+   "down_mild": [
+    0.9,
+    0.65
+   ],
+   "down_strong": [
+    0.9,
+    0.3
+   ],
+   "up_strong": [
+    0.3,
+    0.9
+   ]
+  },
+  "conditions": [
+   "flat",
+   "down_mild",
+   "down_strong",
+   "up_strong",
+   "matched:down_mild",
+   "matched:down_strong",
+   "matched:up_strong"
+  ],
+  "policies": [
+   "none",
+   "random",
+   "confidence",
+   "marginal",
+   "marginal_aware"
+  ],
+  "p_catch_flat": 0.9,
+  "bootstrap_reps": 2000,
+  "bootstrap_seed": 20261227,
+  "hard_check_failures": 0,
+  "repository": {
+   "commit": "2ca95398778f51596e6506cc60f44d65b2b8c942",
+   "tracked_files_modified": false
+  },
+  "files": {
+   "supp_sketch.py": "5289976a8b5e392750e236971c442683203564dd3d0b62d3970ed7b17d719127",
+   "\u65b9\u6848A_\u56fa\u5b9a\u6e05\u5355\u5bf9\u7167_\u8349\u7a3f.md": "e3c6d73caf4d17495bc3a0b12c3818976698f1450ef2d00cebd0c3575aee951e",
+   "\u65b9\u6848B_\u67e5\u51fa\u6982\u7387\u968f\u4f4d\u7f6e\u53d8_\u8349\u7a3f.md": "a53b5103ffce7b9e6d9167756b71a99295f9050aefc287560ac2d924b08c34d3"
+  }
+ },
+ "families": {
+  "ba": {
+   "flat": {
+    "replication": {
+     "value": 11.84,
+     "lo": 7.659625,
+     "hi": 16.555749999999996,
+     "censored_share": 0.0,
+     "wins": 86,
+     "ties": 37,
+     "losses": 77,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.19995458158283197,
+     "lo": 0.14396755169146472,
+     "hi": 0.2528609577844138,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.18662942536755844,
+     "lo": -0.2372007257226516,
+     "hi": -0.13626447962427968,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "down_mild": {
+    "replication": {
+     "value": 10.595,
+     "lo": 6.78975,
+     "hi": 15.040249999999999,
+     "censored_share": 0.0,
+     "wins": 88,
+     "ties": 43,
+     "losses": 69,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.1879187010332689,
+     "lo": 0.13448105088664294,
+     "hi": 0.23839854165654678,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.17385576339771058,
+     "lo": -0.23069549001316078,
+     "hi": -0.11815283806566196,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": -0.05,
+     "lo": -0.1,
+     "hi": 0.0,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "down_strong": {
+    "replication": {
+     "value": 9.55,
+     "lo": 5.974875,
+     "hi": 13.75525,
+     "censored_share": 0.0,
+     "wins": 81,
+     "ties": 63,
+     "losses": 56,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.1670262291359147,
+     "lo": 0.1177481094131994,
+     "hi": 0.21461365560547746,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.14576402478606143,
+     "lo": -0.2055168279056675,
+     "hi": -0.08534834354454428,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": -0.1,
+     "lo": -0.190125,
+     "hi": -0.015,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "up_strong": {
+    "replication": {
+     "value": 2.38,
+     "lo": 0.935,
+     "hi": 4.120499999999997,
+     "censored_share": 0.0,
+     "wins": 57,
+     "ties": 72,
+     "losses": 71,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.05717043261042343,
+     "lo": 0.02881026267048004,
+     "hi": 0.08926534781070955,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.16404402180253508,
+     "lo": -0.23591775632612674,
+     "hi": -0.09312319135616404,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": -0.015,
+     "lo": -0.26,
+     "hi": 0.19,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "matched:down_mild": {
+    "replication": {
+     "value": 8.495,
+     "lo": 5.019625,
+     "hi": 12.320374999999999,
+     "censored_share": 0.0,
+     "wins": 82,
+     "ties": 51,
+     "losses": 67,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.1577722266379017,
+     "lo": 0.11265779270823048,
+     "hi": 0.2014594355433087,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.18626368658103365,
+     "lo": -0.2575801978112635,
+     "hi": -0.11634435516524098,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": -0.03,
+     "lo": -0.18,
+     "hi": 0.08,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "matched:down_strong": {
+    "replication": {
+     "value": 5.455,
+     "lo": 2.894375,
+     "hi": 8.485124999999998,
+     "censored_share": 0.0,
+     "wins": 63,
+     "ties": 79,
+     "losses": 58,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.10650618825933911,
+     "lo": 0.06938241453547847,
+     "hi": 0.14520630262015366,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.1655190048588513,
+     "lo": -0.24063890135653085,
+     "hi": -0.09051332225989045,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": -0.065,
+     "lo": -0.25,
+     "hi": 0.075,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "matched:up_strong": {
+    "replication": {
+     "value": 7.805,
+     "lo": 4.5497499999999995,
+     "hi": 11.390999999999995,
+     "censored_share": 0.0,
+     "wins": 77,
+     "ties": 60,
+     "losses": 63,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.14011581696377862,
+     "lo": 0.09772051032227398,
+     "hi": 0.18300828225887147,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.16367054801928504,
+     "lo": -0.23338215115458621,
+     "hi": -0.09049628712039329,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": -0.05,
+     "lo": -0.23,
+     "hi": 0.08512499999999933,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   }
+  },
+  "er": {
+   "flat": {
+    "replication": {
+     "value": 3.345,
+     "lo": 2.62,
+     "hi": 4.110125,
+     "censored_share": 0.0,
+     "wins": 119,
+     "ties": 29,
+     "losses": 52,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.10065840865974784,
+     "lo": 0.0780304879149297,
+     "hi": 0.1234366306887727,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.4417410384443826,
+     "lo": -0.4796201402719551,
+     "hi": -0.4007126726638666,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "down_mild": {
+    "replication": {
+     "value": 3.175,
+     "lo": 2.5298749999999997,
+     "hi": 3.8351249999999992,
+     "censored_share": 0.0,
+     "wins": 122,
+     "ties": 31,
+     "losses": 47,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.09753375739314807,
+     "lo": 0.07582347583582696,
+     "hi": 0.11859391598688945,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.3963577076835306,
+     "lo": -0.433128634519959,
+     "hi": -0.35715844489320064,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.07,
+     "lo": -0.13,
+     "hi": 0.315,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "down_strong": {
+    "replication": {
+     "value": 2.91,
+     "lo": 2.345,
+     "hi": 3.505,
+     "censored_share": 0.0,
+     "wins": 124,
+     "ties": 39,
+     "losses": 37,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.09117286017185577,
+     "lo": 0.07102820667455859,
+     "hi": 0.11057192923776872,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.332209894722009,
+     "lo": -0.369026628400861,
+     "hi": -0.2933030996739299,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": -0.005,
+     "lo": -0.185,
+     "hi": 0.2,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "up_strong": {
+    "replication": {
+     "value": 0.47,
+     "lo": 0.235,
+     "hi": 0.7351249999999993,
+     "censored_share": 0.0,
+     "wins": 54,
+     "ties": 112,
+     "losses": 34,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.01830152884722691,
+     "lo": 0.01090515966159317,
+     "hi": 0.026005866162842162,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.13465128498859924,
+     "lo": -0.1659828083993615,
+     "hi": -0.10379581968991759,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.075,
+     "lo": -0.045,
+     "hi": 0.175,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "matched:down_mild": {
+    "replication": {
+     "value": 2.51,
+     "lo": 1.935,
+     "hi": 3.1,
+     "censored_share": 0.0,
+     "wins": 118,
+     "ties": 35,
+     "losses": 47,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.07990179667447828,
+     "lo": 0.05986765937631862,
+     "hi": 0.09879335624044015,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.3540100189001971,
+     "lo": -0.3950413587184549,
+     "hi": -0.31198033542795756,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.0,
+     "lo": -0.07,
+     "hi": 0.06012499999999932,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "matched:down_strong": {
+    "replication": {
+     "value": 1.75,
+     "lo": 1.335,
+     "hi": 2.215124999999999,
+     "censored_share": 0.0,
+     "wins": 106,
+     "ties": 55,
+     "losses": 39,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.06260462002008704,
+     "lo": 0.04621622386328274,
+     "hi": 0.07930694066274684,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.26665324567158344,
+     "lo": -0.3054669144344784,
+     "hi": -0.22546427057307658,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.05,
+     "lo": -0.025,
+     "hi": 0.125,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "matched:up_strong": {
+    "replication": {
+     "value": 0.965,
+     "lo": 0.685,
+     "hi": 1.265,
+     "censored_share": 0.0,
+     "wins": 81,
+     "ties": 95,
+     "losses": 24,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.03615667894208241,
+     "lo": 0.026297304559408017,
+     "hi": 0.04553564751260915,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.17694785256310963,
+     "lo": -0.21166677779331433,
+     "hi": -0.14268532266955886,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.025,
+     "lo": -0.045,
+     "hi": 0.105,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   }
+  },
+  "modular": {
+   "flat": {
+    "replication": {
+     "value": 1.6,
+     "lo": 1.1098750000000002,
+     "hi": 2.130124999999999,
+     "censored_share": 0.0,
+     "wins": 82,
+     "ties": 67,
+     "losses": 51,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.06439889518825415,
+     "lo": 0.045583607453185036,
+     "hi": 0.08526230608297479,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.4204960334748483,
+     "lo": -0.4478879319076307,
+     "hi": -0.3911016193237529,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "down_mild": {
+    "replication": {
+     "value": 1.41,
+     "lo": 0.9398749999999999,
+     "hi": 1.8901249999999992,
+     "censored_share": 0.0,
+     "wins": 77,
+     "ties": 79,
+     "losses": 44,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.05654891699374909,
+     "lo": 0.03950335458729084,
+     "hi": 0.07514646807305231,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.35119735449576484,
+     "lo": -0.38048926968853436,
+     "hi": -0.3222760599334323,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.005,
+     "lo": -0.09,
+     "hi": 0.085,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "down_strong": {
+    "replication": {
+     "value": 1.17,
+     "lo": 0.76475,
+     "hi": 1.63,
+     "censored_share": 0.0,
+     "wins": 67,
+     "ties": 95,
+     "losses": 38,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.05582206716092453,
+     "lo": 0.04016325737912291,
+     "hi": 0.07311876680379845,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.24166727831003865,
+     "lo": -0.273809593514367,
+     "hi": -0.20823444141779196,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.1,
+     "lo": -0.04,
+     "hi": 0.245,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "up_strong": {
+    "replication": {
+     "value": 0.61,
+     "lo": 0.304875,
+     "hi": 0.96,
+     "censored_share": 0.0,
+     "wins": 51,
+     "ties": 109,
+     "losses": 40,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.028056403547027098,
+     "lo": 0.015361773402924337,
+     "hi": 0.04142030280959634,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.25816369350758084,
+     "lo": -0.2944134483402234,
+     "hi": -0.2234266264078096,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.26,
+     "lo": 0.135,
+     "hi": 0.395,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "matched:down_mild": {
+    "replication": {
+     "value": 1.135,
+     "lo": 0.705,
+     "hi": 1.6001249999999994,
+     "censored_share": 0.0,
+     "wins": 70,
+     "ties": 80,
+     "losses": 50,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.054368367495275516,
+     "lo": 0.037470717324106284,
+     "hi": 0.07300782886279122,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.3421410551198699,
+     "lo": -0.37464128722902745,
+     "hi": -0.3110961560650419,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": -0.015,
+     "lo": -0.07,
+     "hi": 0.035,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "matched:down_strong": {
+    "replication": {
+     "value": 0.85,
+     "lo": 0.48,
+     "hi": 1.2601249999999993,
+     "censored_share": 0.0,
+     "wins": 60,
+     "ties": 99,
+     "losses": 41,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.04622764936764079,
+     "lo": 0.031776248352613834,
+     "hi": 0.06290327719193654,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.2052707348176166,
+     "lo": -0.2392423877329767,
+     "hi": -0.17178024262080707,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.005,
+     "lo": -0.105,
+     "hi": 0.095,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   },
+   "matched:up_strong": {
+    "replication": {
+     "value": 0.81,
+     "lo": 0.45,
+     "hi": 1.195,
+     "censored_share": 0.0,
+     "wins": 55,
+     "ties": 110,
+     "losses": 35,
+     "verdict": "replicates"
+    },
+    "gain_shrinks_with_budget": {
+     "value": 0.03736008140718139,
+     "lo": 0.024192081847608224,
+     "hi": 0.05247148998417765,
+     "censored_share": 0.0,
+     "verdict": "shrinks with budget"
+    },
+    "fixed_budget": {
+     "value": -0.2529942124944934,
+     "lo": -0.2874011210051607,
+     "hi": -0.2171691015448998,
+     "censored_share": 0.0,
+     "verdict": "falls with size"
+    },
+    "knowing_helps": {
+     "value": 0.035,
+     "lo": -0.035,
+     "hi": 0.1,
+     "censored_share": 0.0
+    },
+    "same_as_flat": {
+     "replication": true,
+     "gain_shrinks_with_budget": true,
+     "fixed_budget": true
+    }
+   }
+  }
+ },
+ "overall": {
+  "down_mild": {
+   "replication": true,
+   "gain_shrinks_with_budget": true,
+   "fixed_budget": true
+  },
+  "down_strong": {
+   "replication": true,
+   "gain_shrinks_with_budget": true,
+   "fixed_budget": true
+  },
+  "up_strong": {
+   "replication": true,
+   "gain_shrinks_with_budget": true,
+   "fixed_budget": true
+  },
+  "matched:down_mild": {
+   "replication": true,
+   "gain_shrinks_with_budget": true,
+   "fixed_budget": true
+  },
+  "matched:down_strong": {
+   "replication": true,
+   "gain_shrinks_with_budget": true,
+   "fixed_budget": true
+  },
+  "matched:up_strong": {
+   "replication": true,
+   "gain_shrinks_with_budget": true,
+   "fixed_budget": true
+  }
+ }
+}
