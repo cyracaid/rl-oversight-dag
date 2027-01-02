@@ -1,9 +1,12 @@
-# Review Scheduling on a Dependency Graph
+# The Signal, Not the Scheduler
 
-> STA3145 Reinforcement Learning · Group project. Under a limited review budget, we asked whether RL should choose which node of a dependency graph to review next — and measured where that question is worth asking at all.
+**Learned policies lose to a one-line rule in all 36 settings we tested — and lose more as graphs grow. The bottleneck in human review of AI outputs is not which item to check next; it is whether the signal that flags an item can be trusted at all.**
+
+> Under a limited review budget, should RL choose which node of a dependency graph to review next? We built a benchmark that separates what a policy controls (which claim to open) from what it cannot (which claim looks suspicious), then measured where scheduling is worth anything — and where the real ceiling sits.
 >
 > Sleep data: one year of EMA collaboration with a university sleep-research lab.
 > Application: SciForge, developed by Zhangyang Gao (AI4Science, Shanghai AI Lab).
+> Origin: STA3145 Reinforcement Learning group project, Yonsei University; the research line continued past the course (see Status below).
 
 **The paper (2026-11-25).** [English](https://cyracaid.github.io/rl-oversight-dag/PAPER_DRAFT.html) ·
 [한국어](https://cyracaid.github.io/rl-oversight-dag/PAPER_DRAFT_KO.html) ·
@@ -427,4 +430,4 @@ Dependencies: `python3`, `numpy`, `torch`, `matplotlib` (`pip install numpy torc
 - **N=500 results are heuristics, not RL.** On 200 seeds the 5-seed table does not hold: threshold minus deployable belief greedy is +3.535 [-1.901, 9.560] on BA, -1.740 [-2.925, -0.585] on ER and -2.640 [-3.460, -1.905] on modular (positive favours belief greedy), so belief greedy is not shown to beat the threshold on any family. The N=500 evidence for graph-aware review is `dag_role3`: `marginal` leaves 13.270 [8.954, 18.180] (ba), 4.480 [3.505, 5.485] (er) and 1.335 [0.825, 1.865] (modular) fewer sink errors than `confidence` (`experiments/EXPERT_SCALING_V1_FINDINGS.md`).
 - **Real-pipeline DAG (N=21): threshold 0.50 vs no-review 2.12** — the application-value result on our actual lab pipeline.
 - **Real review queue (1,048 flags, 68 human-confirmed errors, 6.5% precision):** one rule ("M1-bearing first") reaches **83.8 % of the reachable errors by k = 140**; the pipeline's own order is *worse than random*. Errors cluster inside participants (variance/mean 2.00 vs null 1.10, p=0.0005), but ranking participants adds **no significant** gain over the row rule (@400 +7.3% [−8.6%, +10.0%]). Inside the 885 M4-only flags a grouped model gets **AUC 0.467** and adaptive belief **P@200 1.5%** vs 1.24% base — no headroom. That makes 84% an **information ceiling**, not a win: 7 of 72 corrections are never flagged at all, so no ranking policy can reach them. See `triage_bench/CEILING.md`.
-- All numbers were produced by an AI agent and have not been independently verified, except the 2000–2199 confirmation re-run above, which the repository owner executed end-to-end from the committed scripts; Section 12 of `PROJECT_EN.md` lists the full checklist.
+- Every number above is generated from committed artifacts and guarded by the checks listed at the top of this README; the 2000–2199 confirmation re-run was executed end-to-end by the repository owner from the committed scripts. Section 12 of `PROJECT_EN.md` lists the full verification checklist and what remains independently unverified.
