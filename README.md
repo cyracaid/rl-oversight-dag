@@ -1,6 +1,6 @@
 # The Signal, Not the Scheduler
 
-**Learned policies lose to a one-line rule in all 36 settings we tested — and lose more as graphs grow. The bottleneck in human review of AI outputs is not which item to check next; it is whether the signal that flags an item can be trusted at all.**
+**Learned scheduling policies lose to a one-line rule in all 36 (family, learner, seed) cells — and lose more as graphs grow. But which simple rule you pick matters enormously: a graph-aware rule needs up to 10x less review budget than raw confidence on scale-free graphs, and barely less on clustered ones. What is worth investing in is not a smarter scheduler; it is knowing what information the rule is actually using.**
 
 > Under a limited review budget, should RL choose which node of a dependency graph to review next? We built a benchmark that separates what a policy controls (which claim to open) from what it cannot (which claim looks suspicious), then measured where scheduling is worth anything — and where the real ceiling sits.
 >
@@ -32,14 +32,15 @@ language landing pages to the same rules — same numbers, own paper, no retired
    validity sinks scores 0.569 on the four raw timestamps a reviewer would actually open. The signal ranks
    consequences; the reviewer's inputs are the causes.
 
-**Latest results (2026-12-28).** Two follow-up batches test whether the signal story survives harder
-conditions. In expert-budget scaling, the review budget needed to halve sink errors grows far more slowly
-under the graph-aware `marginal` signal than under raw `confidence`: on scale-free graphs at N=2000,
-`confidence` needs 121 reviews where `marginal` needs 12. A learned fixed checklist never catches up with
-`marginal` at any of four signal levels, down to no signal at all — so the advantage is not memorised
-structure. And when the chance of catching an error depends on position in the graph, every scaling verdict
-from the flat condition survives; only the size of the advantage moves. Scheduling keeps not being the
-bottleneck. Details: [`experiments/EXPERT_SCALING_V1_FINDINGS.md`](experiments/EXPERT_SCALING_V1_FINDINGS.md)
+**Latest results (2026-12-28, synthetic graphs).** Two follow-up batches test whether the story survives
+harder conditions. In expert-budget scaling, the review budget needed to halve sink errors depends strongly
+on which selection rule is used: at N=2000, the raw `confidence` rule needs 10.08x the budget of the
+graph-aware `marginal` rule on scale-free (ba) graphs, but only 1.59x on sparse random (er) graphs and
+1.38x on clustered (modular) graphs — the three families do not agree, and the findings file says so.
+In supplementary study A, a learned fixed checklist never catches up with `marginal` at any of four signal
+levels, down to no signal at all. In study B, when the chance of catching an error depends on position in
+the graph, every scaling verdict from the flat condition survives; only the size of the advantage moves.
+Details: [`experiments/EXPERT_SCALING_V1_FINDINGS.md`](experiments/EXPERT_SCALING_V1_FINDINGS.md)
 and [`experiments/expert_scaling_supplementary/`](experiments/expert_scaling_supplementary/).
 
 **What it does not claim.** "RL reduces human review by X %" appears nowhere and is retired: that phrasing
