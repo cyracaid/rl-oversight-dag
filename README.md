@@ -32,6 +32,16 @@ language landing pages to the same rules — same numbers, own paper, no retired
    validity sinks scores 0.569 on the four raw timestamps a reviewer would actually open. The signal ranks
    consequences; the reviewer's inputs are the causes.
 
+**Latest results (2026-12-28).** Two follow-up batches test whether the signal story survives harder
+conditions. In expert-budget scaling, the review budget needed to halve sink errors grows far more slowly
+under the graph-aware `marginal` signal than under raw `confidence`: on scale-free graphs at N=2000,
+`confidence` needs 121 reviews where `marginal` needs 12. A learned fixed checklist never catches up with
+`marginal` at any of four signal levels, down to no signal at all — so the advantage is not memorised
+structure. And when the chance of catching an error depends on position in the graph, every scaling verdict
+from the flat condition survives; only the size of the advantage moves. Scheduling keeps not being the
+bottleneck. Details: [`experiments/EXPERT_SCALING_V1_FINDINGS.md`](experiments/EXPERT_SCALING_V1_FINDINGS.md)
+and [`experiments/expert_scaling_supplementary/`](experiments/expert_scaling_supplementary/).
+
 **What it does not claim.** "RL reduces human review by X %" appears nowhere and is retired: that phrasing
 came from legacy seeds 1–20, and [`RETIRED_NUMBERS.md`](RETIRED_NUMBERS.md) lists it with every other value
 that may no longer be written, together with the guard that enforces the list. The paper also does not claim a
