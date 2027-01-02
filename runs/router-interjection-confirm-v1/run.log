@@ -1,0 +1,89 @@
+
+== cost=0 drift_owner
+silent                     th=0.00 loss=7.400 sink=7.400 prec=0.00 fa=0.00
+reactive                   th=0.00 loss=6.374 sink=6.374 prec=0.90 fa=0.00
+confidence                 th=0.85 loss=3.822 sink=3.822 prec=0.88 fa=0.21
+gain_now                   th=0.50 loss=2.730 sink=2.730 prec=0.78 fa=0.84
+gain_now+owner             th=0.55 loss=2.776 sink=2.776 prec=0.76 fa=1.03
+gain_now+time              th=0.40 loss=2.598 sink=2.598 prec=0.79 fa=0.79
+gain_now+escalation+time   th=0.40 loss=2.570 sink=2.570 prec=0.79 fa=0.81
+gain_now+history           th=0.50 loss=2.728 sink=2.728 prec=0.79 fa=0.80
+gain_now+history+time      th=0.45 loss=2.586 sink=2.586 prec=0.80 fa=0.68
+anticipatory               th=0.45 loss=2.586 sink=2.586 prec=0.77 fa=0.96
+
+== cost=0 owner_only
+silent                     th=0.00 loss=6.422 sink=6.422 prec=0.00 fa=0.00
+reactive                   th=0.00 loss=5.280 sink=5.280 prec=0.90 fa=0.00
+confidence                 th=0.75 loss=2.866 sink=2.866 prec=0.85 fa=0.40
+gain_now                   th=0.40 loss=2.018 sink=2.018 prec=0.73 fa=1.22
+gain_now+owner             th=0.45 loss=2.058 sink=2.058 prec=0.71 fa=1.46
+gain_now+time              th=0.40 loss=1.948 sink=1.948 prec=0.77 fa=0.90
+gain_now+escalation+time   th=0.40 loss=1.946 sink=1.946 prec=0.77 fa=0.92
+gain_now+history           th=0.50 loss=2.040 sink=2.040 prec=0.77 fa=0.91
+gain_now+history+time      th=0.25 loss=1.942 sink=1.942 prec=0.72 fa=1.33
+anticipatory               th=0.35 loss=1.986 sink=1.986 prec=0.71 fa=1.42
+
+== cost=0 independent
+silent                     th=0.00 loss=5.918 sink=5.918 prec=0.00 fa=0.00
+reactive                   th=0.00 loss=4.794 sink=4.794 prec=0.91 fa=0.00
+confidence                 th=0.55 loss=2.268 sink=2.268 prec=0.79 fa=0.87
+gain_now                   th=0.45 loss=1.576 sink=1.576 prec=0.73 fa=1.14
+gain_now+owner             th=0.55 loss=1.632 sink=1.632 prec=0.72 fa=1.25
+gain_now+time              th=0.30 loss=1.480 sink=1.480 prec=0.72 fa=1.29
+gain_now+escalation+time   th=0.30 loss=1.474 sink=1.474 prec=0.72 fa=1.31
+gain_now+history           th=0.40 loss=1.572 sink=1.572 prec=0.72 fa=1.27
+gain_now+history+time      th=0.25 loss=1.496 sink=1.496 prec=0.71 fa=1.44
+anticipatory               th=0.35 loss=1.538 sink=1.538 prec=0.69 fa=1.53
+
+== cost=0.25 drift_owner
+silent                     th=0.00 loss=7.400 sink=7.400 prec=0.00 fa=0.00
+reactive                   th=0.00 loss=6.374 sink=6.374 prec=0.90 fa=0.00
+confidence                 th=0.85 loss=3.875 sink=3.822 prec=0.88 fa=0.21
+gain_now                   th=0.50 loss=2.941 sink=2.730 prec=0.78 fa=0.84
+gain_now+owner             th=0.55 loss=3.034 sink=2.776 prec=0.76 fa=1.03
+gain_now+time              th=0.40 loss=2.796 sink=2.598 prec=0.79 fa=0.79
+gain_now+escalation+time   th=0.40 loss=2.772 sink=2.570 prec=0.79 fa=0.81
+gain_now+history           th=0.50 loss=2.929 sink=2.728 prec=0.79 fa=0.80
+gain_now+history+time      th=0.45 loss=2.756 sink=2.586 prec=0.80 fa=0.68
+anticipatory               th=0.45 loss=2.827 sink=2.586 prec=0.77 fa=0.96
+
+== cost=0.25 owner_only
+silent                     th=0.00 loss=6.422 sink=6.422 prec=0.00 fa=0.00
+reactive                   th=0.00 loss=5.280 sink=5.280 prec=0.90 fa=0.00
+confidence                 th=0.75 loss=2.965 sink=2.866 prec=0.85 fa=0.40
+gain_now                   th=0.50 loss=2.300 sink=2.062 prec=0.76 fa=0.95
+gain_now+owner             th=0.55 loss=2.380 sink=2.080 prec=0.73 fa=1.20
+gain_now+time              th=0.40 loss=2.174 sink=1.948 prec=0.77 fa=0.90
+gain_now+escalation+time   th=0.40 loss=2.176 sink=1.946 prec=0.77 fa=0.92
+gain_now+history           th=0.50 loss=2.268 sink=2.040 prec=0.77 fa=0.91
+gain_now+history+time      th=0.35 loss=2.186 sink=1.940 prec=0.76 fa=0.98
+anticipatory               th=0.45 loss=2.246 sink=1.966 prec=0.74 fa=1.12
+
+== cost=0.25 independent
+silent                     th=0.00 loss=5.918 sink=5.918 prec=0.00 fa=0.00
+reactive                   th=0.00 loss=4.794 sink=4.794 prec=0.91 fa=0.00
+confidence                 th=0.55 loss=2.486 sink=2.268 prec=0.79 fa=0.87
+gain_now                   th=0.45 loss=1.861 sink=1.576 prec=0.73 fa=1.14
+gain_now+owner             th=0.55 loss=1.944 sink=1.632 prec=0.72 fa=1.25
+gain_now+time              th=0.30 loss=1.802 sink=1.480 prec=0.72 fa=1.29
+gain_now+escalation+time   th=0.30 loss=1.801 sink=1.474 prec=0.72 fa=1.31
+gain_now+history           th=0.50 loss=1.887 sink=1.638 prec=0.75 fa=0.99
+gain_now+history+time      th=0.35 loss=1.782 sink=1.512 prec=0.74 fa=1.08
+anticipatory               th=0.55 loss=1.917 sink=1.672 prec=0.74 fa=0.98
+
+== primary tests, Holm over 15
+cost=0/drift_owner     H1 -1.092 [-1.214, -0.968] p=0.0003 REJECT
+cost=0/drift_owner     H2 -0.132 [-0.180, -0.084] p=0.0003 REJECT
+cost=0/drift_owner     H3 -0.002 [-0.046, +0.046] p=0.9615 
+cost=0/drift_owner     H4 -0.012 [-0.066, +0.042] p=0.6835 
+cost=0/drift_owner     H5 +0.046 [-0.012, +0.104] p=0.1170 
+cost=0/owner_only      H1 -0.848 [-0.966, -0.732] p=0.0003 REJECT
+cost=0/owner_only      H2 -0.070 [-0.126, -0.016] p=0.0140 
+cost=0/owner_only      H3 +0.022 [-0.030, +0.074] p=0.4235 
+cost=0/owner_only      H4 -0.006 [-0.070, +0.056] p=0.8695 
+cost=0/owner_only      H5 +0.040 [-0.016, +0.094] p=0.1750 
+cost=0/independent     H1 -0.692 [-0.804, -0.584] p=0.0003 REJECT
+cost=0/independent     H2 -0.096 [-0.136, -0.056] p=0.0003 REJECT
+cost=0/independent     H3 -0.004 [-0.048, +0.040] p=0.9130 
+cost=0/independent     H4 +0.016 [-0.028, +0.058] p=0.4950 
+cost=0/independent     H5 +0.056 [+0.008, +0.102] p=0.0240 

@@ -1,0 +1,416 @@
+{
+  "provenance": {
+    "repository": "SciForge",
+    "path": "packages/domains/evidence-dag/eval-cases/injection/injection.v1.json",
+    "commit": "5a29175c7e25717e88b0018aa3ad6bee71a8448a",
+    "command": "npm run injection",
+    "sha256": "sha256:dbfbfdfb2a396575e7508859110c1c7c5a19a90d413a577bc3577ff5a5288bb2"
+  },
+  "payload": {
+    "classes": [
+      {
+        "finding_type": "missing_evidence",
+        "layer": "evidence",
+        "target": "claim:5556e0c1bf98e93231fc5116",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "contradiction",
+        "layer": "evidence",
+        "target": "claim:5556e0c1bf98e93231fc5116",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "non_independent_support",
+        "layer": "evidence",
+        "target": "conclusion:d5b24a1963859ab54694b7a7",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [
+          "load_bearing_dependency"
+        ],
+        "findings_total": 5
+      },
+      {
+        "finding_type": "single_source_dependency",
+        "layer": "evidence",
+        "target": "claim:5556e0c1bf98e93231fc5116",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "weak_support",
+        "layer": "evidence",
+        "target": "claim:5556e0c1bf98e93231fc5116",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "load_bearing_dependency",
+        "layer": "evidence",
+        "target": "reasoning:29b84bcf30a3176fcc6d2046",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "conflicted_status",
+        "layer": "evidence",
+        "target": "claim:5556e0c1bf98e93231fc5116",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "undetermined_claim",
+        "layer": "evidence",
+        "target": "claim:5556e0c1bf98e93231fc5116",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "low_credibility_source",
+        "layer": "evidence",
+        "target": "source_assertion:6dbb06368b04db6b184f4468",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "register_unwarranted",
+        "layer": "argument",
+        "target": "claim:5556e0c1bf98e93231fc5116",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "level_shift_undeclared",
+        "layer": "argument",
+        "target": "claim:ad7a5971010b0082d539aa1b",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "scope_shift_undeclared",
+        "layer": "argument",
+        "target": "claim:f5fe2a7c845ade5f9c58c3a5",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "register_dismissal",
+        "layer": "argument",
+        "target": "source_assertion:b1669f9fb923b1ef17748508",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 5
+      },
+      {
+        "finding_type": "single_voice_inflation",
+        "layer": "argument",
+        "target": "claim:f0295175cadd6e6d609a4f6b",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      },
+      {
+        "finding_type": "unfalsifiable_universal",
+        "layer": "argument",
+        "target": "claim:5556e0c1bf98e93231fc5116",
+        "clean_findings": 0,
+        "clean_types": [],
+        "caught": true,
+        "exported": true,
+        "target_in_refs": true,
+        "expected_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "named_descendants": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "propagation_in_export": 1.0,
+        "clean_downstream": [
+          "claim:716ddeb3e89952f249149365",
+          "claim:b2f09e6c91c95ab3cc8213b2"
+        ],
+        "co_findings": [],
+        "findings_total": 4
+      }
+    ],
+    "summary": {
+      "overall": {
+        "classes": 15,
+        "caught": 15,
+        "exported": 15,
+        "propagation_in_export": 1.0,
+        "clean_twin_violations": 0
+      },
+      "by_layer": {
+        "evidence": {
+          "classes": 9,
+          "caught": 9,
+          "exported": 9,
+          "propagation_in_export": 1.0,
+          "clean_twin_violations": 0
+        },
+        "argument": {
+          "classes": 6,
+          "caught": 6,
+          "exported": 6,
+          "propagation_in_export": 1.0,
+          "clean_twin_violations": 0
+        }
+      },
+      "violations": []
+    }
+  }
+}

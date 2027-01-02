@@ -28,6 +28,81 @@ clone stays runnable, exactly like `verify_clustering.py`.
 
 ---
 
+## Two instances, one shared axis
+
+Both instances publish `error_type = {layer, code}`. The code sets are closed per
+instance; the layer is what they share. It names *which station of the chain* the
+defect sits at, not how hard or how serious it is.
+
+The word is overloaded in this directory, so read the axis before the value:
+[`EVIDENCE_LAYERS.md`](EVIDENCE_LAYERS.md) uses *layer* for architectural compartments
+(provenance / evidence / review). Here *layer* is a defect station (value / evidence /
+argument). Two of the three names coincide and the meanings do not, so the two tables
+are never joined.
+
+```
+   value                       evidence                    argument
+   ──────────────────────────  ──────────────────────────  ────────────────────────
+   the datum is wrong          the chain is broken         the claim overreaches
+   bed 23:40 > wake 06:10      nothing feeds this claim    n = 1 testimony → "所有被试"
+   found by a parse /          found by a graph audit      found by a graph audit plus
+   consistency check           over edges and sources      the declared register / scope
+```
+
+| instance | value | evidence | argument |
+|---|---|---|---|
+| sleep (`splsleep`) | `order_error` 57 / 75 | — | — |
+| SciForge (`evidence-dag`) | — | 9 finding types | 6 finding types |
+
+The results follow the same split: `run_layered_report.py` writes two tables, one per
+instance, and `check_layers` raises rather than warning if a future edit tries to add a
+pooled row. `outputs/layered_report.md` is generated, not hand-edited.
+
+Table 1 reports the real queue. Table 2 reports one injected corruption per SciForge
+finding class, each paired with a clean twin that must stay silent: 15 / 15 caught, 0
+findings on any clean graph, and the blast radius surviving the export for every class.
+Those numbers are measured in the SciForge repository, so this repo copies the aggregate
+with its commit and a digest over the numbers (`sync_sciforge_injection.py` ->
+`outputs/sciforge_injection.json`). Editing a number without re-running that copy fails
+the digest check that builds the table.
+
+Table 2 has no rank column, and that is a correction rather than an omission. Findings
+sort by severity, then node id, then type, so a rank column scores that sort key: on
+graphs of five nodes it reads 100% or the sort order, and an earlier revision of this
+table reported both as results. Propagation scored inside the engine is circular for the
+same kind of reason — the corpus builds the dependency and the engine walks the same
+edges — so it is measured on the exported document instead, where it was 0 until
+`affected_refs` existed.
+
+Each side labels itself in one place: `bench/labels.py` (`as_error_type`) fixes the
+sleep layer, because every correction here is a value defect and a per-code lookup
+would silently drop an unseen code; `handoff.py` (`_layer_of`) splits the SciForge
+findings 9 / 6, because there the layer really does vary per code.
+
+The two instances do not overlap on a single code, and that is the point: 76% of the
+sleep corrections are values that exist and are cited but are simply wrong — no graph
+audit sees them. The SciForge codes are all properties of structure and warrant, which
+a timestamp check cannot see. Each instance exposes the risk its own chain carries.
+
+Gap codes are **not** on this axis. They report whether the chain *resolved*, not
+whether a node is wrong, so they stay in `closure.gap_codes` with the digests that
+certify them.
+
+What follows for every table below:
+
+- **One precision across instances is meaningless.** A detector built for
+  `register_unwarranted` scores 0 on `order_error` while never having been asked the
+  question. Pooled recall is a category error, and a reviewer will call it that.
+- **Per-instance rows, one shared meta-schema.** With `{layer, code}`, the smallest
+  honest cross-instance statement is "both instances surface defects at their dominant
+  layer", reported per layer rather than averaged.
+- **The asymmetry is a capability claim, not an equivalence claim.** SciForge can
+  express defects the sleep pipeline has no vocabulary for (scope widening, testimony
+  inflation). That is evidence of generality only if stated as a difference in what is
+  expressible.
+
+---
+
 ## Inputs
 
 | File | Rows | Role |
@@ -57,9 +132,13 @@ python3 triage_bench/run_field_queue.py  # field-scoped review: half the reads
 python3 triage_bench/run_audit_demo.py  # receipts -> cost model -> recall per minute
 python3 triage_bench/run_trace_demo.py --change time_awake   # N=21 traceability demo
 python3 triage_bench/run_trace_demo.py --all                 # which input change is riskiest
+python3 triage_bench/sync_sciforge_injection.py # copy the SciForge aggregate (needs that checkout)
+python3 triage_bench/run_layered_report.py # the two result tables, split by layer
+python3 triage_bench/test_labels.py      # label shape and the layer guard, no data needed
 ```
 
-Outputs: `outputs/table1.md`, `recall_at_k.json`, `queue_summary.json`,
+Outputs: `outputs/table1.md`, `layered_report.md` (the same results split by layer —
+see below), `recall_at_k.json`, `queue_summary.json`,
 `participant.json`, `m4_mining.md`, `ceiling.md`, `unflagged.md`,
 `belief_queue.md`, `field_queue.md`, `audit_demo.md`, `trace_<node>.md`, plus `figures/recall_at_k.png`.
 
@@ -146,4 +225,6 @@ run_unflagged.py       profile of never-flagged corrections
 run_belief_queue.py    belief greedy inside the M4-only block
 run_audit_demo.py      receipts -> cost model -> recall per minute
 run_trace_demo.py      N=21: change one input -> affected nodes + stale receipts
+run_layered_report.py  the two result tables, one per instance, no pooled row
+sync_sciforge_injection.py  copy the SciForge aggregate with its commit and digest
 ```
